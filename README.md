@@ -29,12 +29,12 @@ This repo is also a **book**. Every folder has a `README.md` that explains what 
 | 1 | [Overview](docs/overview/README.md) | Why build an inverter, the project at a glance, project status |
 | 2 | [Inverter Theory](docs/theory/README.md) | How an inverter works, [SiC MOSFETs](docs/theory/sic.md), [FOC & resolvers](docs/theory/foc.md) |
 | 3 | [Architecture](docs/architecture.md) | Three side-mounted HV boards, one LV board that clips in |
-| 4 | [Power stage](power/README.md) | [Module vs discrete](power/module-vs-discrete.md), [switches](power/switches/README.md), [PCB & busbars](power/pcb-and-busbars.md), [calculations](power/calculations.md) |
-| 5 | [Gate driver](power/gate_driver/README.md) | Why UCC21750-Q1, [the options](power/gate_driver/options.md), [the circuit](power/gate_driver/ucc21750-circuit.md) |
+| 4 | [Power stage](power/README.md) | [Module vs discrete](power/switches/module-vs-discrete.md), [switches](power/switches/README.md), [power PCB](power/pcb/README.md), [calculations](power/calculations.md) |
+| 5 | [Gate driver](power/gate_driver/README.md) | [the options](power/gate_driver/options.md), [the circuit](power/gate_driver/V1_circuit.md) |
 | 6 | [Controls](controls/README.md) | [Control board](controls/control_board/README.md), [firmware](controls/firmware/README.md), [resolver AFE](controls/resolver_afe/README.md) |
-| 7 | [Mechanical & thermal](mechanical/README.md) | Cooling plates, enclosure, busbars |
+| 7 | [Mechanical & thermal](mechanical/README.md) | [Cooling plates](mechanical/cooling/README.md), [enclosure](mechanical/enclosure/README.md), [busbars](mechanical/busbars/README.md) |
 | 8 | [Testing](docs/testing.md) | Double pulse, inductive load, motor |
-| 9 | [Decisions & Design Reviews](docs/decisions/README.md) | Every major choice and why, plus [design reviews](docs/decisions/reviews.md) |
+| 9 | [Design decisions](docs/decisions/README.md) | Every major choice and why, plus [design reviews](docs/decisions/reviews.md) |
 | 10 | [Lessons & future work](docs/lessons-and-future-work.md) | What we'd do differently, open questions |
 | — | [Reference](docs/reference/README.md) | Datasheets, [glossary](docs/reference/glossary.md), [BOM](docs/bom.md), [how to edit this book](docs/reference/contributing.md) |
 
