@@ -17,10 +17,10 @@ This repo is also a **book**. Every folder has a `README.md` that explains what 
 | DC bus | 600 V max, all HV parts rated ≥ 900 V |
 | Current | 200 A max on HV components |
 | Switches | Nexperia NSF017120T1A0-QHP 1200 V 17 mΩ SiC, 3 in parallel per switch, 18 total |
-| Gate driver | TI UCC21750-Q1 with DESAT protection, one per switch |
+| Gate driver | TI UCC21750-Q1 with DESAT protection, one per parallel switch set |
 | Controller | STM32, field-oriented control (FOC) with resolver feedback |
 | Switching frequency | 20–50 kHz, configurable |
-| Motor | ME1616 |
+| Motor | EMRAX228 |
 
 ## Read the book
 
