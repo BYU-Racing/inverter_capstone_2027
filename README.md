@@ -6,7 +6,7 @@ This repo is also a **book**. Every folder has a `README.md` that explains what 
 
 <p align="center">
   <img src="power/switches/images/PE_halfbridge.png" alt="HV half-bridge board, 3D render" width="600">
-  <br><em>One of the three HV half-bridge boards (first mock-up)</em>
+  <br><em>Final half-bridge test from Power Electronics Course (first mock-up)</em>
 </p>
 
 ## Inverter at a glance
