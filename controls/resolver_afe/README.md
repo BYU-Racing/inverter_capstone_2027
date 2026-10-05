@@ -1,1 +1,1 @@
-# inverter_capstone_2026
+# Resolver AFE explanation
