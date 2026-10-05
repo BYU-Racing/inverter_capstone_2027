@@ -1,0 +1,68 @@
+# =============================================================
+#  KiCad project .gitignore
+#  Covers KiCad 5 – 10
+# =============================================================
+
+# --- Lock files (KiCad 7+) -----------------------------------
+*.lck
+~*.lck
+
+# --- Backups -------------------------------------------------
+# Automatic project backups (KiCad 6+)
+*-backups/
+# Legacy / editor backup files
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+*~
+
+# --- Autosave / temp files -----------------------------------
+_autosave-*
+\#auto_saved_files\#
+*.tmp
+*.swp
+
+# --- Local history (KiCad 10) --------------------------------
+.history/
+
+# --- Caches --------------------------------------------------
+fp-info-cache
+# Per-user UI state (open layers, zoom, etc.)
+*.kicad_prl
+
+# --- Autorouter (Freerouting) intermediates ------------------
+*.dsn
+*.ses
+
+# --- Generated netlists / reports ----------------------------
+*.net
+*.cmp
+*.rpt
+*-drc.rpt
+*-erc.rpt
+
+# --- Fabrication outputs -------------------------------------
+# Uncomment if you regenerate these instead of committing them.
+gerbers/
+*.gbr
+*.g[bt][lsop]
+*.gm1
+*.gko
+*.drl
+*.pos
+*-job.gbrjob
+*.zip
+production/
+fab/
+
+# --- OS / editor clutter -------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
