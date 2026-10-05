@@ -44,12 +44,13 @@ This repo is also a **book**. Every folder has a `README.md` that explains what 
 inverter_capstone_2027/
 ├── README.md                  ← you are here (book cover + table of contents)
 ├── docs/                      ← chapters that cover the whole inverter
-│   ├── start-here/  overview/  theory/  requirements/  decisions/  reference/
-│   ├── architecture.md  build-and-bringup.md  testing.md ...
-│   └── templates/             ← copy these for test reports and decisions
+│   ├── overview/  theory/  requirements/  decisions/  reference/
+│   ├── architecture.md  lessons-and-future-work.md  testing.md
 ├── power/                     ← HV power stage
-│   ├── gate_driver/           ← UCC21750-Q1 design
-│   └── switches/              ← SiC MOSFETs and the HV half-bridge board (KiCad)
+│   └── switches/              ← what the MOSFET switching entails
+│   └── pcb/                   ← SiC MOSFETs and the HV half-bridge boards (KiCad)
+│   ├── gate_driver/           ← V1 design
+│       ├── options.md  V1_circuit.md
 ├── controls/                  ← LV side
 │   ├── control_board/         ← STM32 board (KiCad)
 │   ├── firmware/              ← STM32 FOC firmware
@@ -57,6 +58,9 @@ inverter_capstone_2027/
 │       ├── pcb/               ← KiCad
 │       └── simulation/        ← LTspice
 ├── mechanical/                ← enclosure, cooling, busbars (CAD)
+│   ├── busbars/               ← high current path busbar design
+│   ├── cooling/               ← cooling plate selection and design
+│   ├── enclosure/             ← full package enclosure and waterproofing
 └── scripts/                   ← export_kicad.sh: regenerates schematic and PCB images
 ```
 
