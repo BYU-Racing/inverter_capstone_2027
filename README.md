@@ -26,8 +26,7 @@ This repo is also a **book**. Every folder has a `README.md` that explains what 
 
 | # | Chapter | What you'll learn |
 |---|---|---|
-| 0 | [**Start here**](docs/start-here/README.md) |
-| 1 | [Overview](docs/overview/README.md) | Why we're replacing the Cascadia CM200DX, the team, the schedule |
+| 1 | [Overview](docs/overview/README.md) | Why build an inverter, the project at a glance, project status |
 | 2 | [Inverter Theory](docs/theory/README.md) | How an inverter works, [SiC MOSFETs](docs/theory/sic.md), [FOC & resolvers](docs/theory/foc.md) |
 | 3 | [Architecture](docs/architecture.md) | Three side-mounted HV boards, one LV board that clips in |
 | 4 | [Power stage](power/README.md) | [Module vs discrete](power/module-vs-discrete.md), [switches](power/switches/README.md), [PCB & busbars](power/pcb-and-busbars.md), [calculations](power/calculations.md) |
