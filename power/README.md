@@ -1,1 +1,1 @@
-# inverter_capstone_2026
+# power folder explanation goes here
