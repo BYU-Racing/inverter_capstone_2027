@@ -1,0 +1,15 @@
+LTspice 24.1.5 for Windows
+Circuit: C:\inverter_capstone_2026\controls\resolver_afe\simulation\excitation.net
+Start Time: Mon Oct  5 13:53:55 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 3.849 seconds.
+
+Files loaded:
+C:\inverter_capstone_2026\controls\resolver_afe\simulation\excitation.net
+C:\Users\kirkh\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
