@@ -1,1 +1,2 @@
-# inverter_capstone_2026
+# what controls do we need
+explanation/overview of what controls we employ/need
