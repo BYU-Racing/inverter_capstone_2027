@@ -5,7 +5,7 @@ A custom **80 kW silicon carbide traction inverter** for the BYU Racing FSAE Ele
 This repo is also a **book**. Every folder has a `README.md` that explains what is in it and why, and the chapters below walk you through the whole project in order. It is written for **next year's capstone team**: you should be able to build, repair, program and test the inverter from this repo alone.
 
 <p align="center">
-  <img src="power/switches/images/pcb-iso.png" alt="HV half-bridge board, 3D render" width="600">
+  <img src="power/switches/images/PE_halfbridge.png" alt="HV half-bridge board, 3D render" width="600">
   <br><em>One of the three HV half-bridge boards (first mock-up)</em>
 </p>
 
