@@ -6,7 +6,7 @@
 The inverter team is one of two sub-projects in Capstone Team 65, alongside the battery project.
 
 | Member | Role |
-|---|---|---|
+|---|---|
 | Rugby Taylor | Inverter Lead, HV Power Stage |
 | Harrison Kirkham | LV Control Hardware, Resolver AFE | 
 | Michael Kane | Embedded Firmware, LV Electronics |
