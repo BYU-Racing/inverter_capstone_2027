@@ -10,17 +10,9 @@ A traction inverter turns the battery's DC voltage into three-phase AC that spin
 
 ### The three-phase bridge
 
-The inverter has three **half bridges** (also called legs or phases), one per motor phase: U, V and W. Each half bridge is two switches in series across the DC bus: a **high side** switch to DC+ and a **low side** switch to DC−. The midpoint (the **switch node**) connects to one motor phase.
+The inverter has three **half bridges** (also called legs or phases), one per motor phase: A, B and C. Each half bridge is two switches in series across the DC bus: a **high side** switch to DC+ and a **low side** switch to DC−. The midpoint (the **switch node**) connects to one motor phase.
 
-```mermaid
-flowchart TB
-  P[DC+] --- HU[High U] & HV[High V] & HW[High W]
-  HU --- U((U)) --- LU[Low U]
-  HV --- V((V)) --- LV[Low V]
-  HW --- W((W)) --- LW[Low W]
-  LU & LV & LW --- N[DC−]
-  U & V & W --> M[Motor]
-```
+![Three-phase inverter bridge](images/three-phase-bridge.svg)
 
 In our design each "switch" is three MOSFETs in parallel, and each half bridge is its own PCB.
 
@@ -34,6 +26,8 @@ In our design each "switch" is three MOSFETs in parallel, and each half bridge i
 Each leg switches its node between DC+ and DC− tens of thousands of times a second (20–50 kHz here). By varying the **duty cycle** (fraction of time the high side is on) sinusoidally, the *average* node voltage becomes a sine wave. The motor's inductance smooths the current into a near-sinusoid.
 
 - **Modulation index** $m$ sets how big the output sine is compared to the bus.
+![Sine-triangle PWM](images/pwm.svg)
+
 - With **space vector PWM (SVPWM)** the maximum line-to-line RMS voltage is about $0.707 \cdot V_{dc}$, roughly 15% more than plain sine PWM ($0.612 \cdot V_{dc}$).
 
 ### Where the losses go
@@ -42,6 +36,8 @@ Every switch loses power in two ways:
 
 - **Conduction loss**: $I^2 R_{DS(on)}$ while it is on.
 - **Switching loss**: during each transition, voltage and current overlap for a few nanoseconds. That energy ($E_{on} + E_{off}$) is lost every cycle, so it scales with switching frequency.
+
+![Switching loss during turn-on and turn-off](images/switching-loss.svg)
 
 Higher switching frequency gives smoother current and less audible noise but more switching loss and EMI. That trade is behind requirement `HV-6` (20–50 kHz).
 
@@ -108,14 +104,7 @@ FOC turns three AC currents into two DC quantities that are easy to control with
 
 This runs every PWM cycle or every other one, 20–50 kHz, which sets the STM32 compute budget (`LV-1`).
 
-```mermaid
-flowchart LR
-  T[Torque request] --> REF[i_d*, i_q*]
-  REF --> PI[PI current<br/>controllers]
-  PI --> IP[Inverse Park] --> SV[SVPWM] --> INV[Inverter] --> MOT[Motor]
-  MOT --> ADC[Current sense] --> CL[Clarke] --> PK[Park] --> PI
-  MOT --> RES[Resolver] --> ANG[θ] --> PK & IP
-```
+![Field-oriented control loop](images/foc-loop.svg)
 
 ### Resolvers
 
