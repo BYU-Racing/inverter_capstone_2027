@@ -17,7 +17,7 @@ flowchart LR
   DCL --> U[HV board U<br/>half bridge]
   DCL --> V[HV board V<br/>half bridge]
   DCL --> W[HV board W<br/>half bridge]
-  U --> M((ME1616<br/>motor))
+  U --> M((Emrax228<br/>motor))
   V --> M
   W --> M
   M -. resolver .-> LV
