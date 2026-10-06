@@ -11,11 +11,11 @@ Linked, not stored in the repo. Team copies are in Box.
 | Nexperia NSF017120T1A0-QHP (1200 V 17 mΩ SiC, QDPAK top-side cooled) | [nexperia.com](https://www.nexperia.com/) (search the part number) |
 | TI UCC21750-Q1 isolated gate driver with DESAT | [Product page](https://www.ti.com/product/UCC21750-Q1) |
 | TI TIDM-02014 SiC traction inverter reference design | [Design page](https://www.ti.com/tool/TIDM-02014) · [User guide (PDF)](https://www.ti.com/lit/ug/tiduf23a/tiduf23a.pdf) |
-| Emrax 228 motor manual | **ADD DETAILS HERE** |
-| STM32 datasheet | **ADD DETAILS HERE** |
+| Emrax 228 motor manual | [Emrax 228](https://emrax.com/e-motors/emrax-228/#1482059527961-2c92c2ea-c5c5) |
+| STM32 datasheet | [STM32G474RET6](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32G474RET6/10326780) |
 | Cooling plate datasheet | **ADD DETAILS HERE** |
 
-## Bill of materials
+## Bill of materials ??
 
 **ADD DETAILS HERE:** export the full BOM from KiCad, add suppliers, costs and alternates, and link the CSV here.
 
@@ -24,7 +24,7 @@ Linked, not stored in the repo. Team copies are in Box.
 | SiC MOSFET | Nexperia NSF017120T1A0-QHP | 18 + spares | ~60 purchased |
 | Gate driver | TI UCC21750-Q1 (UCC21750QDWRQ1) | 6 | One per switch |
 | Gate bias supply | **ADD DETAILS HERE** | 6 | One per switch |
-| MCU | STM32 **ADD DETAILS HERE** | 1 | |
+| MCU | STM32G474RET6 | 1 | One per Inverter |
 | DC link capacitors | **ADD DETAILS HERE** | | Film, ≥ 900 V |
 | Cooling plates | **ADD DETAILS HERE** | | |
 | Current sensors | **ADD DETAILS HERE** | | |
