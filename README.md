@@ -56,3 +56,24 @@ inverter_capstone_2027/
 ├── mechanical/          ← enclosure, cooling, busbar CAD
 └── scripts/             ← export_kicad.sh regenerates board images
 ```
+## Branch Naming
+
+Include your name or GitHub username in each branch name:
+
+`<type>/<contributor>/<description>`
+
+Use lowercase letters and hyphens to separate words. Use the same
+contributor name consistently across your branches.
+
+| Prefix | Purpose | Example |
+|--------|---------|---------|
+| `feature/` | New functionality | `feature/michael/adc-trigger` |
+| `fix/` | Bug fixes | `fix/michael/pwm-timing` |
+| `test/` | Tests and validation support | `test/michael/park-transform` |
+| `docs/` | Documentation changes | `docs/michael/software-architecture` |
+
+Replace `michael` with your own name or GitHub username.
+
+Create a separate branch for each task rather than keeping all your
+work in one personal branch. For work shared by multiple contributors,
+use `team` in the contributor field, such as `feature/team/foc-integration`.
