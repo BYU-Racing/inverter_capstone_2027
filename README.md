@@ -23,7 +23,7 @@ This repo doubles as a **book** for next year's capstone team. Read the chapters
 | Gate driver | TI UCC21750-Q1 with DESAT protection, one per switch |
 | Controller | STM32 (part: **ADD DETAILS HERE**), FOC with resolver feedback |
 | Switching frequency | 20–50 kHz, configurable |
-| Motor | Emrax 228 |
+| Motor | Emrax 228 MV|
 
 ## Chapters
 
