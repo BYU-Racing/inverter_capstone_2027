@@ -612,7 +612,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D1"
-			(at 3 0.25 180)
+			(at 1.748632 -1.92739 180)
 			(layer "F.SilkS")
 			(uuid "6c82bddb-a8d4-4bbd-ac0a-7ca80eccd625")
 			(effects
@@ -8516,6 +8516,17 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "Resolver AFE Test Board\nHarrison Kirkham Oct 2026"
+		(at 125 106 0)
+		(layer "F.SilkS")
+		(uuid "cbadb555-70dd-4dbe-9fd2-1432c12af740")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 139 94.7875)
 		(end 139.2875 94.5)
@@ -9972,7 +9983,7 @@
 		)
 		(polygon
 			(pts
-				(xy 115.5 76) (xy 172 76) (xy 172 109) (xy 115.5 109)
+				(xy 115 76) (xy 172 76) (xy 172 109) (xy 115 109)
 			)
 		)
 		(filled_polygon
@@ -10366,7 +10377,7 @@
 		)
 		(polygon
 			(pts
-				(xy 116.5 77) (xy 171 77) (xy 171 108) (xy 116.5 108)
+				(xy 116 77) (xy 171 77) (xy 171 108) (xy 116 108)
 			)
 		)
 		(filled_polygon
