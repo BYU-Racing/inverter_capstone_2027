@@ -28,13 +28,12 @@ It will be validated in stages, from low-voltage bring-up to full power on the E
 | Member | Role | Responsibilities |
 |---|---|---|
 | Rugby Taylor | Inverter lead, HV power stage | Architecture, HV PCB, MOSFET and gate driver selection, FSAE compliance |
-| Harrison Kirkham | Systems, LV control hardware | Requirements traceability, LV board (STM32, isolation, sensing), documentation |
-| Michael Kane | Embedded firmware, LV electronics | Firmware structure, sensing and protection circuits, CAN and USB-C |
-| Ryan Huber | Control firmware, test lead | FOC and resolver firmware, test plans, test data |
-| Austin Holt | HV conductors, mechanical | Busbars, enclosure CAD, mounting and HV interface |
-| Isaac Walker | Thermal, documentation | Cooling, thermal and FEA analysis, sealing, meeting notes |
+| Harrison Kirkham | LV control hardware, resolver AFE | LV board architecture, Resolver interface pcb and layout |
+| Michael Kane | Embedded firmware, LV electronics | Firmware structure, LV board pcb schematics and layout |
+| Ryan Huber | Gate driver hardware, test lead | Gate Driver circuitry and pcb layout, test plans, test data |
+| Austin Holt | LV control hardware, sensor interface | LV board pcb schematics and layout, sensor selection and integration |
+| Isaac Walker | Mechanical, Thermals | Cooling, thermal and FEA analysis, busbars, enclosure CAD, sealing, mounting |
 
-Tasks are assigned at the Tuesday team meeting. Weekly sponsor meetings review progress, and decisions are confirmed by email.
 
 ## Schedule
 
@@ -62,8 +61,8 @@ Tasks are assigned at the Tuesday team meeting. Weekly sponsor meetings review p
 | Busbars | ❓ Open | |
 | DC link capacitors | ❓ Open | |
 | Cooling | 🛠️ Exploring | Off-the-shelf cooling plates |
-| Control board | ❓ Not started | |
-| Resolver interface | ❓ Open | IC vs custom |
+| Control board | 🛠️ In-progress | copy BMS design |
+| Resolver interface | 🛠️ First mock-up | custom pcb designed |
 | Firmware | ❓ Not started | |
 | Enclosure | ❓ Not started | |
 | Testing | ❓ Not started | |
