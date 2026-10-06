@@ -5,14 +5,14 @@
 
 The inverter team is one of two sub-projects in Capstone Team 65, alongside the battery project.
 
-| Member | Role | Primary responsibilities |
+| Member | Role |
 |---|---|---|
-| Rugby Taylor | Inverter Lead, HV Power Stage | System architecture, HV power stage PCB, SiC MOSFET, gate driver and component selection, HV safety and FSAE compliance |
-| Harrison Kirkham | Systems Engineering, LV Control Hardware | Requirements matrix and traceability, LV control board hardware (STM32, isolation, sensing), design documentation |
-| Michael Kane | Embedded Firmware, LV Electronics | STM32 firmware structure, sensing and protection circuits, CAN and USB-C |
-| Ryan Huber | Control Firmware, Test Lead | FOC and resolver firmware, test plans and procedures, test data |
-| Austin Holt | HV Conductors, Mechanical Integration | Busbars and HV conductors, enclosure CAD, mounting and HV system interface |
-| Isaac Walker | Thermal Design, Documentation | Cooling system, thermal and FEA analysis, waterproof sealing, meeting notes |
+| Rugby Taylor | Inverter Lead, HV Power Stage |
+| Harrison Kirkham | LV Control Hardware, Resolver AFE | 
+| Michael Kane | Embedded Firmware, LV Electronics |
+| Ryan Huber | Gate Driver circuitry, Test Lead |
+| Austin Holt | LV Control Hardware, Sensor integration |
+| Isaac Walker | Thermal Design, Mechanical Integration | 
 
 ## How we work
 
