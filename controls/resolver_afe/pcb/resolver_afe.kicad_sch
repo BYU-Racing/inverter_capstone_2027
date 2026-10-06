@@ -3514,7 +3514,7 @@
 				)
 			)
 		)
-		(property "Value" "360p"
+		(property "Value" "330p"
 			(at 109.2137 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6254,7 +6254,7 @@
 				)
 			)
 		)
-		(property "Value" "360p"
+		(property "Value" "330p"
 			(at 109.2137 233.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6515,7 +6515,7 @@
 				)
 			)
 		)
-		(property "Value" "360p"
+		(property "Value" "330p"
 			(at 109.2137 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7760,7 +7760,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7p"
+		(property "Value" "5p"
 			(at 138.43 85.0835 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8270,7 +8270,7 @@
 				)
 			)
 		)
-		(property "Value" "360p"
+		(property "Value" "330p"
 			(at 109.2137 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)

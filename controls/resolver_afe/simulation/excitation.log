@@ -1,13 +1,13 @@
 LTspice 24.1.5 for Windows
 Circuit: C:\inverter_capstone_2026\controls\resolver_afe\simulation\excitation.net
-Start Time: Mon Oct  5 13:53:55 2026
+Start Time: Mon Oct  5 22:38:27 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
 temp = 27
 method = Gear
 Direct Newton iteration for .op point succeeded.
-Total elapsed time: 3.849 seconds.
+Total elapsed time: 1.805 seconds.
 
 Files loaded:
 C:\inverter_capstone_2026\controls\resolver_afe\simulation\excitation.net
