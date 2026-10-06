@@ -1,5 +1,3 @@
-<!-- book-nav -->
-[📖 Book home](../../README.md) · [Start here](../../docs/start-here/README.md) · [Decisions](../../docs/decisions/README.md) · [Glossary](../../docs/reference/glossary.md)
 
 # Firmware
 
