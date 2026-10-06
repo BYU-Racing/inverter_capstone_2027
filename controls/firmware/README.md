@@ -1,5 +1,7 @@
 
-# Firmware
+# Firmware brain barf
+
+[PMSM FOC & SVM Modeling and Control](https://www.youtube.com/watch?v=tnSGsq8GaC4&t=23s)
 
 STM32 firmware that runs the inverter: field-oriented control, protection, and communication with the car.
 
