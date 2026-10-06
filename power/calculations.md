@@ -1,1 +1,0 @@
-# power calcs goes here
