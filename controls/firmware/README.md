@@ -1,3 +1,65 @@
+<!-- book-nav -->
+[📖 Book home](../../README.md) · [Start here](../../docs/start-here/README.md) · [Decisions](../../docs/decisions/README.md) · [Glossary](../../docs/reference/glossary.md)
+
+# Firmware
+
+STM32 firmware that runs the inverter: field-oriented control, protection, and communication with the car.
+
+> [!NOTE]
+> **Status: not started.** This page is the plan. Replace it with real build instructions as the code lands.
+
+## Planned architecture
+
+```mermaid
+flowchart TB
+  subgraph ISR[PWM-synchronous interrupt, 20–50 kHz]
+    ADC[Read phase currents<br/>and resolver] --> FOC[Clarke / Park<br/>PI current loops<br/>SVPWM] --> PWM[Update duty cycles]
+  end
+  subgraph MAIN[Main loop / RTOS tasks]
+    TQ[Torque request<br/>and power limit 80 kW]
+    PROT[Protection:<br/>OV / UV / OT / fault handling]
+    CANT[CAN TX/RX]
+    USBT[USB-C debug<br/>and logging]
+  end
+  TQ --> FOC
+  PROT --> PWM
+  HW[Gate driver FLT<br/>to timer break input] -. hardware shutdown .-> PWM
+```
+
+## Requirements it covers
+
+| Requirement | How |
+|---|---|
+| 80 kW power limit (`HV-5`) | Limit torque request from measured DC bus V × I |
+| Switching frequency 20–50 kHz configurable (`HV-6`, KSM 7) | Timer configuration parameter |
+| FOC with resolver (`LV-2`, `LV-6`, KSM 9) | See [FOC primer](../../docs/theory/foc.md) |
+| Over/under voltage protection (`HV-1`, KSM 8) | Bus voltage check every control cycle |
+| CAN, USB-C (`LV-3`, KSM 11) | CAN message definition file lives in this folder |
+| Sensing over CAN (`LV-5`, KSM 10) | Temperatures, bus voltage and current broadcast |
+
+## Getting started (to fill in)
+
+- Toolchain: STM32CubeIDE version __
+- How to build: __
+- How to flash: __ (ST-Link or USB DFU)
+- CAN message definitions: `can/inverter.dbc`
+
+> [!IMPORTANT]
+> **TODO**
+>
+> - Back-of-envelope compute budget: is a 48 MHz STM32 enough?
+> - Decide on bare-metal vs RTOS
+> - Decide whether to start from ST's Motor Control SDK
+
+<!-- book-nav -->
+---
+
+| ← Previous | Next → |
+|:---|---:|
+| [Control board](../control_board/README.md) | [Resolver analog front end (AFE)](../resolver_afe/README.md) |
+
+  
+Extra notes on an inverter FOC github page:
   [dweggg/inverter repo](https://github.com/dweggg/inverter/tree/main/SW/Inverter)
 # How the inverter firmware works, and how to build one like it
 
