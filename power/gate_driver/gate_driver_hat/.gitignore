@@ -1,0 +1,5 @@
+# ignore backups folder
+gate_driver_hat-backups/*
+
+# ignore lock files
+*.lck
