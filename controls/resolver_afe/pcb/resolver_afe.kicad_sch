@@ -5,6 +5,129 @@
 	(uuid "432a62c0-f4f7-48df-b3d2-974ba7525ed1")
 	(paper "A4" portrait)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -1966,6 +2089,12 @@
 		(uuid "4298cec9-6a84-408a-a807-0d2fa10f7c79")
 	)
 	(junction
+		(at 73.66 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "449975a3-064e-4fa6-8831-54283c166d99")
+	)
+	(junction
 		(at 53.34 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2140,16 +2269,6 @@
 			(type default)
 		)
 		(uuid "05ba3696-619a-4837-8a96-4a5b617ce99f")
-	)
-	(wire
-		(pts
-			(xy 73.66 60.96) (xy 80.01 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07cf52b1-39aa-4953-b7a2-e50ae887ab16")
 	)
 	(wire
 		(pts
@@ -2490,6 +2609,16 @@
 			(type default)
 		)
 		(uuid "5bc0af61-ffa1-4abf-8de5-3e71da8f262b")
+	)
+	(wire
+		(pts
+			(xy 73.66 88.9) (xy 73.66 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cc60b34-ffac-4eb9-a2d0-333c8c7551cf")
 	)
 	(wire
 		(pts
@@ -3013,6 +3142,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 262.89) (xy 71.12 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d07958-322b-440b-87ec-6b439eeb0085")
+	)
+	(wire
+		(pts
 			(xy 97.79 184.15) (xy 106.68 184.15)
 		)
 		(stroke
@@ -3113,7 +3252,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 60.96) (xy 68.58 60.96)
+			(xy 60.96 60.96) (xy 80.01 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3352,7 +3491,7 @@
 		(uuid "45d50640-63e2-4470-b275-b7048236cf9b")
 	)
 	(label "EXC_PWM_IN"
-		(at 52.07 60.96 0)
+		(at 60.96 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7564,6 +7703,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 73.66 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c210728-45c9-4696-9485-a715e78e7e40")
+		(property "Reference" "TP2"
+			(at 76.2 84.3279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Vref2"
+			(at 76.2 86.8679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 78.74 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 73.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4dc9b34-c25b-4985-9b7a-cce4705abc8d")
+		)
+		(instances
+			(project "resolver_afe"
+				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 133.35 132.08 270)
 		(mirror x)
@@ -8671,8 +8889,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 71.12 60.96 90)
+		(lib_id "Connector:TestPoint")
+		(at 71.12 262.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8681,29 +8899,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c33d268c-14ff-4f95-aaca-24333c4e10bf")
-		(property "Reference" "R7"
-			(at 71.12 54.61 90)
+		(uuid "c6390ef1-e608-4537-bf6b-3edf255703ed")
+		(property "Reference" "TP1"
+			(at 73.66 258.3179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "100"
-			(at 71.12 57.15 90)
+		(property "Value" "Vref1"
+			(at 73.66 260.8579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 71.12 60.96 0)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 76.2 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8714,7 +8934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 60.96 0)
+			(at 76.2 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8724,8 +8944,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
-			(at 71.12 60.96 0)
+		(property "Description" "test point"
+			(at 71.12 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8734,17 +8954,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "6aceedc5-e4e9-479e-8dc7-bb3e305319e3")
 		)
 		(pin "1"
-			(uuid "3ca8af9c-04a9-4e43-8fb4-1f12b096dad6")
+			(uuid "53c2abf9-5961-42d6-8ca1-00d261160858")
 		)
 		(instances
 			(project "resolver_afe"
 				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
-					(reference "R7")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
