@@ -109,7 +109,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at -10.16 -11.43 0)
 				(length 2.54)
 				(name "nPG"
@@ -127,7 +127,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 -13.97 0)
 				(length 2.54)
 				(name "ENA"
@@ -631,7 +631,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 10.16 -16.51 180)
 				(length 2.54)
 				(name "RLIM"
@@ -649,7 +649,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 -13.97 180)
 				(length 2.54)
 				(name "FBVEE"
@@ -667,7 +667,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 -11.43 180)
 				(length 2.54)
 				(name "FBVDD"
@@ -685,7 +685,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 10.16 -8.89 180)
 				(length 2.54)
 				(name "VEEA"
