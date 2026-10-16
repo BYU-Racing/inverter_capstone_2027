@@ -1,5 +1,6 @@
 # ignore backups folder
 gate_driver_hat-backups/*
+*.bak
 
 # ignore lock files
 *.lck
