@@ -1,0 +1,246 @@
+(footprint "NSF017120T1A0-QHP_custom"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "QDPAK (SOT8114-1)-2026-7.3")
+	(tags "MOSFET (N-Channel)")
+	(property "Reference" "Q**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "20e207fa-9d42-4a15-8bad-78ae2a908dc6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "NSF017120T1A0-QHP_custom"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "35476d6d-e772-4062-ad94-f90670d607b4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81f75ddd-c49b-4841-99b3-fb2677cbfb32")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6981fc05-b069-4e8d-90dc-d917ce1c5a84")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.5 -7.7)
+		(end 7.5 -7.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f31b3387-bcff-4aa7-95f7-cb87e8b70696")
+	)
+	(fp_line
+		(start -7.5 7.7)
+		(end -7.5 -7.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "20a07198-0fb7-4339-aa93-59287f3aa8d4")
+	)
+	(fp_line
+		(start 7.5 -7.7)
+		(end 7.5 7.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af054993-dac8-444b-83d9-27194dcfdae8")
+	)
+	(fp_line
+		(start 7.5 7.7)
+		(end -7.5 7.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9bc0bfbd-f9b9-411a-b94d-d87962ec0d91")
+	)
+	(fp_poly
+		(pts
+			(xy -7.9 9.2) (xy -7.492173 8.2) (xy -7.1 9.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a43ff78a-bea8-4c57-ba67-2fc534e13fb5")
+	)
+	(fp_poly
+		(pts
+			(xy -6.45 4.425) (xy -4.45 6.425) (xy -6.45 6.425)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "186ac727-9d93-4e6d-932b-6fc42060cbd9")
+	)
+	(fp_line
+		(start -8.5 -11.95)
+		(end 8.5 -11.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f7658cf-f8b3-454b-b4dc-d35ed94c7988")
+	)
+	(fp_line
+		(start -8.5 11.95)
+		(end -8.5 -11.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f8db37b-1f32-43da-b14c-cbd734d94ed1")
+	)
+	(fp_line
+		(start 8.5 -11.95)
+		(end 8.5 11.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "424d4db8-2ace-4ac6-84fe-6df0a1044b37")
+	)
+	(fp_line
+		(start 8.5 11.95)
+		(end -8.5 11.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "51f9f6ec-b1da-4d63-8ca5-42bbb95cabbe")
+	)
+	(fp_line
+		(start -7.5 -7.7)
+		(end 7.5 -7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c23c67b7-90ca-45af-9a34-3af655be2a92")
+	)
+	(fp_line
+		(start -7.5 7.7)
+		(end -7.5 -7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8ea746d-3ea7-414c-94c4-239c31496a94")
+	)
+	(fp_line
+		(start 7.5 -7.7)
+		(end 7.5 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9ad7d672-e9af-4b40-a12e-a895a6eac924")
+	)
+	(fp_line
+		(start 7.5 7.7)
+		(end -7.5 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b255d24e-efe2-4e16-85ca-d8d3082570b4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "695c603b-a888-43da-befc-c0871574ff6e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -5.7 9.85)
+		(size 0.8 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "62cb484e-c410-4ee7-9780-3be20a53cf76")
+	)
+	(pad "2" smd rect
+		(at -4.56 9.85)
+		(size 0.8 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2befd2d6-4017-4af2-8787-43ae69208669")
+	)
+	(pad "3" smd rect
+		(at 1.15 9.85)
+		(size 9.92 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a013f0a5-9349-496b-a40b-7547aa5e954d")
+	)
+	(pad "4" smd rect
+		(at 0 -9.85)
+		(size 12.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f0d79ae4-7699-4938-bc3a-b9de1ba9f603")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/rugby/Downloads/LIB_NSF017120T1A0-QHP/NSF017120T1A0-QHP/3D/NSF017120T1A0-QHP.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
