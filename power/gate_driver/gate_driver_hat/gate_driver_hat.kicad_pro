@@ -70,7 +70,28 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|46080512|97547400|4bb1d60a-b272-4e5b-a40a-a197186264ba|51e7a2c7-275e-4282-a38c-a45e28aeb483",
+          "J9 is DNP"
+        ],
+        [
+          "courtyards_overlap|47584381|97547400|31d55213-9bad-48ca-bd9d-4ca8b6b6bc9a|51e7a2c7-275e-4282-a38c-a45e28aeb483",
+          "J9 is DNP"
+        ],
+        [
+          "silk_edge_clearance|39704400|101603192|de5f4f68-2306-4d25-8acf-a986f083babc|2f60da3f-9638-4e8f-b73b-6a24b0940fdd",
+          "Couldn't care less"
+        ],
+        [
+          "silk_edge_clearance|39715751|67932019|de5f4f68-2306-4d25-8acf-a986f083babc|b26dfb8c-2ed0-4fa9-bc24-f7a927921506",
+          "Couldn't care less"
+        ],
+        [
+          "silk_edge_clearance|39742499|80524807|de5f4f68-2306-4d25-8acf-a986f083babc|1d7c11c1-5018-4d08-a26a-7afa020d1cf2",
+          "Couldn't care less"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -524,7 +545,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "MFG/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
