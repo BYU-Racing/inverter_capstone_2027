@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,11 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.5
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +240,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -627,7 +642,9 @@
         "FLT_H",
         "FLT_L",
         "RST_H",
-        "RST_L"
+        "RST_L",
+        "TEMP_H",
+        "TEMP_L"
       ]
     },
     "connection_grid_size": 50.0,
@@ -670,7 +687,7 @@
         "uuid": "11a09707-6074-4215-8003-657ba117167d"
       }
     ],
-    "used_designators": "U1-5,U101-102,U201-202,U301-302,U401-402,U502-503,L1,L201,L501,D1,D201-204,D501,#PWR1-26,#PWR101-141,#PWR201-219,#PWR301-312,#PWR401-409,#PWR412,#PWR501-516,C1-16,C101-116,C201-211,C301-306,C401-403,C501-511,J1,J101-109,R1-3,R101-104,R201-206,R301-304,R401-403,R501-503,Y101,H101-104,TH101",
+    "used_designators": "U1-5,U101-102,U201-202,U301-302,U401-402,U501-503,L1,L201,L501,D1,D201-204,D501,#PWR1-26,#PWR101-144,#PWR201-223,#PWR301-312,#PWR401-415,#PWR501-516,C1-16,C101-116,C201-211,C301-306,C401-403,C501-511,J1,J101-110,J201,R1-3,R101-104,R201-206,R301-304,R401-406,R501-503,Y101,H101-104,TH101",
     "variants": []
   },
   "sheets": [
@@ -689,6 +706,10 @@
     [
       "0193cb0e-769a-4662-84a4-9f27d6c1737f",
       "MUX"
+    ],
+    [
+      "689ae0d2-9abf-4a14-8fc1-8582ed52e0b5",
+      "Happy Lights"
     ]
   ],
   "text_variables": {},
