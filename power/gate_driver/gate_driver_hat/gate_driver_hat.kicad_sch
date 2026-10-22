@@ -3497,6 +3497,16 @@
 		)
 		(uuid "4aec476c-28ea-49ba-ab3e-fa1f6bb17d89")
 	)
+	(text "Math on gate trace length"
+		(exclude_from_sim no)
+		(at 154.94 21.336 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70302a07-6374-4668-a647-7278a045febd")
+	)
 	(text "Quick and dirty ICD"
 		(exclude_from_sim no)
 		(at 379.095 21.59 0)
@@ -3556,6 +3566,25 @@
 			(justify left top)
 		)
 		(uuid "649ce380-10c9-4bf9-944d-e9d1f17ae7ff")
+	)
+	(text_box "Assuming signal velocity in FR4 is 1/2 speed of light in a vaccumn, then 40mm of gate distance is 267nS of delay.\nThis means that we have 1 wavelength at 3.75GHz, so 1/20 lambda is 187.5MHz.\nProvided we drive the FETs under 187.5MHz, the length of gate traces are insignificant.\nOn this board, make all gate traces exactly 1100 mil."
+		(exclude_from_sim no)
+		(at 110.49 24.765 0)
+		(size 88.265 16.51)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a05367c3-2df9-43ac-9d18-707fb10074fc")
 	)
 	(text_box "FETs have recommended turn on of 12V to 18V, recommended turn off of 0V to -5V."
 		(exclude_from_sim no)
