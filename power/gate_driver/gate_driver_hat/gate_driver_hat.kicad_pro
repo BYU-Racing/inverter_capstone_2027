@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.5,
-          "height": 3.5,
-          "width": 3.5
+          "drill": 0.0,
+          "height": 2.1,
+          "width": 1.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -72,11 +72,7 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "courtyards_overlap|46080512|97547400|4bb1d60a-b272-4e5b-a40a-a197186264ba|51e7a2c7-275e-4282-a38c-a45e28aeb483",
-          "J9 is DNP"
-        ],
-        [
-          "courtyards_overlap|47584381|97547400|31d55213-9bad-48ca-bd9d-4ca8b6b6bc9a|51e7a2c7-275e-4282-a38c-a45e28aeb483",
+          "courtyards_overlap|47709000|97547400|4bb1d60a-b272-4e5b-a40a-a197186264ba|51e7a2c7-275e-4282-a38c-a45e28aeb483",
           "J9 is DNP"
         ]
       ],

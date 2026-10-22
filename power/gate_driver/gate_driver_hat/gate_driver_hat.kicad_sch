@@ -17606,7 +17606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Diode_SMD:D_SOD-128"
 			(at 243.84 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19521,7 +19521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Diode_SMD:D_SOD-128"
 			(at 73.66 111.76 0)
 			(hide yes)
 			(show_name no)
