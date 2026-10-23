@@ -2619,7 +2619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "069313df-db8d-4753-bf2d-cba034e8a2d6")
-		(property "Reference" "#PWR0406"
+		(property "Reference" "#PWR0404"
 			(at 58.42 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2679,7 +2679,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0406")
+					(reference "#PWR0404")
 					(unit 1)
 				)
 			)
@@ -2697,7 +2697,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12c6ca36-fdd4-44f8-907a-d511f9aa55fe")
-		(property "Reference" "#PWR0404"
+		(property "Reference" "#PWR0402"
 			(at 35.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2757,7 +2757,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0404")
+					(reference "#PWR0402")
 					(unit 1)
 				)
 			)
@@ -2775,7 +2775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "173f26de-3bdf-448f-90d0-8ffd9e884404")
-		(property "Reference" "#PWR0407"
+		(property "Reference" "#PWR0401"
 			(at 35.56 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -2835,7 +2835,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0407")
+					(reference "#PWR0401")
 					(unit 1)
 				)
 			)
@@ -2944,7 +2944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "272d0fd7-beda-4cc2-93c4-7477aee01f60")
-		(property "Reference" "#PWR0412"
+		(property "Reference" "#PWR0411"
 			(at 68.58 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3004,7 +3004,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0412")
+					(reference "#PWR0411")
 					(unit 1)
 				)
 			)
@@ -3264,7 +3264,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b6e5393-bb89-484e-9597-52172f11f6a7")
-		(property "Reference" "R402"
+		(property "Reference" "R401"
 			(at 42.418 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3328,7 +3328,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "R402")
+					(reference "R401")
 					(unit 1)
 				)
 			)
@@ -3341,11 +3341,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4e4e137a-d309-4cb1-833a-f4ec690d6e31")
-		(property "Reference" "R404"
+		(property "Reference" "R402"
 			(at 42.418 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3409,7 +3409,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "R404")
+					(reference "R402")
 					(unit 1)
 				)
 			)
@@ -3427,7 +3427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "554f8ea8-e536-4dd2-a860-010f7bd8b1b7")
-		(property "Reference" "#PWR0411"
+		(property "Reference" "#PWR0409"
 			(at 66.04 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3487,7 +3487,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0411")
+					(reference "#PWR0409")
 					(unit 1)
 				)
 			)
@@ -3505,7 +3505,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "625f0472-95b5-4b9d-a514-0f9dfcef9731")
-		(property "Reference" "#PWR0408"
+		(property "Reference" "#PWR0407"
 			(at 66.04 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3565,7 +3565,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0408")
+					(reference "#PWR0407")
 					(unit 1)
 				)
 			)
@@ -3583,7 +3583,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7de2bfa9-c642-4a2c-82bb-1ddfd32942c6")
-		(property "Reference" "#PWR0402"
+		(property "Reference" "#PWR0413"
 			(at 80.01 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3643,7 +3643,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0402")
+					(reference "#PWR0413")
 					(unit 1)
 				)
 			)
@@ -3661,7 +3661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ca557e3-90ae-47d4-9d70-caa44250d967")
-		(property "Reference" "#PWR0401"
+		(property "Reference" "#PWR0412"
 			(at 80.01 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3721,7 +3721,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0401")
+					(reference "#PWR0412")
 					(unit 1)
 				)
 			)
@@ -3734,11 +3734,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "aba61295-314a-4ec9-8396-650a63d0549e")
-		(property "Reference" "R405"
+		(property "Reference" "R404"
 			(at 65.278 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3802,7 +3802,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "R405")
+					(reference "R404")
 					(unit 1)
 				)
 			)
@@ -3820,7 +3820,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3d3eef1-da51-4605-b96b-aaf7cdeecbcd")
-		(property "Reference" "#PWR0414"
+		(property "Reference" "#PWR0415"
 			(at 80.01 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -3880,7 +3880,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0414")
+					(reference "#PWR0415")
 					(unit 1)
 				)
 			)
@@ -3897,7 +3897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b43fcb6e-a8a6-4556-9cd3-2db3eee9598c")
-		(property "Reference" "R401"
+		(property "Reference" "R403"
 			(at 65.278 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3961,7 +3961,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "R401")
+					(reference "R403")
 					(unit 1)
 				)
 			)
@@ -3979,7 +3979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfc51848-9aa6-4225-99e0-3501195a7db8")
-		(property "Reference" "#PWR0413"
+		(property "Reference" "#PWR0414"
 			(at 80.01 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4039,7 +4039,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0413")
+					(reference "#PWR0414")
 					(unit 1)
 				)
 			)
@@ -4057,7 +4057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c66b5914-ebde-4323-9ac3-5a251b980f0f")
-		(property "Reference" "#PWR0405"
+		(property "Reference" "#PWR0403"
 			(at 58.42 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -4117,7 +4117,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0405")
+					(reference "#PWR0403")
 					(unit 1)
 				)
 			)
@@ -4388,7 +4388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2789519-3971-482f-bfec-adf6057a9e64")
-		(property "Reference" "#PWR0403"
+		(property "Reference" "#PWR0410"
 			(at 68.58 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4448,7 +4448,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0403")
+					(reference "#PWR0410")
 					(unit 1)
 				)
 			)
@@ -4466,7 +4466,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7b4841a-29ff-4348-8ef3-02637b03a66b")
-		(property "Reference" "#PWR0409"
+		(property "Reference" "#PWR0405"
 			(at 62.23 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4526,7 +4526,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0409")
+					(reference "#PWR0405")
 					(unit 1)
 				)
 			)
@@ -4544,7 +4544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edc62c86-4709-4ded-b7b4-628aa5bb8765")
-		(property "Reference" "#PWR0415"
+		(property "Reference" "#PWR0408"
 			(at 66.04 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4604,7 +4604,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0415")
+					(reference "#PWR0408")
 					(unit 1)
 				)
 			)
@@ -4622,7 +4622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edebccec-be9e-4feb-b957-1c0855f06e3b")
-		(property "Reference" "#PWR0410"
+		(property "Reference" "#PWR0406"
 			(at 62.23 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4682,7 +4682,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "#PWR0410")
+					(reference "#PWR0406")
 					(unit 1)
 				)
 			)
@@ -4699,7 +4699,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdaf6f35-9d8d-4fb8-84ce-5c3bfc722ac6")
-		(property "Reference" "R403"
+		(property "Reference" "R405"
 			(at 59.944 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4763,7 +4763,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/0193cb0e-769a-4662-84a4-9f27d6c1737f"
-					(reference "R403")
+					(reference "R405")
 					(unit 1)
 				)
 			)

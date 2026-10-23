@@ -1535,8 +1535,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U503"
-				(at 0 14.986 0)
+			(property "Reference" "U201"
+				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1545,8 +1545,8 @@
 					)
 				)
 			)
-			(property "Value" "LMR33620CQ5RNXRQ1"
-				(at 0 12.446 0)
+			(property "Value" "LM536025QPWPTQ1"
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1555,7 +1555,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bms_master_pcb2:RNX0012B"
+			(property "Footprint" "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1613,7 +1613,7 @@
 			(symbol "LMR33620CDDA_0_1"
 				(rectangle
 					(start -7.62 10.16)
-					(end 7.62 -7.62)
+					(end 10.16 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1661,7 +1661,7 @@
 					)
 				)
 				(pin no_connect line
-					(at 10.16 8.89 180)
+					(at 12.7 8.89 180)
 					(length 2.54)
 					(name "NC"
 						(effects
@@ -1679,7 +1679,7 @@
 					)
 				)
 				(pin input line
-					(at 10.16 5.08 180)
+					(at 12.7 5.08 180)
 					(length 2.54)
 					(name "BOOT"
 						(effects
@@ -1733,7 +1733,7 @@
 					)
 				)
 				(pin input line
-					(at 10.16 -2.54 180)
+					(at 12.7 -2.54 180)
 					(length 2.54)
 					(name "FB"
 						(effects
@@ -1751,7 +1751,7 @@
 					)
 				)
 				(pin open_collector line
-					(at 10.16 -5.08 180)
+					(at 12.7 -5.08 180)
 					(length 2.54)
 					(name "PG"
 						(effects
@@ -1772,25 +1772,6 @@
 					(at -10.16 0 0)
 					(length 2.54)
 					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1842,7 +1823,7 @@
 					)
 				)
 				(pin output line
-					(at 10.16 2.54 180)
+					(at 12.7 2.54 180)
 					(length 2.54)
 					(name "SW"
 						(effects
@@ -1852,6 +1833,42 @@
 						)
 					)
 					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "NAN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "[13-16]"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2418,16 +2435,28 @@
 		(uuid "1b5e048d-376d-4298-af35-5375a21d2314")
 	)
 	(junction
+		(at 68.58 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3975ae4c-e8ef-4df1-b883-2d1758123c49")
+	)
+	(junction
 		(at 154.94 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3f290c5e-d5ea-4a47-b466-14054348112c")
 	)
 	(junction
-		(at 186.69 81.28)
+		(at 181.61 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40e56d44-8fb1-4cc6-ab3c-95edcc33e295")
+	)
+	(junction
+		(at 135.89 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44222c22-2776-4c3c-ab2e-6a125d10889c")
 	)
 	(junction
 		(at 154.94 110.49)
@@ -2436,13 +2465,7 @@
 		(uuid "492dc3a9-ef10-42b4-adc6-0cd05c8a4f95")
 	)
 	(junction
-		(at 135.89 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4add2d5d-7013-42b5-b325-a094fbd3ccde")
-	)
-	(junction
-		(at 193.04 81.28)
+		(at 187.96 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d3e71ed-6a3a-4368-941c-1e10746e8bad")
@@ -2466,16 +2489,16 @@
 		(uuid "74d54802-e61d-45ea-8dc8-90333e924829")
 	)
 	(junction
-		(at 212.09 81.28)
+		(at 213.36 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "849e376f-f0db-4278-920a-aaea86293f57")
+		(uuid "82d93129-7968-401e-96f5-513718df6977")
 	)
 	(junction
 		(at 143.51 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "95ac2a51-4431-4b5d-846b-d352a38dbac4")
+		(uuid "9724c767-07d5-440e-b4a7-396db99f594f")
 	)
 	(junction
 		(at 114.3 125.73)
@@ -2496,7 +2519,7 @@
 		(uuid "9fdf8524-890c-4856-90b7-b278c542c1f9")
 	)
 	(junction
-		(at 217.17 81.28)
+		(at 228.6 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc306833-c09c-4340-ac25-3463f2309ac4")
@@ -2514,16 +2537,20 @@
 		(uuid "e2d7b5e8-b4fc-46f1-b3c6-703d64018cdf")
 	)
 	(junction
+		(at 116.84 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6f34b0d-56f4-46d2-af36-a1715a942326")
+	)
+	(junction
 		(at 199.39 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6622018-49ab-4ea3-b17b-8fb4dd3149bf")
 	)
-	(junction
-		(at 80.01 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f7c3b6e3-ad2a-4521-85c8-02219deb0c14")
+	(no_connect
+		(at 127 113.03)
+		(uuid "9d146bfc-cb61-4c1b-9df7-c53e53661f5b")
 	)
 	(wire
 		(pts
@@ -2544,6 +2571,16 @@
 			(type default)
 		)
 		(uuid "009f3d0f-f87a-4204-8bc3-465a6be9025d")
+	)
+	(wire
+		(pts
+			(xy 119.38 123.19) (xy 119.38 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "024e842c-8db0-415b-a72c-f7c1b209e05d")
 	)
 	(wire
 		(pts
@@ -2587,43 +2624,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 115.57) (xy 147.32 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3241c2ca-bc52-437c-b7f9-c5f4b108186e")
-	)
-	(wire
-		(pts
-			(xy 125.73 118.11) (xy 125.73 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33ea8669-a0fe-44b3-bf1c-edc42fb22f6d")
-	)
-	(wire
-		(pts
-			(xy 208.28 81.28) (xy 212.09 81.28)
+			(xy 203.2 52.07) (xy 213.36 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "39be733f-8853-4311-ac42-59f94920ea68")
-	)
-	(wire
-		(pts
-			(xy 124.46 110.49) (xy 127 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bf7a43e-9143-43a4-beb9-4b1acedf3cd4")
 	)
 	(wire
 		(pts
@@ -2647,13 +2654,33 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 132.08) (xy 123.19 132.08)
+			(xy 123.19 132.08) (xy 127 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3ed2082b-18d5-45e3-a1a6-5fb2a60646e4")
+	)
+	(wire
+		(pts
+			(xy 68.58 107.95) (xy 68.58 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ef5fc91-d90a-4367-a6fd-bb529da0fc29")
+	)
+	(wire
+		(pts
+			(xy 213.36 52.07) (xy 228.6 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f8300a8-243a-4520-894f-f3bc74fbe298")
 	)
 	(wire
 		(pts
@@ -2687,33 +2714,23 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 107.95) (xy 135.89 107.95)
+			(xy 127 110.49) (xy 128.27 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d48e6ab-39a3-4e3c-8a1f-368055b293ab")
+		(uuid "4fdde735-c50d-41ae-ab38-2bf9403fb0fe")
 	)
 	(wire
 		(pts
-			(xy 80.01 107.95) (xy 85.09 107.95)
+			(xy 127 107.95) (xy 135.89 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "61182090-7c77-4bbb-b472-476c26c149be")
-	)
-	(wire
-		(pts
-			(xy 124.46 115.57) (xy 143.51 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "617dc1cb-a06e-4b71-acfd-24b70c93be8e")
+		(uuid "5e4d8f07-19fc-4600-b88c-6752c3130840")
 	)
 	(wire
 		(pts
@@ -2737,7 +2754,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 81.28) (xy 193.04 83.82)
+			(xy 187.96 52.07) (xy 187.96 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2837,17 +2854,17 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 77.47) (xy 212.09 81.28)
+			(xy 213.36 52.07) (xy 213.36 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a82acb2e-4592-4fd3-b9a5-279562f9c124")
+		(uuid "ab70fab0-46a9-43e6-a8dd-90612941d43e")
 	)
 	(wire
 		(pts
-			(xy 132.08 110.49) (xy 135.89 110.49)
+			(xy 133.35 110.49) (xy 135.89 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2857,17 +2874,17 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 81.28) (xy 217.17 81.28)
+			(xy 127 118.11) (xy 127 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bbc68b5e-9ec6-499b-88a9-099f8492288f")
+		(uuid "bf81d948-d772-4578-8d0b-1c07f0279e7a")
 	)
 	(wire
 		(pts
-			(xy 186.69 81.28) (xy 193.04 81.28)
+			(xy 181.61 52.07) (xy 187.96 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2937,17 +2954,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 118.11) (xy 125.73 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0a3d5fc-14f9-4957-8434-47f12580bfe0")
-	)
-	(wire
-		(pts
-			(xy 76.2 107.95) (xy 80.01 107.95)
+			(xy 55.88 107.95) (xy 68.58 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2967,6 +2974,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 125.73) (xy 116.84 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2895abb-5723-4c4d-be72-31068e9e273a")
+	)
+	(wire
+		(pts
 			(xy 189.23 107.95) (xy 189.23 110.49)
 		)
 		(stroke
@@ -2977,6 +2994,26 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 107.95) (xy 85.09 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37265c9-89b2-425b-b2d8-13aefb5ace15")
+	)
+	(wire
+		(pts
+			(xy 127 115.57) (xy 143.51 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3779cc2-f7c1-4ad4-933e-60095727df45")
+	)
+	(wire
+		(pts
 			(xy 152.4 115.57) (xy 154.94 115.57)
 		)
 		(stroke
@@ -2984,6 +3021,16 @@
 			(type default)
 		)
 		(uuid "eb72cee7-305e-4c38-93c6-144606250f5c")
+	)
+	(wire
+		(pts
+			(xy 143.51 115.57) (xy 147.32 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f54ea667-07db-421d-937c-6b635a8852ed")
 	)
 	(wire
 		(pts
@@ -3026,7 +3073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0dc2f583-472d-4003-a40f-c3f912626861")
-		(property "Reference" "R202"
+		(property "Reference" "R203"
 			(at 149.86 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3088,7 +3135,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "R202")
+					(reference "R203")
 					(unit 1)
 				)
 			)
@@ -3269,7 +3316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17594064-bb07-42f7-b4c8-28e7fe15d9f5")
-		(property "Reference" "#PWR0223"
+		(property "Reference" "#PWR0203"
 			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3329,7 +3376,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0223")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -3337,7 +3384,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 217.17 81.28 0)
+		(at 228.6 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3346,8 +3393,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17b542cf-dd1b-4131-a386-6899aa321cdd")
-		(property "Reference" "#PWR0214"
-			(at 217.17 85.09 0)
+		(property "Reference" "#PWR0220"
+			(at 228.6 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3358,7 +3405,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 216.916 77.47 0)
+			(at 228.346 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3368,7 +3415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 81.28 0)
+			(at 228.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3379,7 +3426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 81.28 0)
+			(at 228.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3390,7 +3437,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 217.17 81.28 0)
+			(at 228.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3406,7 +3453,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0214")
+					(reference "#PWR0220")
 					(unit 1)
 				)
 			)
@@ -3414,7 +3461,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 186.69 83.82 0)
+		(at 181.61 54.61 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3425,7 +3472,7 @@
 		(dnp no)
 		(uuid "19e0c6be-f1d2-483c-b8e8-560481ec35a3")
 		(property "Reference" "C208"
-			(at 184.15 82.5562 0)
+			(at 179.07 53.3462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3436,7 +3483,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 184.15 85.0962 0)
+			(at 179.07 55.8862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3447,7 +3494,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 186.69 83.82 0)
+			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3458,7 +3505,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 83.82 0)
+			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3469,7 +3516,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 186.69 83.82 0)
+			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3506,7 +3553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23b10664-5ae6-4459-8f2c-cae99e91a6f1")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR0213"
 			(at 179.07 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3566,7 +3613,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0208")
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -3666,7 +3713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4aa4f1c6-f90b-45c4-8fa0-60f657b10414")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0216"
 			(at 189.23 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3726,7 +3773,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0211")
+					(reference "#PWR0216")
 					(unit 1)
 				)
 			)
@@ -3743,7 +3790,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c318068-72d1-491d-addd-e167e9286189")
-		(property "Reference" "D201"
+		(property "Reference" "D202"
 			(at 210.82 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3827,7 +3874,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "D201")
+					(reference "D202")
 					(unit 1)
 				)
 			)
@@ -3844,7 +3891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "501c2c8f-bb2c-4c40-b4cf-99b30579c410")
-		(property "Reference" "R201"
+		(property "Reference" "R202"
 			(at 120.396 134.874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3906,7 +3953,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "R201")
+					(reference "R202")
 					(unit 1)
 				)
 			)
@@ -3914,7 +3961,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 129.54 110.49 90)
+		(at 130.81 110.49 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3925,7 +3972,7 @@
 		(dnp no)
 		(uuid "562c4edf-7a07-4cc0-836e-d1a260bd1076")
 		(property "Reference" "C204"
-			(at 131.064 112.014 90)
+			(at 132.334 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3936,7 +3983,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 131.064 114.554 90)
+			(at 132.334 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3947,7 +3994,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 129.54 110.49 0)
+			(at 130.81 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,7 +4005,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 110.49 0)
+			(at 130.81 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +4016,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 129.54 110.49 0)
+			(at 130.81 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4086,9 +4133,6 @@
 		(pin "4"
 			(uuid "935ab6ac-f2fc-45c7-891c-f1de0cf58672")
 		)
-		(pin "9"
-			(uuid "1fe1af4f-b7d0-4729-bb01-07257cdb8fba")
-		)
 		(pin "12"
 			(uuid "bd14e4aa-ffc3-473f-b3a7-f199acf096fb")
 		)
@@ -4097,6 +4141,12 @@
 		)
 		(pin "11"
 			(uuid "c35a8d3c-aaed-48f6-a0cf-a85ef0474827")
+		)
+		(pin "17"
+			(uuid "2b8e9a40-9775-49a3-a97e-1b26bd864647")
+		)
+		(pin "[13-16]"
+			(uuid "43f0ab75-2a87-4885-9bea-14c3d52619dc")
 		)
 		(instances
 			(project "inverter_master_pcb"
@@ -4273,7 +4323,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 217.17 83.82 0)
+		(at 228.6 54.61 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4284,7 +4334,7 @@
 		(dnp no)
 		(uuid "69e5cc65-0738-4a4c-857a-72446658f9b5")
 		(property "Reference" "C211"
-			(at 214.63 82.5562 0)
+			(at 226.06 53.3462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4295,7 +4345,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 214.63 85.0962 0)
+			(at 226.06 55.8862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4306,7 +4356,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 217.17 83.82 0)
+			(at 228.6 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4317,7 +4367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 83.82 0)
+			(at 228.6 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4328,7 +4378,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 217.17 83.82 0)
+			(at 228.6 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4405,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 92.71 180)
+		(at 68.58 124.46 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4365,8 +4416,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7157e100-12e7-49cd-bce6-649f14a6a3a0")
-		(property "Reference" "#PWR0217"
-			(at 80.01 86.36 0)
+		(property "Reference" "#PWR0206"
+			(at 68.58 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4377,7 +4428,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 87.63 0)
+			(at 68.58 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4387,7 +4438,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 92.71 0)
+			(at 68.58 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4398,7 +4449,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 92.71 0)
+			(at 68.58 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4409,7 +4460,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 92.71 0)
+			(at 68.58 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4425,7 +4476,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0217")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -4439,7 +4490,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "7280108e-937a-4e46-860b-3ebb53044b80")
@@ -4525,7 +4576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73f1e635-b590-42ae-b6a8-67c8b6c5777a")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0212"
 			(at 168.91 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4585,7 +4636,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0207")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -4603,7 +4654,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d00d9bc-3d5b-4b79-926e-3fe27df6ca19")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0210"
 			(at 114.3 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4663,7 +4714,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0205")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -4681,7 +4732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87c8adc9-aa2d-4bcb-8d93-e83e6fa23ee0")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0209"
 			(at 109.22 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4741,7 +4792,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0204")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -4749,7 +4800,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 91.44 0)
+		(at 195.58 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4759,8 +4810,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89c78390-30c3-400d-969e-e648ba5122b2")
-		(property "Reference" "#PWR0213"
-			(at 200.66 97.79 0)
+		(property "Reference" "#PWR0218"
+			(at 195.58 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4771,7 +4822,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 96.52 0)
+			(at 195.58 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4781,7 +4832,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 91.44 0)
+			(at 195.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4792,7 +4843,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 91.44 0)
+			(at 195.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4803,7 +4854,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 91.44 0)
+			(at 195.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4819,7 +4870,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0213")
+					(reference "#PWR0218")
 					(unit 1)
 				)
 			)
@@ -4836,7 +4887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c41024a-1926-4ae3-9050-27754a42090e")
-		(property "Reference" "R203"
+		(property "Reference" "R204"
 			(at 159.512 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4898,7 +4949,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "R203")
+					(reference "R204")
 					(unit 1)
 				)
 			)
@@ -4916,7 +4967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "914971c5-35e8-4481-9814-83e4ad90dac5")
-		(property "Reference" "#PWR0220"
+		(property "Reference" "#PWR0201"
 			(at 54.61 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4977,7 +5028,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0220")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -5066,7 +5117,8 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 80.01 96.52 270)
+		(at 68.58 120.65 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5076,8 +5128,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9dd2f79c-7e01-4eec-b3c5-3de2e44a1454")
-		(property "Reference" "D202"
-			(at 82.55 93.6624 90)
+		(property "Reference" "D201"
+			(at 71.12 123.5076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5088,7 +5140,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 82.55 96.2024 90)
+			(at 71.12 120.9676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5099,7 +5151,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 80.01 96.52 0)
+			(at 68.58 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,7 +5162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 96.52 0)
+			(at 68.58 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5173,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 80.01 96.52 0)
+			(at 68.58 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5184,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 80.01 96.52 0)
+			(at 68.58 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5143,7 +5195,7 @@
 			)
 		)
 		(property "MPN" "LTST-C171GKT"
-			(at 80.01 96.52 90)
+			(at 68.58 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5162,7 +5214,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "D202")
+					(reference "D201")
 					(unit 1)
 				)
 			)
@@ -5170,7 +5222,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 76.2 107.95 90)
+		(at 55.88 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5180,8 +5232,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ede2263-6588-4b63-a0ca-8cbab955bf96")
-		(property "Reference" "#PWR0201"
-			(at 80.01 107.95 0)
+		(property "Reference" "#PWR0205"
+			(at 59.69 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,7 +5244,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 72.39 107.9499 90)
+			(at 52.07 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5203,7 +5255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 107.95 0)
+			(at 55.88 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5214,7 +5266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 107.95 0)
+			(at 55.88 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5225,7 +5277,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 76.2 107.95 0)
+			(at 55.88 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5241,7 +5293,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0201")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -5427,7 +5479,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a446b9c4-781a-4b62-8855-820a61225e2b")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0207"
 			(at 85.09 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5487,7 +5539,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0202")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -5575,7 +5627,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
-		(at 200.66 83.82 0)
+		(at 195.58 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5586,7 +5638,7 @@
 		(fields_autoplaced yes)
 		(uuid "a96e1842-8206-49d5-97be-32260622d678")
 		(property "Reference" "U202"
-			(at 200.66 74.93 0)
+			(at 195.58 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5596,7 +5648,7 @@
 			)
 		)
 		(property "Value" "AP2112K-3.3"
-			(at 200.66 77.47 0)
+			(at 195.58 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5606,7 +5658,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 200.66 75.565 0)
+			(at 195.58 46.355 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5617,7 +5669,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
-			(at 200.66 81.28 0)
+			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5628,7 +5680,7 @@
 			)
 		)
 		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
-			(at 200.66 83.82 0)
+			(at 195.58 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5674,7 +5726,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aafbeffe-200c-4125-b059-616b046820b5")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR0222"
 			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5734,7 +5786,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0218")
+					(reference "#PWR0222")
 					(unit 1)
 				)
 			)
@@ -5742,7 +5794,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 186.69 81.28 0)
+		(at 181.61 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5752,8 +5804,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b05547a7-2fd5-49e5-86f2-d346f1b2378f")
-		(property "Reference" "#PWR0209"
-			(at 186.69 85.09 0)
+		(property "Reference" "#PWR0214"
+			(at 181.61 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5764,7 +5816,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 186.69 76.2 0)
+			(at 181.61 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5774,7 +5826,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 81.28 0)
+			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5837,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 81.28 0)
+			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5848,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 186.69 81.28 0)
+			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5812,7 +5864,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0209")
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -5820,7 +5872,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 62.23 180)
+		(at 213.36 68.58 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5831,7 +5884,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3aa17a8-b4c1-44ec-a0ab-a91a68eb619c")
 		(property "Reference" "#PWR0219"
-			(at 212.09 55.88 0)
+			(at 213.36 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5842,7 +5895,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 212.09 57.15 0)
+			(at 213.36 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5852,7 +5905,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 62.23 0)
+			(at 213.36 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5863,7 +5916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 62.23 0)
+			(at 213.36 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5874,7 +5927,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 62.23 0)
+			(at 213.36 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +5961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8da7b58-bf55-4b3b-8184-f9c251ab75b7")
-		(property "Reference" "#PWR0216"
+		(property "Reference" "#PWR0223"
 			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5969,7 +6022,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0216")
+					(reference "#PWR0223")
 					(unit 1)
 				)
 			)
@@ -6081,7 +6134,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 186.69 86.36 0)
+		(at 181.61 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6091,8 +6144,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcd49c45-3cd3-48e0-9d23-daf5999c1df6")
-		(property "Reference" "#PWR0210"
-			(at 186.69 92.71 0)
+		(property "Reference" "#PWR0215"
+			(at 181.61 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6103,7 +6156,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 91.44 0)
+			(at 181.61 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6113,7 +6166,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 86.36 0)
+			(at 181.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6124,7 +6177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 86.36 0)
+			(at 181.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6135,7 +6188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 186.69 86.36 0)
+			(at 181.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6151,7 +6204,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0210")
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -6169,7 +6222,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bec9b380-a927-494d-be1d-b79161862822")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0211"
 			(at 154.94 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6229,7 +6282,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0206")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
@@ -6237,7 +6290,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 217.17 86.36 0)
+		(at 228.6 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6247,8 +6300,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf8ee805-b133-407e-be50-6753ceb1ba90")
-		(property "Reference" "#PWR0215"
-			(at 217.17 92.71 0)
+		(property "Reference" "#PWR0221"
+			(at 228.6 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6259,7 +6312,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 217.17 91.44 0)
+			(at 228.6 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6269,7 +6322,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 86.36 0)
+			(at 228.6 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6280,7 +6333,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 86.36 0)
+			(at 228.6 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +6344,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 86.36 0)
+			(at 228.6 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6307,7 +6360,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0215")
+					(reference "#PWR0221")
 					(unit 1)
 				)
 			)
@@ -6325,7 +6378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c68d8c8c-6e83-4d32-97c4-a6f268b00162")
-		(property "Reference" "#PWR0222"
+		(property "Reference" "#PWR0204"
 			(at 58.42 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6385,7 +6438,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0222")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -6393,7 +6446,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 212.09 73.66 0)
+		(at 213.36 57.15 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6403,7 +6457,7 @@
 		(dnp no)
 		(uuid "ce74dfa7-51c7-491c-adb4-106933e631c7")
 		(property "Reference" "R205"
-			(at 216.408 72.39 0)
+			(at 217.678 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6413,7 +6467,7 @@
 			)
 		)
 		(property "Value" "165"
-			(at 216.408 74.422 0)
+			(at 217.678 56.388 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6423,7 +6477,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 213.106 73.914 90)
+			(at 214.376 56.896 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6434,7 +6488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 73.66 0)
+			(at 213.36 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6445,7 +6499,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 212.09 73.66 0)
+			(at 213.36 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6472,7 +6526,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 80.01 104.14 0)
+		(at 68.58 113.03 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6481,8 +6536,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e91f90f7-d919-4ee7-a3ea-c56ca0dba06c")
-		(property "Reference" "R204"
-			(at 84.328 102.87 0)
+		(property "Reference" "R201"
+			(at 72.898 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6492,7 +6547,7 @@
 			)
 		)
 		(property "Value" "600"
-			(at 84.328 104.902 0)
+			(at 72.898 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6502,7 +6557,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 81.026 104.394 90)
+			(at 69.596 112.776 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6513,7 +6568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 104.14 0)
+			(at 68.58 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6524,7 +6579,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 80.01 104.14 0)
+			(at 68.58 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6543,7 +6598,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "R204")
+					(reference "R201")
 					(unit 1)
 				)
 			)
@@ -6633,7 +6688,8 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 212.09 66.04 270)
+		(at 213.36 64.77 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6644,7 +6700,7 @@
 		(fields_autoplaced yes)
 		(uuid "f14ce6e4-f99e-44ad-b1ac-5b2d1d19b7a1")
 		(property "Reference" "D203"
-			(at 214.63 63.1824 90)
+			(at 215.9 67.6276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6655,7 +6711,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 214.63 65.7224 90)
+			(at 215.9 65.0876 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6666,7 +6722,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 212.09 66.04 0)
+			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6677,7 +6733,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 66.04 0)
+			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6688,7 +6744,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 212.09 66.04 0)
+			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6699,7 +6755,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 212.09 66.04 0)
+			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6710,7 +6766,7 @@
 			)
 		)
 		(property "MPN" "LTST-C171GKT"
-			(at 212.09 66.04 90)
+			(at 213.36 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6747,7 +6803,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4cebf91-cd9b-423b-b044-ca3352f50805")
-		(property "Reference" "#PWR0221"
+		(property "Reference" "#PWR0202"
 			(at 54.61 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6808,7 +6864,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0221")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -6826,7 +6882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7e374ee-ace4-472e-9464-eb214a88ad8d")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0208"
 			(at 97.79 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6886,7 +6942,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0203")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -6904,7 +6960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe21d087-f4f9-41f0-9cc0-4f910225a7f9")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR0217"
 			(at 199.39 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6964,7 +7020,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/c5cedf2c-a96d-4dc7-b219-81b9159f1de2"
-					(reference "#PWR0212")
+					(reference "#PWR0217")
 					(unit 1)
 				)
 			)

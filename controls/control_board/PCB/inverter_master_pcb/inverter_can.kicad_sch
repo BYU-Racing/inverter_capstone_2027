@@ -11,8 +11,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 3.81 -5.08 0)
+			(property "Reference" "U302"
+				(at 2.1433 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -23,7 +23,7 @@
 				)
 			)
 			(property "Value" "TCAN1044AVDDFRQ1"
-				(at 3.81 -7.62 0)
+				(at 2.1433 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -33,7 +33,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-8_HandSoldering"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -215,25 +215,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -25.4 90)
-					(length 2.54)
-					(hide yes)
-					(name "THERMAL_PAD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -544,6 +525,226 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TCAN1044AVDDFRQ1_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U301"
+				(at 2.1433 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TCAN1044AVDDFRQ1"
+				(at 2.54 -27.686 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-8_HandSoldering"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TCAN1044-Q1 Automotive Fault-Protected CAN FD Transceiver With 1.8V I/O Support"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TCAN1044AVDDFRQ1_1_1_1"
+				(rectangle
+					(start -11.43 -8.89)
+					(end 11.43 -22.86)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -13.97 -16.51 0)
+					(length 2.54)
+					(name "TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -25.4 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 1.27 -6.35 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -13.97 -19.05 0)
+					(length 2.54)
+					(name "RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -1.27 -6.35 270)
+					(length 2.54)
+					(name "VIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 13.97 -19.05 180)
+					(length 2.54)
+					(name "CANL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 13.97 -16.51 180)
+					(length 2.54)
+					(name "CANH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 -11.43 0)
+					(length 2.54)
+					(name "STB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1870,7 +2071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13740cba-0f0d-47ff-b0b2-a886b9161d8d")
-		(property "Reference" "C304"
+		(property "Reference" "C302"
 			(at 133.3563 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1943,7 +2144,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "C304")
+					(reference "C302")
 					(unit 1)
 				)
 			)
@@ -2052,7 +2253,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14f59151-6376-4e79-919c-095b51f755c7")
-		(property "Reference" "#PWR0308"
+		(property "Reference" "#PWR0306"
 			(at 137.16 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2112,7 +2313,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0308")
+					(reference "#PWR0306")
 					(unit 1)
 				)
 			)
@@ -2211,7 +2412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52ca1a70-7d0c-423c-a991-14bac06d5d59")
-		(property "Reference" "#PWR0306"
+		(property "Reference" "#PWR0309"
 			(at 147.32 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2271,7 +2472,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0306")
+					(reference "#PWR0309")
 					(unit 1)
 				)
 			)
@@ -2289,7 +2490,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53bb441a-82c9-4b29-a15f-f972d4fb1251")
-		(property "Reference" "#PWR0310"
+		(property "Reference" "#PWR0302"
 			(at 116.84 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2350,7 +2551,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0310")
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)
@@ -2367,7 +2568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f02d169-a022-4e8b-be8f-ac5adca4280f")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR0303"
 			(at 127 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2427,7 +2628,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0301")
+					(reference "#PWR0303")
 					(unit 1)
 				)
 			)
@@ -2445,7 +2646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69c83657-99dd-44a3-aea2-1fedfcb22a08")
-		(property "Reference" "#PWR0307"
+		(property "Reference" "#PWR0308"
 			(at 137.16 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -2505,7 +2706,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0307")
+					(reference "#PWR0308")
 					(unit 1)
 				)
 			)
@@ -2591,6 +2792,7 @@
 		)
 	)
 	(symbol
+		(lib_name "TCAN1044AVDDFRQ1_1")
 		(lib_id "2026-07-10_04-22-50:TCAN1044AVDDFRQ1")
 		(at 137.16 55.88 0)
 		(unit 1)
@@ -2680,9 +2882,6 @@
 		(pin "6"
 			(uuid "023d1fcc-1c10-4800-aea3-206fb0de7559")
 		)
-		(pin "9"
-			(uuid "9331c5f2-7002-48e5-8950-c96282695400")
-		)
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
@@ -2704,7 +2903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72218b58-01ce-4313-8669-9c7427491873")
-		(property "Reference" "C302"
+		(property "Reference" "C304"
 			(at 140.9763 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2777,7 +2976,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "C302")
+					(reference "C304")
 					(unit 1)
 				)
 			)
@@ -2795,7 +2994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72b31d1e-e54c-4642-b173-8f032c8038e4")
-		(property "Reference" "#PWR0309"
+		(property "Reference" "#PWR0301"
 			(at 116.84 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2856,7 +3055,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0309")
+					(reference "#PWR0301")
 					(unit 1)
 				)
 			)
@@ -3044,7 +3243,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "924164ef-8d59-4ef9-93ab-a54c417b4351")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR0307"
 			(at 137.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3104,7 +3303,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0302")
+					(reference "#PWR0307")
 					(unit 1)
 				)
 			)
@@ -3201,9 +3400,6 @@
 		(pin "6"
 			(uuid "915a154c-b8d2-4a12-a3b6-122641d68aa3")
 		)
-		(pin "9"
-			(uuid "f10ca937-7670-4aa7-a281-96bbbfa6fb33")
-		)
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
@@ -3224,7 +3420,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7325d89-0820-45e6-9eed-674f15489a65")
-		(property "Reference" "#PWR0303"
+		(property "Reference" "#PWR0304"
 			(at 127 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3284,7 +3480,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0303")
+					(reference "#PWR0304")
 					(unit 1)
 				)
 			)
@@ -3542,7 +3738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0277eb0-d62b-46a5-a579-8a504b9e8e1f")
-		(property "Reference" "#PWR0304"
+		(property "Reference" "#PWR0310"
 			(at 147.32 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3602,7 +3798,7 @@
 		(instances
 			(project "inverter_master_pcb"
 				(path "/11a09707-6074-4215-8003-657ba117167d/47d19616-7f3a-4ce3-8ad9-700ffda40a40"
-					(reference "#PWR0304")
+					(reference "#PWR0310")
 					(unit 1)
 				)
 			)
