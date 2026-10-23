@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.95,
-          "width": 0.975
+          "height": 2.1,
+          "width": 1.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -61,7 +61,7 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.0,
-          "min_island_area": 9.99999999996,
+          "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
           "remove_islands": 0,
@@ -72,24 +72,8 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "courtyards_overlap|46080512|97547400|4bb1d60a-b272-4e5b-a40a-a197186264ba|51e7a2c7-275e-4282-a38c-a45e28aeb483",
+          "courtyards_overlap|47709000|97547400|4bb1d60a-b272-4e5b-a40a-a197186264ba|51e7a2c7-275e-4282-a38c-a45e28aeb483",
           "J9 is DNP"
-        ],
-        [
-          "courtyards_overlap|47584381|97547400|31d55213-9bad-48ca-bd9d-4ca8b6b6bc9a|51e7a2c7-275e-4282-a38c-a45e28aeb483",
-          "J9 is DNP"
-        ],
-        [
-          "silk_edge_clearance|39704400|101603192|de5f4f68-2306-4d25-8acf-a986f083babc|2f60da3f-9638-4e8f-b73b-6a24b0940fdd",
-          "Couldn't care less"
-        ],
-        [
-          "silk_edge_clearance|39715751|67932019|de5f4f68-2306-4d25-8acf-a986f083babc|b26dfb8c-2ed0-4fa9-bc24-f7a927921506",
-          "Couldn't care less"
-        ],
-        [
-          "silk_edge_clearance|39742499|80524807|de5f4f68-2306-4d25-8acf-a986f083babc|1d7c11c1-5018-4d08-a26a-7afa020d1cf2",
-          "Couldn't care less"
         ]
       ],
       "meta": {
@@ -682,7 +666,7 @@
         "uuid": "56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
       }
     ],
-    "used_designators": "R1-26,J1-9,U1-4,D1-2,#PWR1-20,C1-26,FB1-2",
+    "used_designators": "R1-26,J1-9,U1-4,D1-2,#PWR1-24,5V1,C1-26,FB1-2,H1-4,TP1-14,12V1,nFLT_H1,nFLT_L1,nRST_H1,nRST_L1,PWM_H1,PWM_L1,RDY_H1,RDY_L1,TEMP_H1,TEMP_L1",
     "variants": []
   },
   "sheets": [
