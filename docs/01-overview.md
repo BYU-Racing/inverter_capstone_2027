@@ -37,6 +37,12 @@ It will be validated in stages, from low-voltage bring-up to full power on the E
 
 ## Schedule
 
+### This has all been thrown out the window
+Dr. Schultz, the EE department representative, has requested some changes.
+Rather than following the normal capstone process, which is designed for ME projects, we are going to iterate fast and break things.
+Week of October 19, we ordered initial boards for the resolver board, the HV board, the gate driver board, and the control board. We are planning to build these boards and test them with both high voltage and high power, then once we have a battery we can test both simultaneously.
+I don't believe that we have quite updated our timeline to reflect these changes yet.
+
 | Dates | Activities |
 |---|---|
 | Sep 30 – Oct 6 | Submit requirements. KSMs to sponsors. Check if 48 MHz STM32 is enough for FOC. Start 200 A current vs. time curve. |
