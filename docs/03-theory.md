@@ -19,11 +19,11 @@ In our design each "switch" is three MOSFETs in parallel, and each half bridge i
 > [!WARNING]
 > **Shoot-through**
 >
-> The high and low switch of a leg must **never** be on at the same time; that shorts the DC bus. The controller inserts a **dead time** between turning one off and the other on, and the UCC21750's IN+/IN− interlock blocks it in hardware too.
+> The high and low switch of a leg must **never** be on at the same time; that shorts the DC bus. The controller inserts **dead time** between turning one off and the other on, ~~and the UCC21750's IN+/IN− interlock blocks it in hardware too~~ .
 
 ### PWM: making AC out of DC
 
-Each leg switches its node between DC+ and DC− tens of thousands of times a second (20–50 kHz here). By varying the **duty cycle** (fraction of time the high side is on) sinusoidally, the *average* node voltage becomes a sine wave. The motor's inductance smooths the current into a near-sinusoid.
+Each leg switches its node between DC+ and DC− tens of thousands of times a second (Probably 20–50 kHz here, but as low as possible to decrease switching losses). By varying the **duty cycle** (fraction of time the high side is on) sinusoidally, the *average* node voltage becomes a sine wave. The motor's inductance smooths the current into a near-sinusoid.
 
 - **Modulation index** $m$ sets how big the output sine is compared to the bus.
 ![Sine-triangle PWM](images/pwm.svg)
