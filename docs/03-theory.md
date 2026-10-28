@@ -114,6 +114,34 @@ Resolvers are used in EVs because they are rugged, tolerate heat and vibration, 
 
 The interface circuit (resolver IC vs custom) is an open decision. See [Controls](../controls/README.md#resolver-afe).
 
+The current team resolver is a Smartsyn ts2620n1095e161. This resolver is only rated to 500V, but is driven by a 7V RMS 10KHz sine wave.
+
+Resolver datasheet:
+![[TS2620N1095E161 Datasheet.pdf]]
+
+
+**Resolver Math**
+The resolver is driven by a signal $\sin(\omega t)$.
+The resolver returns 2 signals, $x_1(t)$ and $x_2(t)$. These signals are given by the following:
+$x_1(t)$=$G_1$$\sin(\theta)$$\sin(\omega t)$
+$x_2(t)$=$G_1$$\cos(\theta)$$\sin(\omega t)$
+Where $\theta$ is the electrical angle of the motor
+
+***Interpretation:***
+Assume $G_1 = G_2 = G_n$ and phase shift along the sense path is negligible.
+Sample $x_1(t)$ and $x_2(t)$ in discrete time, stored as $x_1(nT_s)$ and $x_2(nT_s)$. 
+Define $S_n = \sin(\omega n T_s)$.
+
+Multiple samples by $S_n$ and sum them, use $atan2$ on the two sums to return $\theta$ in discrete time.
+$\theta_m[n] = atan2(\sum_{n=0}^{m-1} x_1[n]S_n , \sum_{n=0}^{m-1} x_2[n]S_n)$
+Interpolate $\theta_m$ using a rolling average, or use as is if we can get a sample every clock cycle.
+
+If phase shift isn't negligible:
+$x_1(nT_s)$=$G_1\sin(\theta_m [n])\sin(\omega n T_s) + \omega_1 [n]$
+$x_2(nT_s)$=$G_2\cos(\theta_m [n])\sin(\omega n T_s) + \omega_2 [n]$
+
+![[resolver_notes.png|533]]
+
 ### Further reading
 
 - TI TIDM-02014 reference design (resolver and FOC on a SiC traction inverter).
