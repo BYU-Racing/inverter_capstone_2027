@@ -116,7 +116,7 @@ The interface circuit (resolver IC vs custom) is an open decision. See [Controls
 
 The current team resolver is a Smartsyn ts2620n1095e161. This resolver is only rated to 500V, but is driven by a 7V RMS 10KHz sine wave.
 
-[Resolver Datasheet](TS2620N1095E161 Datasheet.pdf)
+![Resolver Datasheet](TS2620N1095E161_Datasheet.pdf)
 
 **Resolver Math**
 The resolver is driven by a signal $\sin(\omega t)$.
