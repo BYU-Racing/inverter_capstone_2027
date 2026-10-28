@@ -121,9 +121,13 @@ The current team resolver is a Smartsyn ts2620n1095e161. This resolver is only r
 **Resolver Math**
 
 The resolver is driven by a signal $\sin(\omega t)$.
+
 The resolver returns 2 signals, $x_1(t)$ and $x_2(t)$. These signals are given by the following:
+
 $x_1(t)$ = $G_1$ $\sin(\theta)$ $\sin(\omega t)$
+
 $x_2(t)$ = $G_1$ $\cos(\theta)$ $\sin(\omega t)$
+
 Where $\theta$ is the electrical angle of the motor
 
 ***Interpretation:***
@@ -142,9 +146,9 @@ Interpolate $\theta_m$ using a rolling average, or use as is if we can get a sam
 
 If phase shift isn't negligible:
 
-$x_1(nT_s)$=$G_1\sin(\theta_m [n])\sin(\omega n T_s)$ + $\omega_1 [n]$
+$x_1(nT_s)$ = $G_1$ $\sin(\theta_m [n])$ $\sin(\omega n T_s)$ + $\omega_1 [n]$
 
-$x_2(nT_s)$=$G_2\cos(\theta_m [n])\sin(\omega n T_s)$ + $\omega_2 [n]$
+$x_2(nT_s)$ = $G_2$ $\cos(\theta_m [n])$ $\sin(\omega n T_s)$ + $\omega_2 [n]$
 
 ![Resolver Notes](images/resolver_notes.png)
 
