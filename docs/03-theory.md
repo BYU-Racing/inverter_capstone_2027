@@ -116,9 +116,7 @@ The interface circuit (resolver IC vs custom) is an open decision. See [Controls
 
 The current team resolver is a Smartsyn ts2620n1095e161. This resolver is only rated to 500V, but is driven by a 7V RMS 10KHz sine wave.
 
-Resolver datasheet:
-![[TS2620N1095E161 Datasheet.pdf]]
-
+[Resolver Datasheet](TS2620N1095E161 Datasheet.pdf)
 
 **Resolver Math**
 The resolver is driven by a signal $\sin(\omega t)$.
@@ -140,7 +138,7 @@ If phase shift isn't negligible:
 $x_1(nT_s)$=$G_1\sin(\theta_m [n])\sin(\omega n T_s) + \omega_1 [n]$
 $x_2(nT_s)$=$G_2\cos(\theta_m [n])\sin(\omega n T_s) + \omega_2 [n]$
 
-![[resolver_notes.png|533]]
+![Resolver Notes](images/resolver_notes.png)
 
 ### Further reading
 
