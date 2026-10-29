@@ -9,7 +9,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-PROJ_DIR="${1:-power/switches/HV_mosfets_V1}"
+PROJ_DIR="${1:-power/pcb}"
 NAME="${2:-HV_mosfets_V1}"
 OUT="${3:-power/switches/images}"
 
