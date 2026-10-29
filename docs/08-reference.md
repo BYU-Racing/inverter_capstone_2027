@@ -64,7 +64,7 @@ Linked, not stored in the repo. Team copies are in Box.
 **Board images** come straight from KiCad:
 
 ```bash
-bash scripts/export_kicad.sh power/pcb HV_mosfets_V1 power/switches/images
+images/render_images.sh
 ```
 
 Needs KiCad 10's `kicad-cli` on your PATH (on Windows: Git Bash with `C:\Program Files\KiCad\10.0\bin` on PATH), or Docker.
