@@ -6,15 +6,15 @@ Three layers, in priority order: **FSAE rules** (or the car can't compete), **ke
 
 ## FSAE rules that drive the design
 
-| Rule topic | Requirement | Impact on the inverter |
-|---|---|---|
-| Maximum power | ≤ 80 kW from the accumulator | Sized for 80 kW; power limit in firmware |
-| Maximum TS voltage | ≤ 600 VDC | HV parts and clearances designed for 900 V |
-| TS isolation | TS galvanically isolated from GLV | Isolated LV board, gate drivers and sensing |
-| Rain test | Pass the rain test | Waterproof enclosure, sealed connectors |
-| Electrical Systems Form | Motor controller documented and approved | This book supports the ESF |
+| Rule topic              | Requirement                              | Impact on the inverter                      | 2027 FSAE Rule |
+| ----------------------- | ---------------------------------------- | ------------------------------------------- | -------------- |
+| Maximum power           | ≤ 80 kW from the accumulator             | Sized for 80 kW; power limit in firmware    | EV.3.3.1       |
+| Maximum TS voltage      | ≤ 600 VDC                                | HV parts and clearances designed for 900 V  | EV.3.3.2       |
+| TS isolation            | TS galvanically isolated from GLV        | Isolated LV board, gate drivers and sensing | EV.7.5.1       |
+| Rain test               | Pass the rain test                       | Waterproof enclosure, sealed connectors     | EV.7.1.3       |
+| Electrical Systems Form | Motor controller documented and approved | This book supports the ESF                  | EV.2.1         |
 
-**ADD DETAILS HERE:** rule numbers from the 2027 FSAE Rules once published.
+[2027 FSAE Rules](https://www.fsaeonline.com/cdsweb/gen/DownloadDocument.aspx?DocumentID=da79bcb4-0935-4f7b-83d7-0dbb8ce68d38)
 
 ## Key success measures
 
