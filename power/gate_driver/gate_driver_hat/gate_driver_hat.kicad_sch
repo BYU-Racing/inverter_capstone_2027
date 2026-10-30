@@ -5,6 +5,290 @@
 	(uuid "56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c")
 	(paper "A3")
 	(lib_symbols
+		(symbol "Auxiliary_Items:MountingScrew"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingScrew"
+				(at 0 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting screw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting screw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Screw?Generic*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingScrew_0_1"
+				(polyline
+					(pts
+						(xy -0.635 1.27) (xy 0.635 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 1.27) (xy 0.635 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 0.635) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 0) (xy 0.635 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -0.635) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.27) (xy 0.635 1.27) (xy 1.27 1.27) (xy 1.27 2.54) (xy 0.254 2.54) (xy 0.254 1.905)
+						(xy -0.254 1.905) (xy -0.254 2.54) (xy -1.27 2.54) (xy -1.27 1.27) (xy -0.635 1.27) (xy -0.635 -1.27)
+						(xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
@@ -3203,6 +3487,26 @@
 		)
 		(uuid "3743dee6-4076-468a-8c1c-22ef77cb52bf")
 	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 227.076 20.066 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4aec476c-28ea-49ba-ab3e-fa1f6bb17d89")
+	)
+	(text "Math on gate trace length"
+		(exclude_from_sim no)
+		(at 154.94 21.336 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70302a07-6374-4668-a647-7278a045febd")
+	)
 	(text "Quick and dirty ICD"
 		(exclude_from_sim no)
 		(at 379.095 21.59 0)
@@ -3262,6 +3566,25 @@
 			(justify left top)
 		)
 		(uuid "649ce380-10c9-4bf9-944d-e9d1f17ae7ff")
+	)
+	(text_box "Assuming signal velocity in FR4 is 1/2 speed of light in a vaccumn, then 40mm of gate distance is 267nS of delay.\nThis means that we have 1 wavelength at 3.75GHz, so 1/20 lambda is 187.5MHz.\nProvided we drive the FETs under 187.5MHz, the length of gate traces are insignificant.\nOn this board, make all gate traces exactly 1100 mil."
+		(exclude_from_sim no)
+		(at 110.49 24.765 0)
+		(size 88.265 16.51)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a05367c3-2df9-43ac-9d18-707fb10074fc")
 	)
 	(text_box "FETs have recommended turn on of 12V to 18V, recommended turn off of 0V to -5V."
 		(exclude_from_sim no)
@@ -3348,6 +3671,12 @@
 		(uuid "13711999-78d5-42db-a276-dd497b84e2e8")
 	)
 	(junction
+		(at 330.2 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16eb9043-f2e4-4988-a180-a70a9ce0881f")
+	)
+	(junction
 		(at 104.14 247.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3378,16 +3707,34 @@
 		(uuid "2bd54b2f-eb21-43e9-a978-6d414f140cf9")
 	)
 	(junction
-		(at 358.14 124.46)
+		(at 363.22 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d9d0a94-307a-4541-b274-e8de0dc406ac")
+	)
+	(junction
+		(at 160.02 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ea0a17f-de4c-48dc-aa4f-91de30bd78ea")
+	)
+	(junction
+		(at 139.7 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ee42824-bb36-4aed-822a-ab5e002718d2")
 	)
 	(junction
 		(at 149.86 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ff92d78-7a0b-4a49-a7f6-9406090a077c")
+	)
+	(junction
+		(at 342.9 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30b45fa4-91f7-49e8-b720-57bc9845d1bd")
 	)
 	(junction
 		(at 269.24 210.82)
@@ -3462,6 +3809,12 @@
 		(uuid "53335c83-c636-4dc8-b384-dbd60aa4bc3b")
 	)
 	(junction
+		(at 330.2 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "547268b2-f0c9-428d-99b2-8fdd010e6777")
+	)
+	(junction
 		(at 118.11 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3480,12 +3833,6 @@
 		(uuid "57512096-5a1c-4b17-b022-fc1c3596db75")
 	)
 	(junction
-		(at 165.1 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "597fd2b6-b2af-4729-9bcd-1462f5c6ae2e")
-	)
-	(junction
 		(at 109.22 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3498,16 +3845,16 @@
 		(uuid "5de2d8d8-39fb-4cf9-9fdf-0ea6998cb092")
 	)
 	(junction
-		(at 154.94 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6084b8fd-063c-43b9-a331-b21b2f84f0c4")
-	)
-	(junction
 		(at 261.62 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62e69f97-93b8-4c1f-b2e4-f36bf3f91854")
+	)
+	(junction
+		(at 154.94 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "636d70c6-dab2-4446-a94a-8accaec8ccbb")
 	)
 	(junction
 		(at 269.24 215.9)
@@ -3516,19 +3863,19 @@
 		(uuid "637f8748-0173-4661-91fb-415756e67430")
 	)
 	(junction
+		(at 168.91 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6405b227-dd53-45fa-a635-1b02c51980af")
+	)
+	(junction
 		(at 69.85 234.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64079ce5-52ed-4f93-97ea-f5b9e95741aa")
 	)
 	(junction
-		(at 325.12 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "644acb78-f718-400f-9725-f9c541cd8518")
-	)
-	(junction
-		(at 191.77 111.76)
+		(at 198.12 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67d1dc7b-ffe9-4c56-91af-01b91a25da27")
@@ -3540,7 +3887,7 @@
 		(uuid "6a7e8710-5515-40a1-9f83-e6060580dc0b")
 	)
 	(junction
-		(at 187.96 124.46)
+		(at 194.31 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6bb31d05-ac64-42d0-bcfa-5388c8bd0a6b")
@@ -3552,19 +3899,13 @@
 		(uuid "6be9672a-6139-4641-9ecd-a24156514206")
 	)
 	(junction
-		(at 165.1 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6cd313c6-7762-4535-942c-696b304ddca2")
-	)
-	(junction
 		(at 44.45 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e184371-f27c-4781-9051-696d70f5b0d2")
 	)
 	(junction
-		(at 353.06 111.76)
+		(at 358.14 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70a29cad-a43b-4898-a719-9bd217adb669")
@@ -3580,6 +3921,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74e1dcfb-dadd-470f-bc91-3fce28993d1e")
+	)
+	(junction
+		(at 335.28 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ac7baf3-a21b-4d9c-a9db-30cc201de25e")
+	)
+	(junction
+		(at 335.28 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7af69bbe-cf80-4b44-80e8-37b0eec9bbc0")
 	)
 	(junction
 		(at 104.14 227.33)
@@ -3600,28 +3953,28 @@
 		(uuid "80a0162c-569c-4735-86d2-07c95d1e25d4")
 	)
 	(junction
+		(at 309.88 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82d83174-da1e-4316-b260-482e64afeacd")
+	)
+	(junction
+		(at 165.1 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87ed2666-011b-4e3d-babd-48cd78150968")
+	)
+	(junction
 		(at 78.74 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88020db0-6a20-43aa-9393-94ff0bff0629")
 	)
 	(junction
-		(at 325.12 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a793355-b587-4049-a53e-d3266785d114")
-	)
-	(junction
 		(at 104.14 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8bbc68c9-9eb4-4304-baf6-ee16882e261d")
-	)
-	(junction
-		(at 330.2 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ce073b0-a94a-4fcb-8891-a22af2fbfb10")
 	)
 	(junction
 		(at 375.92 196.85)
@@ -3642,12 +3995,6 @@
 		(uuid "96b2a728-8fc5-49f9-808c-10bc22f3bebd")
 	)
 	(junction
-		(at 160.02 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99238cbb-c9bc-481e-b35c-1e74bc2d7606")
-	)
-	(junction
 		(at 269.24 218.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3666,6 +4013,12 @@
 		(uuid "9bf6411b-ca5d-48da-9cf3-0b5c6aafa0fb")
 	)
 	(junction
+		(at 172.72 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9bf744ee-f511-46c8-9102-f16ab0b3b78b")
+	)
+	(junction
 		(at 78.74 245.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3682,6 +4035,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9c7c4cd9-cf09-4553-9dc2-a6ce71ca3970")
+	)
+	(junction
+		(at 339.09 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0015980-2c7f-4ca8-a8af-7b3c0652ed3a")
 	)
 	(junction
 		(at 340.36 218.44)
@@ -3780,7 +4139,7 @@
 		(uuid "b9eb80d1-5a7c-4ee9-b002-e022904c0601")
 	)
 	(junction
-		(at 361.95 111.76)
+		(at 367.03 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc7cac09-e5df-4bee-a0a2-85bf59c184e1")
@@ -3828,13 +4187,19 @@
 		(uuid "c8cb2076-11d8-4ce1-9953-daa09ecda361")
 	)
 	(junction
+		(at 165.1 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "caf5abe6-776b-4c67-b1a3-e73c21695840")
+	)
+	(junction
 		(at 294.64 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb169d49-b2f9-4f6f-94c2-ac0962b3a02d")
 	)
 	(junction
-		(at 182.88 111.76)
+		(at 189.23 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc73ed52-d0b5-489f-bc66-406a421c80ee")
@@ -3850,6 +4215,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1c90108-d251-419f-8022-a0f124949cdd")
+	)
+	(junction
+		(at 325.12 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d341a365-faf5-4639-ae11-803d1acb3c80")
 	)
 	(junction
 		(at 156.21 232.41)
@@ -3882,12 +4253,6 @@
 		(uuid "dd47d3f4-f9ef-4cfb-892e-24b7402fe896")
 	)
 	(junction
-		(at 335.28 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de3275ef-2267-4058-902a-66e030f0ce86")
-	)
-	(junction
 		(at 78.74 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3898,12 +4263,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0d8ba1e-028f-45c4-a095-bb8c677e902e")
-	)
-	(junction
-		(at 330.2 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2c824d3-bd8b-443a-b06f-4e3025274a77")
 	)
 	(junction
 		(at 294.64 205.74)
@@ -3918,16 +4277,16 @@
 		(uuid "e70bba24-4fb6-4c44-a812-b616ce976409")
 	)
 	(junction
-		(at 335.28 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec0ca7d6-99cf-4d2b-9dca-7acad506b548")
-	)
-	(junction
 		(at 279.4 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed83317c-f0b6-488e-babb-dfedd23bd2ce")
+	)
+	(junction
+		(at 325.12 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f435a1df-cb8f-4671-afa7-c43b11f06c6d")
 	)
 	(junction
 		(at 340.36 231.14)
@@ -3983,7 +4342,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 129.54) (xy 339.09 129.54)
+			(xy 335.28 129.54) (xy 346.71 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4123,6 +4482,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 27.94) (xy 255.27 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "100422a3-cfb0-4cbc-b03a-3dadbb74dfbf")
+	)
+	(wire
+		(pts
 			(xy 44.45 35.56) (xy 46.99 35.56)
 		)
 		(stroke
@@ -4153,23 +4522,13 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 124.46) (xy 168.91 124.46)
+			(xy 154.94 124.46) (xy 172.72 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "111f5744-c550-451e-b675-d15a173803c0")
-	)
-	(wire
-		(pts
-			(xy 325.12 111.76) (xy 330.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11e0ae4c-4a5c-4394-a24b-91ff0fa83bcc")
 	)
 	(wire
 		(pts
@@ -4213,7 +4572,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 124.46) (xy 358.14 124.46)
+			(xy 367.03 124.46) (xy 363.22 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4333,16 +4692,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 111.76) (xy 335.28 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b6127c8-4729-4e80-8884-877de3c8b517")
-	)
-	(wire
-		(pts
 			(xy 271.78 210.82) (xy 269.24 210.82)
 		)
 		(stroke
@@ -4380,6 +4729,16 @@
 			(type default)
 		)
 		(uuid "1cee5eed-83c4-4c6c-a8aa-70398a78eaef")
+	)
+	(wire
+		(pts
+			(xy 342.9 124.46) (xy 346.71 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d12479c-010a-4725-8104-1915a05e6212")
 	)
 	(wire
 		(pts
@@ -4563,6 +4922,16 @@
 	)
 	(wire
 		(pts
+			(xy 335.28 129.54) (xy 335.28 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "288703a9-02c1-4cf8-9ddc-094813fe9c4c")
+	)
+	(wire
+		(pts
 			(xy 269.24 109.22) (xy 271.78 109.22)
 		)
 		(stroke
@@ -4593,7 +4962,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 111.76) (xy 194.31 111.76)
+			(xy 198.12 111.76) (xy 200.66 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4610,6 +4979,16 @@
 			(type default)
 		)
 		(uuid "2c173b7a-d702-4d1c-ae86-811e51199b2d")
+	)
+	(wire
+		(pts
+			(xy 248.92 27.94) (xy 248.92 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e2551c2-3132-486c-bd5b-af36318f8f12")
 	)
 	(wire
 		(pts
@@ -4650,6 +5029,16 @@
 			(type default)
 		)
 		(uuid "2fb4272e-7da4-4530-a92c-58d399276808")
+	)
+	(wire
+		(pts
+			(xy 172.72 124.46) (xy 175.26 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "306a1dd7-48ba-4d18-85d1-2197ca98e75f")
 	)
 	(wire
 		(pts
@@ -4733,7 +5122,7 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 124.46) (xy 339.09 124.46)
+			(xy 325.12 124.46) (xy 342.9 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4770,6 +5159,26 @@
 			(type default)
 		)
 		(uuid "3a305fb5-51eb-411a-b00a-e869a30b9029")
+	)
+	(wire
+		(pts
+			(xy 339.09 127) (xy 346.71 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3acd3fa4-50a7-4ab6-b5ad-f93ff995ebc6")
+	)
+	(wire
+		(pts
+			(xy 139.7 109.22) (xy 143.51 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aeb969b-8745-4d2c-a84a-1f0efccd9407")
 	)
 	(wire
 		(pts
@@ -4833,7 +5242,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 124.46) (xy 358.14 124.46)
+			(xy 358.14 124.46) (xy 363.22 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4883,7 +5292,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 121.92) (xy 191.77 124.46)
+			(xy 198.12 121.92) (xy 198.12 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4943,7 +5352,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 124.46) (xy 187.96 124.46)
+			(xy 198.12 124.46) (xy 194.31 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4973,7 +5382,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 124.46) (xy 187.96 124.46)
+			(xy 189.23 124.46) (xy 194.31 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5133,7 +5542,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 121.92) (xy 182.88 124.46)
+			(xy 189.23 121.92) (xy 189.23 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5273,6 +5682,26 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 27.94) (xy 242.57 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b3ca14-7394-46f8-a444-f68393b62187")
+	)
+	(wire
+		(pts
+			(xy 165.1 129.54) (xy 165.1 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55ff314a-862c-48ab-95fb-484bdc00e0d3")
+	)
+	(wire
+		(pts
 			(xy 101.6 247.65) (xy 104.14 247.65)
 		)
 		(stroke
@@ -5373,7 +5802,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 121.92) (xy 361.95 124.46)
+			(xy 367.03 121.92) (xy 367.03 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5420,6 +5849,16 @@
 			(type default)
 		)
 		(uuid "5cd3a80d-f9d3-4a7e-a92f-4708dad2832b")
+	)
+	(wire
+		(pts
+			(xy 342.9 124.46) (xy 342.9 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e0e82ee-14f0-4292-b42b-bf915f7378c1")
 	)
 	(wire
 		(pts
@@ -5513,6 +5952,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 27.94) (xy 261.62 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64bba3d1-ebfa-4f00-a2d8-83321a6bdfb4")
+	)
+	(wire
+		(pts
 			(xy 41.91 22.86) (xy 41.91 33.02)
 		)
 		(stroke
@@ -5543,7 +5992,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 111.76) (xy 361.95 114.3)
+			(xy 367.03 111.76) (xy 367.03 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5690,6 +6139,16 @@
 			(type default)
 		)
 		(uuid "6de32b8a-ed79-40a2-b200-90ef7dae85a9")
+	)
+	(wire
+		(pts
+			(xy 168.91 127) (xy 168.91 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e0bdaca-cf70-4e98-9a14-1eb15cab9f1c")
 	)
 	(wire
 		(pts
@@ -5903,6 +6362,26 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 27.94) (xy 274.32 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e97ad0c-7db7-40b7-bf73-3d7ba5ec1c4f")
+	)
+	(wire
+		(pts
+			(xy 330.2 111.76) (xy 335.28 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ea325f3-cdb3-4a0b-a29a-414d3ad01d6d")
+	)
+	(wire
+		(pts
 			(xy 330.2 36.83) (xy 334.01 36.83)
 		)
 		(stroke
@@ -5980,6 +6459,16 @@
 			(type default)
 		)
 		(uuid "85527752-3e40-4240-bee7-3d04fb1d04d6")
+	)
+	(wire
+		(pts
+			(xy 325.12 111.76) (xy 330.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85a36572-c9b0-4411-9f13-dc70a2ba5ff9")
 	)
 	(wire
 		(pts
@@ -6073,7 +6562,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 124.46) (xy 358.14 127)
+			(xy 363.22 124.46) (xy 363.22 127)
 		)
 		(stroke
 			(width 0)
@@ -6143,7 +6632,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 111.76) (xy 364.49 111.76)
+			(xy 367.03 111.76) (xy 369.57 111.76)
 		)
 		(stroke
 			(width 0)
@@ -6170,6 +6659,16 @@
 			(type default)
 		)
 		(uuid "926eef19-1ce3-48a0-8440-8e5927b41c57")
+	)
+	(wire
+		(pts
+			(xy 335.28 111.76) (xy 358.14 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9311de0c-a6ce-4bf2-af12-ff8dd2d32832")
 	)
 	(wire
 		(pts
@@ -6203,7 +6702,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 121.92) (xy 353.06 124.46)
+			(xy 358.14 121.92) (xy 358.14 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6263,7 +6762,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 129.54) (xy 168.91 129.54)
+			(xy 165.1 129.54) (xy 175.26 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6413,16 +6912,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 111.76) (xy 182.88 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4e7249d-819b-4071-8727-637b4e3ecf60")
-	)
-	(wire
-		(pts
 			(xy 340.36 198.12) (xy 346.71 198.12)
 		)
 		(stroke
@@ -6553,7 +7042,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 124.46) (xy 187.96 127)
+			(xy 194.31 124.46) (xy 194.31 127)
 		)
 		(stroke
 			(width 0)
@@ -6670,16 +7159,6 @@
 			(type default)
 		)
 		(uuid "b457a132-25e7-463b-9c65-842d4428c3a3")
-	)
-	(wire
-		(pts
-			(xy 335.28 111.76) (xy 353.06 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4cf649b-1b46-4785-9c74-8aa2a2540ac1")
 	)
 	(wire
 		(pts
@@ -6863,6 +7342,16 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 127) (xy 339.09 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0556e6a-7fcf-44b8-93e0-9ad2562713f1")
+	)
+	(wire
+		(pts
 			(xy 292.1 203.2) (xy 294.64 203.2)
 		)
 		(stroke
@@ -7013,7 +7502,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 111.76) (xy 182.88 114.3)
+			(xy 189.23 111.76) (xy 189.23 114.3)
 		)
 		(stroke
 			(width 0)
@@ -7040,6 +7529,16 @@
 			(type default)
 		)
 		(uuid "c8328f2c-2bc8-49b1-97d4-9616f096e63a")
+	)
+	(wire
+		(pts
+			(xy 172.72 124.46) (xy 172.72 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8486059-20d1-4a2b-ba6d-22bed1567c5c")
 	)
 	(wire
 		(pts
@@ -7223,6 +7722,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 27.94) (xy 267.97 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b56d04-4eb0-4789-8add-4bfa2dcc3a01")
+	)
+	(wire
+		(pts
 			(xy 346.71 195.58) (xy 346.71 198.12)
 		)
 		(stroke
@@ -7260,6 +7769,16 @@
 			(type default)
 		)
 		(uuid "d3b404d2-d95b-4c4a-957f-b40c6125643a")
+	)
+	(wire
+		(pts
+			(xy 168.91 127) (xy 175.26 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d40be789-bf3a-41f4-b990-6b2ae9f61a05")
 	)
 	(wire
 		(pts
@@ -7403,7 +7922,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 111.76) (xy 191.77 114.3)
+			(xy 198.12 111.76) (xy 198.12 114.3)
 		)
 		(stroke
 			(width 0)
@@ -7573,6 +8092,16 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 109.22) (xy 312.42 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e720f6b3-9411-4313-9a92-ad02271439e5")
+	)
+	(wire
+		(pts
 			(xy 260.35 210.82) (xy 260.35 213.36)
 		)
 		(stroke
@@ -7633,7 +8162,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 111.76) (xy 361.95 111.76)
+			(xy 358.14 111.76) (xy 367.03 111.76)
 		)
 		(stroke
 			(width 0)
@@ -7973,6 +8502,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 111.76) (xy 189.23 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa6039d1-7e2f-4ec2-9e2f-7cbabe6e30e6")
+	)
+	(wire
+		(pts
 			(xy 78.74 227.33) (xy 78.74 229.87)
 		)
 		(stroke
@@ -7983,7 +8522,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 111.76) (xy 353.06 114.3)
+			(xy 358.14 111.76) (xy 358.14 114.3)
 		)
 		(stroke
 			(width 0)
@@ -8083,7 +8622,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 111.76) (xy 191.77 111.76)
+			(xy 189.23 111.76) (xy 198.12 111.76)
 		)
 		(stroke
 			(width 0)
@@ -13817,7 +14356,7 @@
 	)
 	(global_label "nFLT_L"
 		(shape output)
-		(at 339.09 127 0)
+		(at 346.71 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13827,7 +14366,7 @@
 		)
 		(uuid "1d252183-87dc-405b-bf73-0cb4f9a4bcdd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 348.3042 127 0)
+			(at 355.9242 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14009,7 +14548,7 @@
 	)
 	(global_label "nRST_L"
 		(shape output)
-		(at 339.09 124.46 0)
+		(at 346.71 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14019,7 +14558,7 @@
 		)
 		(uuid "3422dcc1-c09f-409e-8ccf-b36b25251999")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 348.667 124.46 0)
+			(at 356.287 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14127,6 +14666,30 @@
 			)
 		)
 	)
+	(global_label "PWM_H"
+		(shape output)
+		(at 242.57 30.48 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a48e05b-a6ca-46e9-b073-7d77b71f156b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 39.9361 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "RLIM_L"
 		(shape input)
 		(at 327.66 218.44 180)
@@ -14177,7 +14740,7 @@
 	)
 	(global_label "nRST_H"
 		(shape output)
-		(at 168.91 124.46 0)
+		(at 175.26 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14187,7 +14750,7 @@
 		)
 		(uuid "61c932ae-09c0-4b6f-9374-a839b6d3902f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.7894 124.46 0)
+			(at 185.1394 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14321,7 +14884,7 @@
 	)
 	(global_label "TEMP_H"
 		(shape output)
-		(at 139.7 109.22 0)
+		(at 143.51 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14331,7 +14894,7 @@
 		)
 		(uuid "73dbadb1-91bc-454f-8c35-a3661dec1ef1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 149.8213 109.22 0)
+			(at 153.6313 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14369,7 +14932,7 @@
 	)
 	(global_label "nFLT_H"
 		(shape output)
-		(at 168.91 127 0)
+		(at 175.26 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14379,7 +14942,7 @@
 		)
 		(uuid "7baed25b-12cb-45d9-9467-c10c9ff8fb13")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.4266 127 0)
+			(at 184.7766 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14465,7 +15028,7 @@
 	)
 	(global_label "TEMP_L"
 		(shape output)
-		(at 309.88 109.22 0)
+		(at 312.42 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14475,7 +15038,7 @@
 		)
 		(uuid "7fe58aa1-f9fc-408a-bede-8f17ba52207c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 319.6989 109.22 0)
+			(at 322.2389 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14607,6 +15170,30 @@
 			)
 		)
 	)
+	(global_label "PWM_L"
+		(shape output)
+		(at 248.92 30.48 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8bc8f339-8287-475c-a9f6-d58866704bd6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 39.6337 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "RLIM_L"
 		(shape output)
 		(at 294.64 198.12 0)
@@ -14633,7 +15220,7 @@
 	)
 	(global_label "RDY_L"
 		(shape output)
-		(at 339.09 129.54 0)
+		(at 346.71 129.54 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14643,7 +15230,7 @@
 		)
 		(uuid "93020d87-20bf-4aaf-babc-71e9e002a81c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 347.6995 129.54 0)
+			(at 355.3195 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15281,7 +15868,7 @@
 	)
 	(global_label "RDY_H"
 		(shape output)
-		(at 168.91 129.54 0)
+		(at 175.26 129.54 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15291,7 +15878,7 @@
 		)
 		(uuid "f501963b-00a9-4557-8f09-8a4288210d39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.8219 129.54 0)
+			(at 184.1719 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15401,7 +15988,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_US")
-		(at 361.95 118.11 0)
+		(at 367.03 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15411,7 +15998,7 @@
 		(dnp no)
 		(uuid "022aaedd-db70-47a7-9514-e790bc483438")
 		(property "Reference" "C26"
-			(at 363.22 115.57 0)
+			(at 368.3 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15422,7 +16009,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 363.728 120.65 0)
+			(at 368.808 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15433,7 +16020,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 361.95 118.11 0)
+			(at 367.03 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15444,7 +16031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 361.95 118.11 0)
+			(at 367.03 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15455,7 +16042,7 @@
 			)
 		)
 		(property "Description" "capacitor, US symbol"
-			(at 361.95 118.11 0)
+			(at 367.03 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15475,6 +16062,85 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 255.27 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "025538da-7ca4-4e90-87db-68d4d4e467a7")
+		(property "Reference" "TP11"
+			(at 253.746 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 257.81 25.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 260.35 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 255.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12f039c3-ea15-439c-990f-53e8a01d23d2")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -15637,7 +16303,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_US")
-		(at 182.88 118.11 0)
+		(at 189.23 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15647,7 +16313,7 @@
 		(dnp no)
 		(uuid "0b8d767c-61b3-4425-9155-4026f87eca88")
 		(property "Reference" "C21"
-			(at 184.15 115.57 0)
+			(at 190.5 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15658,7 +16324,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 184.658 120.65 0)
+			(at 191.008 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15669,7 +16335,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 182.88 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15680,7 +16346,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15691,7 +16357,7 @@
 			)
 		)
 		(property "Description" "capacitor, US symbol"
-			(at 182.88 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15797,7 +16463,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_US")
-		(at 353.06 118.11 0)
+		(at 358.14 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15807,7 +16473,7 @@
 		(dnp no)
 		(uuid "0eb43f0a-88e2-416b-9803-34aa3b25e465")
 		(property "Reference" "C25"
-			(at 354.33 115.57 0)
+			(at 359.41 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15818,7 +16484,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 354.838 120.65 0)
+			(at 359.918 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15829,7 +16495,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 353.06 118.11 0)
+			(at 358.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15840,7 +16506,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 118.11 0)
+			(at 358.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15851,7 +16517,7 @@
 			)
 		)
 		(property "Description" "capacitor, US symbol"
-			(at 353.06 118.11 0)
+			(at 358.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16038,7 +16704,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 364.49 111.76 270)
+		(at 369.57 111.76 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16049,7 +16715,7 @@
 		(fields_autoplaced yes)
 		(uuid "119fe067-ceb1-4e5e-a20d-4a5e8c9caf23")
 		(property "Reference" "#PWR08"
-			(at 360.68 111.76 0)
+			(at 365.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16060,7 +16726,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 368.3 111.7599 90)
+			(at 373.38 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16071,7 +16737,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 364.49 111.76 0)
+			(at 369.57 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16082,7 +16748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 111.76 0)
+			(at 369.57 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16093,7 +16759,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 364.49 111.76 0)
+			(at 369.57 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16196,7 +16862,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 194.31 111.76 270)
+		(at 200.66 111.76 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16207,7 +16873,7 @@
 		(fields_autoplaced yes)
 		(uuid "16ca596c-af46-4ded-88b0-ced24f33d01b")
 		(property "Reference" "#PWR07"
-			(at 190.5 111.76 0)
+			(at 196.85 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16218,7 +16884,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 198.12 111.7599 90)
+			(at 204.47 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16229,7 +16895,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 111.76 0)
+			(at 200.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16240,7 +16906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 111.76 0)
+			(at 200.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16251,7 +16917,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 194.31 111.76 0)
+			(at 200.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16268,6 +16934,85 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 342.9 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19e4f549-1fe4-40a9-8095-9bb51533e613")
+		(property "Reference" "TP7"
+			(at 344.424 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 340.36 134.1121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 337.82 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 342.9 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "033b316d-cc6d-4c52-91c3-e2c3f7a5767c")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -16428,6 +17173,164 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 168.91 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c16550f-db6e-4e40-98e6-bce0338a5225")
+		(property "Reference" "TP3"
+			(at 170.434 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 166.37 134.1121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 163.83 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 168.91 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4db04ae-6ee1-49cb-8730-c515014d7482")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 261.62 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1edeadf9-b256-4ed6-91a8-65c34135e91d")
+		(property "Reference" "TP12"
+			(at 260.096 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 264.16 25.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 266.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 261.62 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6060a6ad-dd71-4b47-9d9c-32017b48237e")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -16703,7 +17606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Diode_SMD:D_SOD-128"
 			(at 243.84 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -17029,6 +17932,85 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 165.1 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ac3102e-f724-4bb9-a437-ade442e5a8f7")
+		(property "Reference" "TP2"
+			(at 166.624 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 162.56 134.1121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 160.02 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 165.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "779ab3b4-25fe-4d95-992f-3c4c6e59d1cb")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -17395,6 +18377,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3887bde0-6046-412e-a245-3131cabe8b07")
+		(property "Reference" "TP1"
+			(at 138.176 103.886 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 142.24 107.1879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 144.78 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 139.7 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "970d93d6-55c7-40bf-8bfc-6230c13c8124")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_US")
 		(at 185.42 224.79 0)
 		(unit 1)
@@ -17549,6 +18610,82 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Auxiliary_Items:MountingScrew")
+		(at 232.41 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43cffefb-4158-4572-aa5b-ce66e653758e")
+		(property "Reference" "H4"
+			(at 232.41 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingScrew"
+			(at 232.41 28.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+			(at 232.41 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting screw"
+			(at 232.41 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -17793,7 +18930,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 358.14 127 0)
+		(at 363.22 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17804,7 +18941,7 @@
 		(fields_autoplaced yes)
 		(uuid "4907f985-7550-4b25-b820-f2154358bce9")
 		(property "Reference" "#PWR020"
-			(at 358.14 133.35 0)
+			(at 363.22 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17815,7 +18952,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 358.14 132.08 0)
+			(at 363.22 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17825,7 +18962,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 358.14 127 0)
+			(at 363.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17836,7 +18973,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 127 0)
+			(at 363.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17847,7 +18984,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 358.14 127 0)
+			(at 363.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18384,7 +19521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Diode_SMD:D_SOD-128"
 			(at 73.66 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19701,6 +20838,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 274.32 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83d07ded-7b30-4d37-93ed-f28f1386b108")
+		(property "Reference" "TP14"
+			(at 272.796 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 276.86 25.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 279.4 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 274.32 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a68c7213-e848-4a52-871c-0c1b09ca908e")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 149.86 226.06 180)
 		(unit 1)
@@ -19774,6 +20990,84 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 267.97 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "86b4b7f3-2d36-438c-831a-3b7c52cddcdf")
+		(property "Reference" "#PWR023"
+			(at 267.97 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 267.97 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30e9813d-cb09-4442-9bd9-1b16ada3e8b7")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -19859,6 +21153,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 255.27 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89c4cbd5-8bc1-4da6-9f42-4366589befce")
+		(property "Reference" "#PWR021"
+			(at 255.27 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 255.27 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 255.27 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4736b4ef-cac8-4cbd-b577-7a1779e663b8")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 52.07 22.86 0)
 		(unit 1)
@@ -19935,6 +21307,318 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 248.92 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ef3f958-05c3-4539-b865-af4c210fa527")
+		(property "Reference" "TP10"
+			(at 247.396 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 251.46 25.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 254 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 248.92 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59ed08df-23fe-48a8-8a51-e858d2cae141")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 309.88 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92b3d2ee-6070-4375-962c-dc45d47a402f")
+		(property "Reference" "TP8"
+			(at 308.356 103.886 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 312.42 107.1879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 314.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 309.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cde49569-eaf9-4deb-8f6c-4974459d41ed")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Auxiliary_Items:MountingScrew")
+		(at 220.98 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9412632f-2ccf-4480-8e37-350bccefd818")
+		(property "Reference" "H1"
+			(at 220.98 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingScrew"
+			(at 220.98 28.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+			(at 220.98 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting screw"
+			(at 220.98 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 274.32 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94d35fe7-b43e-46dc-8b7f-1303cdacc4c0")
+		(property "Reference" "#PWR024"
+			(at 274.32 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 274.32 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f418b6e4-5de1-4a18-82d0-bd31c0c52ccc")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -20258,7 +21942,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 187.96 127 0)
+		(at 194.31 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20269,7 +21953,7 @@
 		(fields_autoplaced yes)
 		(uuid "a391fc99-d600-409a-915b-8c502062462a")
 		(property "Reference" "#PWR019"
-			(at 187.96 133.35 0)
+			(at 194.31 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20280,7 +21964,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 187.96 132.08 0)
+			(at 194.31 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20290,7 +21974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 127 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20301,7 +21985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 127 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20312,7 +21996,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 127 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20329,6 +22013,85 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 267.97 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7b9df4d-4cd3-48cb-8ea7-091c7055e4d9")
+		(property "Reference" "TP13"
+			(at 266.446 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 270.51 25.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 273.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 267.97 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2226277-21b9-4d66-afca-15d286bf5073")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -20410,6 +22173,163 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 339.09 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adc3dce3-00a0-48ed-bf9d-3ea0d8e69651")
+		(property "Reference" "TP6"
+			(at 340.614 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 336.55 134.1121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 334.01 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 339.09 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e0e0f2e-a178-4f8f-bf2d-7912eea2e2ca")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 261.62 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af000b79-5b87-4b8a-86ff-4c606337e97a")
+		(property "Reference" "#PWR022"
+			(at 261.62 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 261.62 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.62 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 261.62 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3c6eb2c-7308-447d-9097-14354ecb45af")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -21893,7 +23813,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_US")
-		(at 191.77 118.11 0)
+		(at 198.12 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21903,7 +23823,7 @@
 		(dnp no)
 		(uuid "d924260a-5262-4896-8795-311ee84da3dd")
 		(property "Reference" "C22"
-			(at 193.04 115.57 0)
+			(at 199.39 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21914,7 +23834,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 193.548 120.65 0)
+			(at 199.898 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21925,7 +23845,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 191.77 118.11 0)
+			(at 198.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21936,7 +23856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 118.11 0)
+			(at 198.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21947,7 +23867,7 @@
 			)
 		)
 		(property "Description" "capacitor, US symbol"
-			(at 191.77 118.11 0)
+			(at 198.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22052,6 +23972,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 335.28 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db026fe1-b5b9-4657-84a2-e46554dc06b0")
+		(property "Reference" "TP5"
+			(at 336.804 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 332.74 134.1121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 330.2 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 335.28 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd4481f1-6a7e-408f-971c-0e7dd5a75fb0")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 242.57 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd8415a6-7614-45ed-bbc9-a39f7580b1ed")
+		(property "Reference" "TP9"
+			(at 241.046 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 245.11 25.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 247.65 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 242.57 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a545df13-bd13-4a8e-aafd-4494cf81a7aa")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 36.83 43.18 90)
 		(unit 1)
@@ -22126,6 +24204,82 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "FB2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Auxiliary_Items:MountingScrew")
+		(at 228.6 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0f17940-924a-485d-82b5-b95a4faca209")
+		(property "Reference" "H3"
+			(at 228.6 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingScrew"
+			(at 228.6 28.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+			(at 228.6 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting screw"
+			(at 228.6 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -22368,6 +24522,85 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 172.72 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed857934-a5c0-4087-b75c-85845019c085")
+		(property "Reference" "TP4"
+			(at 174.244 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 170.18 134.1121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 167.64 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 172.72 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01dda3ff-7c26-4384-a845-785a50d0ae31")
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -22866,6 +25099,82 @@
 			(project "gate_driver_hat"
 				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Auxiliary_Items:MountingScrew")
+		(at 224.79 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa2037bf-33f8-489d-ae68-7c08f376ce29")
+		(property "Reference" "H2"
+			(at 224.79 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingScrew"
+			(at 224.79 28.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+			(at 224.79 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting screw"
+			(at 224.79 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "gate_driver_hat"
+				(path "/56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
+					(reference "H2")
 					(unit 1)
 				)
 			)

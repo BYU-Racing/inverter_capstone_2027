@@ -49,11 +49,11 @@ Everything on the LV board is galvanically isolated from the tractive system (`L
 
 ## Interfaces
 
-| Interface | Between | Details |
-|---|---|---|
-| DC input | Accumulator → DC link | Connector / busbar: **ADD DETAILS HERE** |
-| Phase outputs | HV boards → Emrax 228 | Connector / lug: **ADD DETAILS HERE** |
-| HV board ↔ LV board | Clip-in connector (J4) | Pinout: **ADD DETAILS HERE** |
-| Resolver | Emrax 228 → LV board | Connector and pinout: **ADD DETAILS HERE** |
-| Vehicle CAN and GLV power | Car → LV board | Connector, GLV voltage: **ADD DETAILS HERE** |
-| Coolant | Car loop → cooling plates | Fittings: **ADD DETAILS HERE** |
+| Interface                 | Between                   | Details                                                                         |
+| ------------------------- | ------------------------- | ------------------------------------------------------------------------------- |
+| DC input                  | Accumulator → DC link     | Connector / busbar: **ADD DETAILS HERE**                                        |
+| Phase outputs             | HV boards → Emrax 228     | Connector / lug: **ADD DETAILS HERE**                                           |
+| HV board ↔ LV board       | STM32 → Gate Driver       | Standard 2\*7 header, 14 pin.![HV Board ICD](images/LV-HV_Interface_Pinout.svg) |
+| Resolver                  | Emrax 228 → LV board      | Connector and pinout: **ADD DETAILS HERE**                                      |
+| Vehicle CAN and GLV power | Car → LV board            | Connector, GLV voltage: **ADD DETAILS HERE**                                    |
+| Coolant                   | Car loop → cooling plates | Fittings: **ADD DETAILS HERE**                                                  |

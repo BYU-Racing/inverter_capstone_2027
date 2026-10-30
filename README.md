@@ -21,7 +21,7 @@ This repo doubles as a **book** for next year's capstone team. Read the chapters
 | Current | 200 A max on HV components |
 | Switches | Nexperia NSF017120T1A0-QHP 1200 V 17 mΩ SiC, 3 in parallel per switch, 18 total |
 | Gate driver | TI UCC21750-Q1 with DESAT protection, one per switch |
-| Controller | STM32 (part: **ADD DETAILS HERE**), FOC with resolver feedback |
+| Controller | STM32 (part: STM32G474RET6), FOC with resolver feedback |
 | Switching frequency | 20–50 kHz, configurable |
 | Motor | Emrax 228 MV|
 

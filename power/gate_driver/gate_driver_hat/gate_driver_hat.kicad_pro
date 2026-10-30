@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.6,
-          "width": 2.05
+          "height": 2.1,
+          "width": 1.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -61,7 +61,7 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.0,
-          "min_island_area": 9.99999999996,
+          "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
           "remove_islands": 0,
@@ -70,7 +70,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|47709000|97547400|4bb1d60a-b272-4e5b-a40a-a197186264ba|51e7a2c7-275e-4282-a38c-a45e28aeb483",
+          "J9 is DNP"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -524,7 +529,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "MFG/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -661,7 +666,7 @@
         "uuid": "56e18c5b-7b63-4f6c-9c1e-01d5811b9b8c"
       }
     ],
-    "used_designators": "R1-26,J1-9,U1-4,D1-2,#PWR1-20,C1-26,FB1-2",
+    "used_designators": "R1-26,J1-9,U1-4,D1-2,#PWR1-24,5V1,C1-26,FB1-2,H1-4,TP1-14,12V1,nFLT_H1,nFLT_L1,nRST_H1,nRST_L1,PWM_H1,PWM_L1,RDY_H1,RDY_L1,TEMP_H1,TEMP_L1",
     "variants": []
   },
   "sheets": [
