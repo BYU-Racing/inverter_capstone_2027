@@ -705,7 +705,7 @@
         "uuid": "432a62c0-f4f7-48df-b3d2-974ba7525ed1"
       }
     ],
-    "used_designators": "U2,TP1-2",
+    "used_designators": "U2,TP1-2,R7,C14,#PWR22",
     "variants": []
   },
   "sheets": [

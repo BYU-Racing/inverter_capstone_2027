@@ -2041,6 +2041,12 @@
 		(uuid "166617dc-04c7-420a-b7d1-15a62e85ce2e")
 	)
 	(junction
+		(at 71.12 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19cb76ca-58a6-4c2d-8b61-a6d677d294b9")
+	)
+	(junction
 		(at 119.38 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2249,6 +2255,16 @@
 			(type default)
 		)
 		(uuid "0278e7c9-a877-431d-9a6b-ce92765ec4c9")
+	)
+	(wire
+		(pts
+			(xy 64.77 60.96) (xy 71.12 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "048234bf-5e6e-4afb-8471-00062561ec53")
 	)
 	(wire
 		(pts
@@ -3232,6 +3248,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 67.31) (xy 71.12 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f58347-82ea-4cfc-b129-2263a746b805")
+	)
+	(wire
+		(pts
 			(xy 123.19 86.36) (xy 123.19 87.63)
 		)
 		(stroke
@@ -3239,6 +3265,16 @@
 			(type default)
 		)
 		(uuid "d54dc00a-a959-4f88-9b2f-6039c8b6dce3")
+	)
+	(wire
+		(pts
+			(xy 71.12 60.96) (xy 80.01 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f50ecc-9d86-4b1a-a89f-0822fb5e4889")
 	)
 	(wire
 		(pts
@@ -3252,7 +3288,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 60.96) (xy 80.01 60.96)
+			(xy 41.91 60.96) (xy 59.69 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3309,6 +3345,16 @@
 			(type default)
 		)
 		(uuid "e52aeb09-7518-47d1-923f-fefb707e7c88")
+	)
+	(wire
+		(pts
+			(xy 71.12 60.96) (xy 71.12 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5ac19f6-f64a-4f2e-8005-1593b7075814")
 	)
 	(wire
 		(pts
@@ -3491,7 +3537,7 @@
 		(uuid "45d50640-63e2-4470-b275-b7048236cf9b")
 	)
 	(label "EXC_PWM_IN"
-		(at 60.96 60.96 0)
+		(at 41.91 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5873,6 +5919,86 @@
 				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
 					(reference "U1")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 62.23 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "48f9bc0d-9c1a-4b11-a371-8a2c9cf9e438")
+		(property "Reference" "R7"
+			(at 62.23 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "???"
+			(at 62.23 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 62.23 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 62.23 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "67a59a30-345f-4e3b-9d34-d299a8c7c2c8")
+		)
+		(pin "1"
+			(uuid "ca6b7de7-75be-4bcd-a7e2-91d2fa32d91c")
+		)
+		(instances
+			(project "resolver_afe"
+				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
+					(reference "R7")
+					(unit 1)
 				)
 			)
 		)
@@ -9124,6 +9250,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 71.12 64.77 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3bd3671-9894-4c16-8e65-a989708d1a39")
+		(property "Reference" "C14"
+			(at 73.66 63.4935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "???"
+			(at 73.66 66.0335 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 71.12 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 71.12 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM2195C1H123JA16D"
+			(at 71.12 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c63a1b0b-0c06-487f-970f-30422f3ab6ca")
+		)
+		(pin "2"
+			(uuid "bf82522e-b181-49e8-971d-e5f8107712df")
+		)
+		(instances
+			(project "resolver_afe"
+				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 72.39 198.12 0)
 		(unit 1)
@@ -9289,6 +9508,84 @@
 			(project "resolver_afe"
 				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2dca1bc-952c-4760-b55a-2a491398d680")
+		(property "Reference" "#PWR022"
+			(at 71.12 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3100077-27a0-43f8-a813-47b52ce91c13")
+		)
+		(instances
+			(project "resolver_afe"
+				(path "/432a62c0-f4f7-48df-b3d2-974ba7525ed1"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
