@@ -1,0 +1,7 @@
+// MARK: #defines
+#define INV_TWO_PI 6.28318530718f
+#define INV_PHASE_SHIFT_120_RAD 2.09439510239f
+#define INV_PHASE_SHIFT_240_RAD 4.18879020479f
+#define INV_MODULATION_MAX 0.8f
+
+void calculateChanges();
