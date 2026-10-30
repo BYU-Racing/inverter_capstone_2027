@@ -13,3 +13,7 @@ for our initial board we are going to be using both.
 > - Check the angle counts smoothly 0 to 2^32 per turn, with no jumps.
 > - Calibrate offsets and gains. An off-center or oval circle means DC offset or gain mismatch, which causes angle error twice per turn. Record the min and max of each channel over a full rotation and correct for them.
 > - Do the angle offset to the rotor magnets in your locked-rotor test.
+
+
+## Changes to Make on 2nd Board
+> RCC_OSC32_IN (Pin 3) is for LSE oscillator, we need RCC_OSC_IN (Pin 5) for the high speed. 
