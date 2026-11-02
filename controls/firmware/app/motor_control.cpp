@@ -4,15 +4,18 @@
 #include <algorithm> // For std::max and std::min
 #include <cmath>     // For sinf
 
-static float modulation_index = INV_MODULATION_MAX;
+static float modulation_index = 0.0f;
 static uint16_t pwm_duty_cycle_A = 0;
 static uint16_t pwm_duty_cycle_B = 0;
 
-// Main Control Loop
+// MARK: Main Ctrl Loop
 void calculateChanges() {
     // Load atomic variables for resolver angle and torque command
     const float resolver_angle = resolver_angle_rad.load();
     const float torque_command = torque_command_nm.load();
+
+    // Get mod index based on torque command, clamped to max modulation index
+    modulation_index = std::clamp(torque_command / MAX_TORQUE_NM, 0.0f, INV_MODULATION_MAX);
 
     // Get individual phase angles based on resolver angle
     float phase_A = getPhaseA(resolver_angle);
@@ -33,13 +36,17 @@ void calculateChanges() {
     float sin_svm_C = spaceVectorSin(sin_C, common_mode_inj);
 
     // Calculate PWM duty cycles for the 2 phases we need
-    pwm_duty_cycle_A = getPWMDutyCycle(sin_svm_A, TIM1);
-    pwm_duty_cycle_B = getPWMDutyCycle(sin_svm_B, TIM1);
+    setPWMDutyCycle(sin_svm_A, TIM1, pwm_duty_cycle_A);
+    setPWMDutyCycle(sin_svm_B, TIM1, pwm_duty_cycle_B);
+
+    __HAL_TIME_SET_COMPARE(&htim1, TIM_CHANNEL_1, pwm_duty_cycle_A);
+    __HAL_TIME_SET_COMPARE(&htim1, TIM_CHANNEL_2, pwm_duty_cycle_B);
 }
 
-uint16_t getPWMDutyCycle(float sin_svm, TIM_TypeDef *tim) {
+void setPWMDutyCycle(float sin_svm, TIM_TypeDef *tim, uint16_t &duty_cycle) {
     float duty_cycle = 0.5f + 0.5f * sin_svm;
-    return (uint16_t)(duty_cycle * (static_cast<float>(tim->ARR) + 1.0f));
+    float arr_plus_one = static_cast<float>(tim->ARR) + 1.0f;
+    duty_cycle = (uint16_t)(duty_cycle * arr_plus_one);
 }
 
 float spaceVectorSin(float base_sin, float common_mode_inj) { return base_sin - common_mode_inj; }

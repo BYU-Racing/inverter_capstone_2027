@@ -65,7 +65,8 @@ static volatile uint16_t adc_buf[ADC_BUFFER_SIZE];
 void SystemClock_Config(void);
 void MX_FREERTOS_Init(void);
 /* USER CODE BEGIN PFP */
-
+// MARK: Priv Func Decl
+static void Inverter_StartPwmOutputs(void);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -112,7 +113,9 @@ int main(void) {
     MX_CORDIC_Init();
     MX_FMAC_Init();
     /* USER CODE BEGIN 2 */
-    // MARK: Start ADC & DMA
+    // MARK: Init Periphs
+    Inverter_StartPwmOutputs(); // Start PWM outputs before entering main loop
+
     if (HAL_ADCEx_Calibration_Start(&hadc1, ADC_SINGLE_ENDED) != HAL_OK) {
         Error_Handler();
     }
@@ -185,6 +188,19 @@ void SystemClock_Config(void) {
 }
 
 /* USER CODE BEGIN 4 */
+// MARK: Priv Func Defs
+static void Inverter_StartPwmOutputs(void) {
+    if (HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1) != HAL_OK ||
+        HAL_TIMEx_PWMN_Start(&htim1, TIM_CHANNEL_1) != HAL_OK) {
+        Error_Handler();
+    } // Start normal and complementary output for channel 1
+
+    if (HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_2) != HAL_OK ||
+        HAL_TIMEx_PWMN_Start(&htim1, TIM_CHANNEL_2) != HAL_OK) {
+        Error_Handler();
+    } // Start normal and complementary output for channel 2
+}
+
 void HAL_ADC_ConvHalfCpltCallback(ADC_HandleTypeDef *hadc) {
     if (hadc->Instance != ADC1) {
         return;
