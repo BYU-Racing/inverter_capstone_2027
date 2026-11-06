@@ -19,14 +19,15 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "FreeRTOS.h"
-#include "app_bridge.h"
 #include "cmsis_os.h"
 #include "main.h"
 #include "task.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "app_bridge.h"
+#include "tim.h"
+#include "wwdg.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -132,6 +133,7 @@ void MX_FREERTOS_Init(void) {
 }
 
 /* USER CODE BEGIN Header_StartDefaultTask */
+// MARK: TASKS
 /**
  * @brief  Function implementing the defaultTask thread.
  * @param  argument: Not used
@@ -142,7 +144,11 @@ void StartDefaultTask(void *argument) {
     /* USER CODE BEGIN StartDefaultTask */
     /* Infinite loop */
     for (;;) {
-        osDelay(1);
+        osDelay(10);
+
+        if (HAL_WWDG_Refresh(&hwwdg) != HAL_OK) {
+            Error_Handler();
+        }
     }
     /* USER CODE END StartDefaultTask */
 }
@@ -158,7 +164,6 @@ void StartResolverAdcTask(void *argument) {
     /* USER CODE BEGIN StartResolverAdcTask */
     /* Infinite loop */
     for (;;) {
-        app_ResolverAdcTask();
         osDelay(1);
     }
     /* USER CODE END StartResolverAdcTask */
@@ -173,10 +178,21 @@ void StartResolverAdcTask(void *argument) {
 /* USER CODE END Header_StartMotorCalcTask */
 void StartMotorCalcTask(void *argument) {
     /* USER CODE BEGIN StartMotorCalcTask */
+    __HAL_TIM_CLEAR_FLAG(&htim7, TIM_FLAG_UPDATE);
+    if (HAL_TIM_Base_Start_IT(&htim7) != HAL_OK) {
+        Error_Handler();
+    }
+
     /* Infinite loop */
     for (;;) {
+        uint32_t flags = osThreadFlagsWait(1U, osFlagsWaitAny, osWaitForever);
+        if ((flags & osFlagsError) != 0U) {
+            // Handle error
+            Error_Handler();
+        }
+
+        app_ResolverAdcTask();
         app_MotorCalcTask();
-        osDelay(1);
     }
     /* USER CODE END StartMotorCalcTask */
 }

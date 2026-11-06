@@ -1,7 +1,9 @@
-# Decision taken
+# Design Decisions Taken
 STM32G474RET6 was the MCU we ebded up going for we had other option and even looked into STM cheaps that are AQ-100 but the cheap we found was way over kill for the project and we ended up using this since its designed for motor control.
 We also decided to move away from hall effect current sensors to shunt resisters as they are faster 
 for our initial board we are going to be using both.
+
+We put the inverter inputs in a separate file as extern atomic variables so that files could read/write to them without worrying about parallel problems and locks.
 
 
 > ## STEPS TO BRING THE BOARD UP

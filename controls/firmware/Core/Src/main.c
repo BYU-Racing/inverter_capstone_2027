@@ -33,11 +33,13 @@
 #include "gpio.h"
 #include "i2c.h"
 #include "tim.h"
+#include "usart.h"
 #include "wwdg.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "app_bridge.h"
+#include "cmsis_os2.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -59,6 +61,7 @@
 
 /* USER CODE BEGIN PV */
 static volatile uint16_t adc_buf[ADC_BUFFER_SIZE];
+extern osThreadId_t motorCalcTaskHandle;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -112,6 +115,8 @@ int main(void) {
     MX_TIM2_Init();
     MX_CORDIC_Init();
     MX_FMAC_Init();
+    MX_LPUART1_UART_Init();
+    MX_TIM7_Init();
     /* USER CODE BEGIN 2 */
     // MARK: Init Periphs
     Inverter_StartPwmOutputs(); // Start PWM outputs before entering main loop
@@ -158,9 +163,10 @@ void SystemClock_Config(void) {
     /** Initializes the RCC Oscillators according to the specified parameters
      * in the RCC_OscInitTypeDef structure.
      */
-    RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSI;
+    RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSI | RCC_OSCILLATORTYPE_LSI;
     RCC_OscInitStruct.HSIState = RCC_HSI_ON;
     RCC_OscInitStruct.HSICalibrationValue = RCC_HSICALIBRATION_DEFAULT;
+    RCC_OscInitStruct.LSIState = RCC_LSI_ON;
     RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
     RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSI;
     RCC_OscInitStruct.PLL.PLLM = RCC_PLLM_DIV4;
@@ -184,7 +190,7 @@ void SystemClock_Config(void) {
     if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_4) != HAL_OK) {
         Error_Handler();
     }
-    HAL_RCC_MCOConfig(RCC_MCO_PG10, RCC_MCO1SOURCE_HSI, RCC_MCODIV_1);
+    HAL_RCC_MCOConfig(RCC_MCO1, RCC_MCO1SOURCE_LSI, RCC_MCODIV_16);
 }
 
 /* USER CODE BEGIN 4 */
@@ -202,8 +208,8 @@ static void Inverter_StartPwmOutputs(void) {
 }
 
 void HAL_ADC_ConvHalfCpltCallback(ADC_HandleTypeDef *hadc) {
-    if (hadc->Instance != ADC1) {
-        return;
+    if (hadc->Instance == ADC1) {
+        app_ResolverAdcSample(adc_buf[(ADC_BUFFER_SIZE / 2) - 1]); // Load the resolver ADC sample
     }
 
     /* adc_buf[0] through adc_buf[15] are ready.
@@ -211,8 +217,8 @@ void HAL_ADC_ConvHalfCpltCallback(ADC_HandleTypeDef *hadc) {
 }
 
 void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc) {
-    if (hadc->Instance != ADC1) {
-        return;
+    if (hadc->Instance == ADC1) {
+        app_ResolverAdcSample(adc_buf[ADC_BUFFER_SIZE - 1]); // Load the resolver ADC sample
     }
 
     /* adc_buf[16] through adc_buf[31] are ready.
@@ -230,7 +236,9 @@ void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc) {
  */
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
     /* USER CODE BEGIN Callback 0 */
-
+    if (htim->Instance == TIM7) {
+        osThreadFlagsSet(motorCalcTaskHandle, 1U);
+    }
     /* USER CODE END Callback 0 */
     if (htim->Instance == TIM6) {
         HAL_IncTick();
