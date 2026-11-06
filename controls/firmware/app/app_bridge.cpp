@@ -15,15 +15,7 @@ std::atomic<uint16_t> last_resolver_sample{0}; // Atomic variable to hold the la
 std::atomic<uint16_t> resolver_adc_sample{0};  // Atomic variable to hold the resolver ADC sample
 // static uint32_t last_send_time{0};             // Atomic variable to hold the last send time
 
-extern "C" void app_ResolverAdcSample(uint16_t sample) {
-    // Load atomic variable for resolver adc sample
-    uint16_t last_samp = resolver_adc_sample.load();
-    float filt_samp = static_cast<float>(sample) * 0.25f + static_cast<float>(last_samp) * 0.75f;
-    // filt_samp = filt_samp * 0.99f + HALF_ADC_VAL * 0.01f;
-
-    last_resolver_sample.store(last_samp);
-    resolver_adc_sample.store(filt_samp);
-}
+extern "C" void app_ResolverAdcSample(uint16_t sample) { resolver_adc_sample.store(sample); }
 
 extern "C" void app_ResolverAdcTask() {
     const uint16_t sample = resolver_adc_sample.load();
