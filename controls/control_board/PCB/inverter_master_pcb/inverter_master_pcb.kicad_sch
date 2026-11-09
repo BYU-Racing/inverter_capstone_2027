@@ -10409,6 +10409,17 @@
 				)
 			)
 		)
+		(property "MPN" "GCM21B7U2E472JX03"
+			(at 160.02 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf9cc9b4-7292-45a1-8517-19fdf8442b13")
 		)
@@ -10566,6 +10577,7 @@
 		)
 		(pin "3"
 			(uuid "434a7c57-b7b2-43d4-bd7e-a6de905448d7")
+			(alternate "RCC_OSC32_IN")
 		)
 		(pin "20"
 			(uuid "52d35ea4-1611-433b-9451-8d59c9a57430")
@@ -10621,6 +10633,7 @@
 		)
 		(pin "39"
 			(uuid "9e387974-e9a0-4e48-b952-bb4484147ca3")
+			(alternate "I2C4_SDA")
 		)
 		(pin "27"
 			(uuid "e062a3ab-1f32-4bea-bb67-63cb5e803daa")
@@ -10649,6 +10662,7 @@
 		)
 		(pin "38"
 			(uuid "c25b4273-0d1b-440d-b211-2277f7b6c3ac")
+			(alternate "I2C4_SCL")
 		)
 		(pin "56"
 			(uuid "939a47a1-2593-43fe-8d0c-977754451d11")
