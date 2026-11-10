@@ -1,5 +1,6 @@
 #include "motor_control.hpp"
 #include "control_inputs.hpp"
+#include "tim.h"
 
 #include <algorithm> // For std::max and std::min
 #include <cmath>     // For sinf
@@ -11,8 +12,15 @@ static uint16_t pwm_duty_cycle_B = 0;
 // MARK: Main Ctrl Loop
 void calculateChanges() {
     // Load atomic variables for resolver angle and torque command
+    std::unique_lock<std::mutex> lock(mtx);
+
+    const uint64_t resolver_time = resolver_sample_time.load();
     const float resolver_angle = resolver_angle_rad.load();
     const float torque_command = torque_command_nm.load();
+    
+    lock.unlock();
+
+    uint64_t time_dif = getCurrentTimeUs() - resolver_time;
 
     // Get mod index based on torque command, clamped to max modulation index
     modulation_index = std::clamp(torque_command / MAX_TORQUE_NM, 0.0f, INV_MODULATION_MAX);
