@@ -89,8 +89,7 @@
 #define ADC_BUFFER_SIZE       32U
 #define ADC_BUFFER_HALF       (ADC_BUFFER_SIZE / 2U)
 
-/* Thread flag motorCalcTask waits on for each control-loop tick (TIM7). */
-#define MOTOR_CALC_TICK_FLAG  (1U << 0)
+/* MOTOR_CALC_TICK_FLAG lives in main.h (shared with app_freertos.c). */
 
 /* USER CODE END PD */
 
