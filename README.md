@@ -4,6 +4,9 @@ A custom **80 kW silicon carbide traction inverter** for the BYU Racing FSAE Ele
 
 This repo doubles as a **book** for next year's capstone team. Read the chapters in order, or jump to a subsystem folder. Each folder's `README.md` explains what's in it.
 
+## [Issues W/ V0 Boards](docs/V0_board_issues.md)
+
+
 > [!NOTE]
 > Anything marked **ADD DETAILS HERE** is a spot where the team still needs to fill in real data. Search the repo for that phrase to find them all.
 
@@ -27,21 +30,21 @@ This repo doubles as a **book** for next year's capstone team. Read the chapters
 
 ## Chapters
 
-| Chapter | What's in it |
-|---|---|
-| [Overview](docs/01-overview.md) | Why we're building it, team, schedule, current status |
-| [Requirements](docs/02-requirements.md) | KSMs, requirements matrix, FSAE rules |
-| [Theory primer](docs/03-theory.md) | How an inverter, SiC MOSFETs, FOC and resolvers work |
-| [Architecture](docs/04-architecture.md) | How the boards fit together |
-| [Power stage](power/README.md) | Module vs discrete, PCB & busbars, loss calculations |
-| [Switches & HV board](power/switches/README.md) | MOSFETs, board renders and schematics |
-| [Gate driver](power/gate_driver/README.md) | Why UCC21750-Q1, and the [circuit](power/gate_driver/ucc21750-circuit.md) |
-| [Controls](controls/README.md) | Control board, firmware, resolver AFE |
-| [Mechanical & thermal](mechanical/README.md) | Cooling, enclosure, busbars |
-| [Decisions](docs/05-decisions.md) | Every major choice and why, design review notes |
-| [Bring-up & testing](docs/06-bring-up-and-testing.md) | First power-on through full power |
-| [Handoff](docs/07-handoff.md) | First two weeks, deliverables, lessons, open questions |
-| [Reference](docs/08-reference.md) | Datasheets, BOM, glossary, how to edit this book |
+| Chapter                                               | What's in it                                                              |
+| ----------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Overview](docs/01-overview.md)                       | Why we're building it, team, schedule, current status                     |
+| [Requirements](docs/02-requirements.md)               | KSMs, requirements matrix, FSAE rules                                     |
+| [Theory primer](docs/03-theory.md)                    | How an inverter, SiC MOSFETs, FOC and resolvers work                      |
+| [Architecture](docs/04-architecture.md)               | How the boards fit together                                               |
+| [Power stage](power/README.md)                        | Module vs discrete, PCB & busbars, loss calculations                      |
+| [Switches & HV board](power/switches/README.md)       | MOSFETs, board renders and schematics                                     |
+| [Gate driver](power/gate_driver/README.md)            | Why UCC21750-Q1, and the [circuit](power/gate_driver/ucc21750-circuit.md) |
+| [Controls](controls/README.md)                        | Control board, firmware, resolver AFE                                     |
+| [Mechanical & thermal](mechanical/README.md)          | Cooling, enclosure, busbars                                               |
+| [Decisions](docs/05-decisions.md)                     | Every major choice and why, design review notes                           |
+| [Bring-up & testing](docs/06-bring-up-and-testing.md) | First power-on through full power                                         |
+| [Handoff](docs/07-handoff.md)                         | First two weeks, deliverables, lessons, open questions                    |
+| [Reference](docs/08-reference.md)                     | Datasheets, BOM, glossary, how to edit this book                          |
 
 ## Repo map
 
