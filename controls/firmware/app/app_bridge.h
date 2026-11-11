@@ -1,5 +1,4 @@
-#ifndef A5E37A57_A935_46DF_A57D_4C4369799F7B
-#define A5E37A57_A935_46DF_A57D_4C4369799F7B
+#pragma once
 
 #include <stdint.h>
 
@@ -16,5 +15,3 @@ void app_CanReaderTask();   // Bridge func for can reader task
 #ifdef __cplusplus
 }
 #endif
-
-#endif /* A5E37A57_A935_46DF_A57D_4C4369799F7B */

@@ -31,7 +31,6 @@
 #include "fdcan.h"
 #include "fmac.h"
 #include "i2c.h"
-#include "usart.h"
 #include "tim.h"
 #include "wwdg.h"
 #include "gpio.h"
@@ -116,7 +115,6 @@ int main(void)
   MX_TIM2_Init();
   MX_CORDIC_Init();
   MX_FMAC_Init();
-  MX_LPUART1_UART_Init();
   MX_TIM7_Init();
   MX_TIM17_Init();
   /* USER CODE BEGIN 2 */
@@ -197,7 +195,7 @@ void SystemClock_Config(void)
   {
     Error_Handler();
   }
-  HAL_RCC_MCOConfig(RCC_MCO1, RCC_MCO1SOURCE_LSI, RCC_MCODIV_16);
+  HAL_RCC_MCOConfig(RCC_MCO_PG10, RCC_MCO1SOURCE_LSI, RCC_MCODIV_16);
 }
 
 /* USER CODE BEGIN 4 */
