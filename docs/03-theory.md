@@ -156,6 +156,6 @@ $x_2(nT_s)$ = $G_2$ $\cos(\theta_m [n])$ $\sin(\omega n T_s)$ + $\omega_2 [n]$
 
 - TI TIDM-02014 reference design (resolver and FOC on a SiC traction inverter)
 - ST's motor control documentation for STM32 (MC SDK)
-- ![Gate Driver Design for SiC Power Modules - Wolfspeed](../power/gate_driver/Gate Driver Design for SiC Power Modules _ Wolfspeed.pdf)
-- ![Considerations for Current Balancing in Paralleled SiC Power Modules - Wolfspeed](../power/switches/Considerations for Current Balancing in Paralleled SiC Power Modules _ Wolfspeed.pdf)
-- ![Designing with Wolfspeed Top Side Cooled [Mosfet] Packages - Wolfspeed](../mechanical/Designing with Wolfspeed Top Side Cooled Packages _ Wolfspeed.pdf)
+- [Gate Driver Design for SiC Power Modules - Wolfspeed](../power/gate_driver/Gate Driver Design for SiC Power Modules _ Wolfspeed.pdf)
+- [Considerations for Current Balancing in Paralleled SiC Power Modules - Wolfspeed](../power/switches/Considerations for Current Balancing in Paralleled SiC Power Modules _ Wolfspeed.pdf)
+- [Designing with Wolfspeed Top Side Cooled [Mosfet] Packages - Wolfspeed](../mechanical/Designing with Wolfspeed Top Side Cooled Packages _ Wolfspeed.pdf)
