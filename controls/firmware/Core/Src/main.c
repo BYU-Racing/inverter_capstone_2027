@@ -115,11 +115,15 @@ int main(void) {
     MX_CORDIC_Init();
     MX_FMAC_Init();
     MX_TIM7_Init();
+    MX_TIM5_Init();
     /* USER CODE BEGIN 2 */
     // MARK: Init Periphs
     Inverter_StartPwmOutputs(); // Start PWM outputs before entering main loop
 
-    if (HAL_TIM_Base_Start(&htim2) != HAL_OK) { // Start 1us timer
+    if (HAL_TIM_Base_Start(&htim2) != HAL_OK) {
+        Error_Handler();
+    }
+    if (HAL_TIM_Base_Start(&htim5) != HAL_OK) { // Start 1us timer
         Error_Handler();
     }
 

@@ -9,7 +9,7 @@ std::atomic<uint32_t> resolver_sample_time{0};
 
 std::atomic<float> torque_command_nm{0.0f};
 
-uint32_t getU32TimeUs() { return static_cast<uint32_t>(__HAL_TIM_GET_COUNTER(&htim2)); }
+uint32_t getU32TimeUs() { return static_cast<uint32_t>(__HAL_TIM_GET_COUNTER(&htim5)); }
 
 static StaticSemaphore_t mutex_storage;
 SemaphoreHandle_t inputs_mutex = nullptr;
