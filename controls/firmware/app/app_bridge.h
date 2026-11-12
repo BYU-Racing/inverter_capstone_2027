@@ -11,6 +11,7 @@ void app_ResolverAdcSample(uint16_t sample); // Bridge func for resolver adc sam
 void app_ResolverAdcTask(); // Bridge func for resolver adc task
 void app_MotorCalcTask();   // Bridge func for motor calc task
 void app_CanReaderTask();   // Bridge func for can reader task
+void app_initControlInputs();
 
 #ifdef __cplusplus
 }
