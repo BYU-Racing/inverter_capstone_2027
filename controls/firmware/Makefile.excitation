@@ -1,0 +1,29 @@
+# Run from controls/firmware: make -f Makefile.excitation
+# Separate image: does not link normal main, RTOS, ADC, HIL or TIM1 startup.
+PREFIX ?= arm-none-eabi-
+BUILD_DIR ?= build-excitation
+TARGET = $(BUILD_DIR)/resolver_excitation
+HAL_DIR = Drivers/STM32G4xx_HAL_Driver/Src
+HAL_NAMES = hal hal_cortex hal_dma hal_dma_ex hal_flash hal_flash_ex hal_flash_ramfunc hal_gpio hal_pwr hal_pwr_ex hal_rcc hal_rcc_ex hal_tim hal_tim_ex
+SOURCES = app/excitation/main_excitation.c app/excitation/excitation.c Core/Src/system_stm32g4xx.c Core/Src/syscalls.c Core/Src/sysmem.c $(addprefix $(HAL_DIR)/stm32g4xx_,$(addsuffix .c,$(HAL_NAMES)))
+OBJECTS = $(addprefix $(BUILD_DIR)/,$(SOURCES:.c=.o)) $(BUILD_DIR)/startup.o
+FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard
+CFLAGS = $(FLAGS) -std=c11 -Og -g3 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -DUSE_HAL_DRIVER -DSTM32G474xx -Iapp/excitation -ICore/Inc -IDrivers/STM32G4xx_HAL_Driver/Inc -IDrivers/STM32G4xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32G4xx/Include -IDrivers/CMSIS/Include -MMD -MP
+.PHONY: all clean
+all: $(TARGET).elf $(TARGET).hex $(TARGET).bin
+$(BUILD_DIR)/%.o: %.c
+	@mkdir -p $(dir $@)
+	$(PREFIX)gcc $(CFLAGS) -c $< -o $@
+$(BUILD_DIR)/startup.o: startup_stm32g474xx.s
+	@mkdir -p $(dir $@)
+	$(PREFIX)gcc $(FLAGS) -c $< -o $@
+$(TARGET).elf: $(OBJECTS)
+	$(PREFIX)gcc $(FLAGS) -specs=nano.specs -specs=nosys.specs -TSTM32G474XX_FLASH.ld -Wl,--gc-sections,-Map=$(TARGET).map $(OBJECTS) -lm -lc -o $@
+	$(PREFIX)size $@
+$(TARGET).hex: $(TARGET).elf
+	$(PREFIX)objcopy -O ihex $< $@
+$(TARGET).bin: $(TARGET).elf
+	$(PREFIX)objcopy -O binary -S $< $@
+clean:
+	rm -rf $(BUILD_DIR)
+-include $(OBJECTS:.o=.d)
