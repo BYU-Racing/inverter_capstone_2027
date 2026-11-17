@@ -230,12 +230,6 @@
 		(path "/4481e671-6c0c-4d47-baf7-0d1dfe5124bd")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -298,17 +292,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "4c141af1-e02c-405c-82da-af286771115e")
 		)
 		(pad "2" smd roundrect
@@ -318,21 +301,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "8fce28ff-7b84-43ef-bcaf-5fa643dffcca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -436,12 +408,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/f14ce6e4-f99e-44ad-b1ac-5b2d1d19b7a1")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -554,17 +520,6 @@
 			(net "GND")
 			(pinfunction "K_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "10564e31-5f8d-48ca-8128-af6d17177cb9")
 		)
 		(pad "2" smd roundrect
@@ -575,21 +530,10 @@
 			(net "Net-(D203-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "d2a6706e-24c1-4429-9bb4-fdafec43556a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -667,12 +611,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/4b6e5393-bb89-484e-9597-52172f11f6a7")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -735,17 +673,6 @@
 			(roundrect_rratio 0.208333)
 			(net "/MCP_SDA")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "23648087-17cf-43a9-a5b2-72d36093f02d")
 		)
 		(pad "2" smd roundrect
@@ -755,21 +682,10 @@
 			(roundrect_rratio 0.208333)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "75ac3b74-b7c7-4210-b07a-fda0890a86e8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -847,12 +763,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/a96e1842-8206-49d5-97be-32260622d678")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "2" "4" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1171,7 +1081,7 @@
 			(uuid "3d14939d-053f-4d1e-8580-9890095cb78b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1249,12 +1159,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/501c2c8f-bb2c-4c40-b4cf-99b30579c410")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1317,17 +1221,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(U201-VCC)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b7d64431-a15a-4fbb-ab2f-5011d7c3d918")
 		)
 		(pad "2" smd roundrect
@@ -1337,21 +1230,10 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(U201-PG)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "aebd947d-f6f8-4541-a56c-125ab512fda5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1848,15 +1730,15 @@
 			(uuid "cf587c2b-9348-430d-8212-9ff6357adfee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm.step"
+		(model "${KIPRJMOD}/TSSOP16.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1 1 1.1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -90)
 			)
 		)
 	)
@@ -1926,13 +1808,6 @@
 		(path "/6aa536c4-d410-4559-ad4f-82260da585b5")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "8")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2076,17 +1951,6 @@
 			(net "/MUX/GP1_B0")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9754899e-12a2-46bf-8977-d7b041e87f58")
 		)
 		(pad "2" thru_hole circle
@@ -2098,18 +1962,6 @@
 			(net "/MUX/GP1_B1")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(zone_connect 1)
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f8ee5f96-8dea-41a6-9cc1-662d7bf2f85b")
 		)
 		(pad "3" thru_hole circle
@@ -2121,17 +1973,6 @@
 			(net "/MUX/GP1_B2")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "949ef799-1781-4bb9-803d-addeff1ce146")
 		)
 		(pad "4" thru_hole circle
@@ -2143,17 +1984,6 @@
 			(net "/MUX/GP1_B3")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "bbee1e42-c216-4336-8043-5443674eb4fb")
 		)
 		(pad "5" thru_hole circle
@@ -2165,17 +1995,6 @@
 			(net "/MUX/GP1_B4")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6cd0f1e2-42b7-4f71-a7ed-2260c25c1668")
 		)
 		(pad "6" thru_hole circle
@@ -2187,17 +2006,6 @@
 			(net "/MUX/GP1_B5")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "860c0b3b-fff7-4dae-a4d7-71f49082b665")
 		)
 		(pad "7" thru_hole circle
@@ -2209,17 +2017,6 @@
 			(net "/MUX/GP1_B6")
 			(pinfunction "Pin_7_7")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "aba6f57a-48d7-40a5-ad50-a71c5cd04042")
 		)
 		(pad "8" thru_hole circle
@@ -2231,21 +2028,10 @@
 			(net "/MUX/GP1_B7")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "2adcda04-f805-48fc-bbc1-464c1782f310")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x08_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x08_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2323,12 +2109,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/38296143-5e9e-45a2-8539-831b517f7dfe")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2391,17 +2171,6 @@
 			(roundrect_rratio 0.192308)
 			(net "Net-(C306-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "7cf30e83-1859-4163-88af-94d80674f592")
 		)
 		(pad "2" smd roundrect
@@ -2411,21 +2180,10 @@
 			(roundrect_rratio 0.192308)
 			(net "/CAN/CAN2.L")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "4a3dab50-6de5-4bb3-8dc3-5169c5803ac9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2516,12 +2274,6 @@
 		(path "/11f79a6e-ca05-4a01-884f-632a837b8117")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2584,17 +2336,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(R101-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c743e98f-a156-4a02-877c-b44f88fe1f97")
 		)
 		(pad "2" smd roundrect
@@ -2604,21 +2345,10 @@
 			(roundrect_rratio 0.208333)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "4aa82ae5-fd12-47ce-8545-400b57789e29")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2696,12 +2426,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/280b0773-c989-428b-9106-8a09f227ed2e")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2776,7 +2500,7 @@
 			(uuid "f9e3206a-d5aa-413a-896b-a07cff243c03")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2867,12 +2591,6 @@
 		(path "/f141cee0-211b-4e6d-a378-7f742abca530")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2935,17 +2653,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "22002d6d-cd4d-4af6-bbe2-7fffe9cab17f")
 		)
 		(pad "2" smd roundrect
@@ -2955,21 +2662,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6dcc8ff7-8d30-4439-8b82-a70058489bee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3047,12 +2743,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/a62220dc-b766-4dd2-b9b4-ffe9698b132b")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3115,17 +2805,6 @@
 			(roundrect_rratio 0.208333)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "7272d655-cf55-4145-9230-cb42d17fb4dc")
 		)
 		(pad "2" smd roundrect
@@ -3135,21 +2814,10 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(D204-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "08acb7fe-59ee-40e9-a88d-719cdcb56ce7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3240,12 +2908,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/72218b58-01ce-4313-8669-9c7427491873")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3317,21 +2979,10 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c42057c0-84c1-4924-820f-e7ace0bf8349")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3409,13 +3060,6 @@
 		(path "/f539dff1-6c0c-47e8-8ce4-0bcce5ae7dec")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3559,17 +3203,6 @@
 			(net "+5V")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a3aa9ffb-5676-47bc-90e5-69305186fe1d")
 		)
 		(pad "2" thru_hole circle
@@ -3581,17 +3214,6 @@
 			(net "GND")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "bb6754ef-7742-41b8-8aa8-985994bf98cd")
 		)
 		(pad "3" thru_hole circle
@@ -3603,17 +3225,6 @@
 			(net "/U_OUT")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "1402dd1d-0020-43f4-a136-39ef017b76b9")
 		)
 		(pad "4" thru_hole circle
@@ -3625,17 +3236,6 @@
 			(net "/U_REF")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "827d89bc-7482-47d6-9d2d-72cec51dfde7")
 		)
 		(pad "5" thru_hole circle
@@ -3647,21 +3247,10 @@
 			(net "/OCD")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9bbff539-9174-4ccf-ba8d-f8bb03f985bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3958,12 +3547,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/940665c9-773f-4ec9-b2ff-1c26177db7b1")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4026,17 +3609,6 @@
 			(roundrect_rratio 0.238095)
 			(net "Net-(U201-BOOT)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3d76a715-471c-4c12-9f03-13096812ee46")
 		)
 		(pad "2" smd roundrect
@@ -4046,21 +3618,10 @@
 			(roundrect_rratio 0.238095)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "15873fe6-7e0d-43e7-b05e-7f30b6cd36d5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4151,12 +3712,6 @@
 		(path "/f79381d7-da5a-4e0d-b2eb-238d9c6643f4")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4219,17 +3774,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c5b809b8-d986-4993-85d0-5d753969d3be")
 		)
 		(pad "2" smd roundrect
@@ -4239,21 +3783,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "aa318478-056b-4cbe-9ce9-2fd10fcc15f1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4331,12 +3864,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/e91f90f7-d919-4ee7-a3ea-c56ca0dba06c")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4399,17 +3926,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(D201-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b14c06c2-5080-48e9-a895-69548c24260e")
 		)
 		(pad "2" smd roundrect
@@ -4419,21 +3935,10 @@
 			(roundrect_rratio 0.208333)
 			(net "+12V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "86e732bf-7bb9-47de-8821-51d38b3a0494")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4511,12 +4016,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/c3361ad6-c3a4-4eab-9fc4-98314d5162ef")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4579,17 +4078,6 @@
 			(roundrect_rratio 0.192308)
 			(net "Net-(C305-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "687fceb0-90e3-4c40-b6c1-0258554cafad")
 		)
 		(pad "2" smd roundrect
@@ -4599,21 +4087,10 @@
 			(roundrect_rratio 0.192308)
 			(net "/CAN/CAN1.L")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "477d142d-0a55-4f27-9e80-2fb7464f042c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4691,13 +4168,6 @@
 		(path "/f8a64d02-2bff-408e-a64b-898af67765da")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4841,17 +4311,6 @@
 			(net "+12V")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "47cc8a3a-405b-478d-844a-89f1da335920")
 		)
 		(pad "2" thru_hole circle
@@ -4863,17 +4322,6 @@
 			(net "+3.3V")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "103276d9-e77e-4fcc-9cbd-67f076f4b2ed")
 		)
 		(pad "3" thru_hole circle
@@ -4885,17 +4333,6 @@
 			(net "/AFE_PWM")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "bd11de04-99e7-4367-b45a-7dc4fbc469a8")
 		)
 		(pad "4" thru_hole circle
@@ -4907,17 +4344,6 @@
 			(net "/AFE_COS_IN")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0665aa48-e3d7-4fc3-ba45-2dca18dfc289")
 		)
 		(pad "5" thru_hole circle
@@ -4929,17 +4355,6 @@
 			(net "/AFE_SINE_IN")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "1a140f2e-7496-4d29-8ffc-90bfd3078f3e")
 		)
 		(pad "6" thru_hole circle
@@ -4951,21 +4366,10 @@
 			(net "GND")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0ba37e4f-26e9-4dd3-8796-a97f6603bdce")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5056,12 +4460,6 @@
 		(path "/d13e130a-df5e-4927-b188-40e2241656d5")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5124,17 +4522,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c8869222-2b4c-4117-b1c1-cf31d65b1835")
 		)
 		(pad "2" smd roundrect
@@ -5144,21 +4531,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6ed18ec1-50ac-46a3-8bbb-465720902ad3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5409,7 +4785,7 @@
 			(uuid "7f4c2f1d-fcc4-422c-acbf-6a5e077c0739")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_ROHM_SMLVN6.step"
+		(model "${KIPRJMOD}/SMLVN6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5417,7 +4793,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -5487,12 +4863,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/fe34208d-c352-428d-96f5-187f5f3099a8")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5555,17 +4925,6 @@
 			(roundrect_rratio 0.192308)
 			(net "/CAN/CAN1.H")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6f7edd48-425e-407e-9b88-a26f8e45a509")
 		)
 		(pad "2" smd roundrect
@@ -5575,21 +4934,10 @@
 			(roundrect_rratio 0.192308)
 			(net "Net-(C305-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "93ac44ce-346e-4a91-96de-d1121e7c97b3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5667,12 +5015,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/5ddce617-ec17-4bc3-af46-990af145bf94")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5735,17 +5077,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(U201-VCC)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3025a30a-6331-4597-9f8e-1394a5c81542")
 		)
 		(pad "2" smd roundrect
@@ -5755,21 +5086,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "75e2e3c5-d9df-4d70-8cbe-23921f4388f4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5847,12 +5167,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/0dc2f583-472d-4003-a40f-c3f912626861")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5915,17 +5229,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(U201-FB)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "49437d82-4c22-4798-a887-544aefd37c37")
 		)
 		(pad "2" smd roundrect
@@ -5935,21 +5238,10 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e22d0435-df3e-42c4-8724-a09375724a16")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6040,12 +5332,6 @@
 		(path "/a7c4dbbe-575e-42fd-9195-c27575d2ea42")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6108,17 +5394,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "99101adf-b21d-492d-8a9c-df890b99186c")
 		)
 		(pad "2" smd roundrect
@@ -6128,21 +5403,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "2f24cc8e-5fc9-4478-b64a-1846c35e56c7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6211,12 +5475,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/6c6fbc8d-a593-45ce-9fed-9984e040173e")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "8" "1" "4" "5" "2" "3" "7" "6")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6443,7 +5701,7 @@
 			(uuid "7430104d-0095-4b4f-bfef-675dbf9fc4cb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-8.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-8.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6521,12 +5779,6 @@
 		(path "/e2a12692-71ce-42e5-8898-58202dfb1620")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6670,17 +5922,6 @@
 			(net "/GPIO0")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6888c571-ef4a-42a5-aa99-4cc60982d009")
 		)
 		(pad "2" thru_hole circle
@@ -6692,17 +5933,6 @@
 			(net "/GPIO1")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3f49e62c-dbf5-460c-9a23-e653f1772ba3")
 		)
 		(pad "3" thru_hole circle
@@ -6714,17 +5944,6 @@
 			(net "/GPIO2")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e31f8dba-03e7-408d-894a-520bd8d40e5f")
 		)
 		(pad "4" thru_hole circle
@@ -6736,17 +5955,6 @@
 			(net "/GPIO3")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f9564410-2a4b-4d6d-bb75-1c67a7c1ebbb")
 		)
 		(pad "5" thru_hole circle
@@ -6758,17 +5966,6 @@
 			(net "/GPIO4")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9e5c8125-1852-4d2e-bb3b-bf7022f1b9f5")
 		)
 		(pad "6" thru_hole circle
@@ -6780,21 +5977,10 @@
 			(net "/GPIO5")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "10543465-7c7e-45e5-822c-97c9c596f291")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7104,12 +6290,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/18557a55-a40c-460e-b8e8-6b0aaa7d8803")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7172,17 +6352,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6632e6e5-69fe-42f0-a214-07f0ff0caf1d")
 		)
 		(pad "2" smd roundrect
@@ -7192,21 +6361,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a21f467d-83ab-462b-8a56-c25d06834260")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7284,12 +6442,6 @@
 		(path "/c59c6820-b15e-4387-8a0a-511058a740f2")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7361,21 +6513,10 @@
 			(roundrect_rratio 0.208333)
 			(net "/OCD")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "662299f8-9101-41f4-ba72-88aaa72e49ed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7453,14 +6594,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/4537b9b4-1a47-478a-bc72-0548ec344d97")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "12" "13" "20" "19" "18" "15" "16" "17" "11" "14" "9" "10" "21"
-					"22" "23" "24" "25" "26" "27" "28" "1" "2" "3" "4" "5" "6" "7" "8"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7959,7 +7092,7 @@
 			(uuid "69d44ba9-0dca-4c20-bc71-9d1718523fdb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-28W_7.5x17.9mm_P1.27mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-28W_7.5x17.9mm_P1.27mm.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8269,12 +7402,6 @@
 		(path "/937a088c-3bd3-4bcc-95ec-c1bf805633fb")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8337,17 +7464,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+12V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "1418ba76-766a-440d-acb8-039688d85c1a")
 		)
 		(pad "2" smd roundrect
@@ -8357,21 +7473,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a2926e34-d32e-499b-ade2-7f8025092bd0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8449,14 +7554,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/c9f85d5a-16a0-40b3-936d-08dd6c345e54")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "12" "13" "20" "19" "18" "15" "16" "17" "11" "14" "9" "10" "21"
-					"22" "23" "24" "25" "26" "27" "28" "1" "2" "3" "4" "5" "6" "7" "8"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8955,7 +8052,7 @@
 			(uuid "13368f34-ff1d-4cea-b9ca-89074d9530a9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-28W_7.5x17.9mm_P1.27mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-28W_7.5x17.9mm_P1.27mm.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9603,15 +8700,15 @@
 			(uuid "d0a76c3f-828e-4b03-8a35-93e5b0f93a3f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.74x4.75mm.step"
+		(model "${KIPRJMOD}/TSSOP-28EP_Type-TH-1_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -0.508 -0.635)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 90 -0 90)
 			)
 		)
 	)
@@ -9694,12 +8791,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/7d93db9c-8fff-4abd-aa05-09005ad74b74")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9762,17 +8853,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "4921d89b-e8f1-43b3-8610-e5a1fb829314")
 		)
 		(pad "2" smd roundrect
@@ -9782,21 +8862,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "bc13d4ff-4334-4da2-a3c0-811ba1080d5c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9874,12 +8943,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/47a322ca-a7e1-40b0-811c-9e43ba5d67af")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9942,17 +9005,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a6a73bfd-ee93-4e4c-a3fd-f5de40ca361a")
 		)
 		(pad "2" smd roundrect
@@ -9962,21 +9014,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b35ad8b7-880e-4c91-b1b5-0b043f88b958")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10054,12 +9095,6 @@
 		(path "/1ecca204-736b-40b0-872c-f4d1f9bd3093")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10122,17 +9157,6 @@
 			(roundrect_rratio 0.212766)
 			(net "/U_OUT")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6b483e6b-191b-46f6-9d10-287b6cfba3e8")
 		)
 		(pad "2" smd roundrect
@@ -10145,7 +9169,7 @@
 			(uuid "0f1dba06-c873-4164-9aaf-b6fc9bbc11dd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10223,13 +9247,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/9fba9fd8-c24f-4b67-8820-67f3be5cb1ca")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10373,17 +9390,6 @@
 			(net "+12V")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "923b9257-d985-4aba-9114-4df03f8df749")
 		)
 		(pad "2" thru_hole circle
@@ -10395,17 +9401,6 @@
 			(net "+5V")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "056b057e-9c17-429b-926b-1f70f53f17d7")
 		)
 		(pad "3" thru_hole circle
@@ -10417,17 +9412,6 @@
 			(net "+3.3V")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "8b6bef70-974e-4724-bb39-3e8d58326f2e")
 		)
 		(pad "4" thru_hole circle
@@ -10439,21 +9423,10 @@
 			(net "GND")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0c1b7591-93d5-4325-92c5-6fffaa49705a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10544,12 +9517,6 @@
 		(path "/4fa72ad6-7592-4fac-a10d-32a70b67b00b")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10614,17 +9581,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "8f34d987-9f70-41be-a283-6a31d6c722b9")
 		)
 		(pad "2" smd roundrect
@@ -10634,21 +9590,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ddb234f1-42b1-4c7a-bf0a-e2c2a5ad9092")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10726,12 +9671,6 @@
 		(path "/c3d09f3e-adae-44f7-a45c-df1f0efa1750")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10794,17 +9733,6 @@
 			(roundrect_rratio 0.212766)
 			(net "/U_REF")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "533c88d9-b96d-410f-99d7-dc4c161434c7")
 		)
 		(pad "2" smd roundrect
@@ -10817,7 +9745,7 @@
 			(uuid "8cdc4c73-f41d-44e8-8055-03bdd190523a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10908,12 +9836,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/13740cba-0f0d-47ff-b0b2-a886b9161d8d")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10976,17 +9898,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b153d1fa-7468-440f-aa3b-1497dbdcf2db")
 		)
 		(pad "2" smd roundrect
@@ -10999,7 +9910,7 @@
 			(uuid "609c820f-2e4a-4ed9-a408-8813f7682323")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11090,12 +10001,6 @@
 		(path "/472c8cd1-4c05-4859-8e30-1bdcc8e5ec74")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11158,17 +10063,6 @@
 			(roundrect_rratio 0.208333)
 			(net "/THERM_MCU")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "fcb7f34f-cf5d-48d2-90b3-025d42e90b7e")
 		)
 		(pad "2" smd roundrect
@@ -11178,21 +10072,10 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(R101-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "89828d82-7f08-429e-b537-62cab7919aff")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11283,12 +10166,6 @@
 		(path "/86e3494e-0e2b-4bac-9d3a-fdfffaf680af")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11351,17 +10228,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+12V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9e7fbd93-0a15-4007-afbf-577000c53417")
 		)
 		(pad "2" smd roundrect
@@ -11371,21 +10237,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6a0ba742-81d9-440a-948a-7c9e63dee22d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11463,12 +10318,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/1025919a-6bc0-4721-aabd-6d234a025b4b")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11531,17 +10380,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e9d8e87a-540d-4379-a25c-972b272c59b3")
 		)
 		(pad "2" smd roundrect
@@ -11551,21 +10389,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e61d9f82-3b9a-4ecf-b515-d878a7fd1d17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11643,12 +10470,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/ce74dfa7-51c7-491c-adb4-106933e631c7")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11711,17 +10532,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(D203-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "1d477c7c-36f3-439a-8268-738fdf769d83")
 		)
 		(pad "2" smd roundrect
@@ -11731,21 +10541,10 @@
 			(roundrect_rratio 0.208333)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "41e59d8f-19c5-4801-be23-542793e94051")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11823,12 +10622,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/13dad41e-d31b-4627-8970-ab79f711201d")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11891,17 +10684,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "85e49663-a356-413e-94af-b6d84431ed84")
 		)
 		(pad "2" smd roundrect
@@ -11911,21 +10693,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "fbf89285-c0c0-440c-829c-a15c9fd30818")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12016,12 +10787,6 @@
 		(path "/689ae0d2-9abf-4a14-8fc1-8582ed52e0b5/8efcc116-0d5f-45fb-80f0-d7fcc6e61fa1")
 		(sheetname "/Happy Lights/")
 		(sheetfile "inverter_happy_lights.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12084,17 +10849,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "deb3a2a1-f702-406f-93f8-e2b3ec50ce50")
 		)
 		(pad "2" smd roundrect
@@ -12107,7 +10861,7 @@
 			(uuid "64b80f3b-7599-4a43-8d36-5646717e5eba")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12185,12 +10939,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/fdaf6f35-9d8d-4fb8-84ce-5c3bfc722ac6")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12253,17 +11001,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(U401-~{RESET})")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ac892aa4-7760-49bf-a989-0087241288d8")
 		)
 		(pad "2" smd roundrect
@@ -12273,21 +11010,10 @@
 			(roundrect_rratio 0.208333)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "323835a8-780c-4988-bd08-ad2314e6c742")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12365,12 +11091,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/796bc7e5-e4ca-4115-b9cb-94f1896793ef")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12433,17 +11153,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(C305-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f8376578-f8ec-45cb-953e-48ab86425ec6")
 		)
 		(pad "2" smd roundrect
@@ -12453,21 +11162,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "11cd2c63-584a-464f-9bb2-0d8941f43f1a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12545,12 +11243,6 @@
 		(path "/153b7867-00ff-4117-beaa-334510b1077a")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12613,17 +11305,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "fc525243-1300-4841-8b87-0eebf9f9f6e6")
 		)
 		(pad "2" smd roundrect
@@ -12633,21 +11314,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0e2569b4-e7fc-4a3e-8bc9-455ab288b240")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12725,12 +11395,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/19e0c6be-f1d2-483c-b8e8-560481ec35a3")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12793,17 +11457,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9ff0c031-09cd-4aa3-bf64-a964e8e8b8cb")
 		)
 		(pad "2" smd roundrect
@@ -12813,21 +11466,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "92fa26cb-db44-4715-b0ab-7400eef4d59d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12896,12 +11538,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/a567372d-9a6f-4b0a-814b-52d8d51c1c73")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "8" "1" "4" "5" "2" "3" "7" "6")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13128,7 +11764,7 @@
 			(uuid "404d3bd2-b26c-4a19-9b66-3a4f230b53e8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-8.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-8.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13219,12 +11855,6 @@
 		(path "/fad9d82b-8d61-480c-bd3b-7d792cb3b283")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13287,17 +11917,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "23ba1dbe-9aaf-4ac9-a13b-759400421154")
 		)
 		(pad "2" smd roundrect
@@ -13310,7 +11929,7 @@
 			(uuid "a7f3667b-6c5d-4562-8adc-693424979e85")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13401,12 +12020,6 @@
 		(path "/0e755c2e-64a2-4e2c-be20-f0bd89ad9a02")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13469,17 +12082,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+12V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e0c01867-40e8-4db4-a251-ed0218b3af7f")
 		)
 		(pad "2" smd roundrect
@@ -13489,21 +12091,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cbbbac32-e383-42e1-ae0f-bd30f94ff018")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13581,12 +12172,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/8c41024a-1926-4ae3-9050-27754a42090e")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13649,17 +12234,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "7e7ab75e-1506-44ac-b819-bfe856bc261d")
 		)
 		(pad "2" smd roundrect
@@ -13669,21 +12243,10 @@
 			(roundrect_rratio 0.208333)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f1909f46-48ea-49fa-b0b5-61da54bd3014")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13761,13 +12324,6 @@
 		(path "/720ac6e8-41e2-435a-bf06-17c54d850ee8")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13931,17 +12487,6 @@
 			(net "/MUX/GP0_B.TEMP_H")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "d0cbd413-81eb-492b-8239-e6c222eafb17")
 		)
 		(pad "2" thru_hole circle
@@ -13953,17 +12498,6 @@
 			(net "/MUX/GP0_B.TEMP_L")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9d71423b-a192-4687-a3a1-81f0d1743d2d")
 		)
 		(pad "3" thru_hole circle
@@ -13975,17 +12509,6 @@
 			(net "/GDPWM_B_H")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f3d3d3e9-1149-44bb-8292-2c07d16469e2")
 		)
 		(pad "4" thru_hole circle
@@ -13997,17 +12520,6 @@
 			(net "/GDPWM_B_L")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ab82b2ac-ac19-417b-844d-aaea38a161d6")
 		)
 		(pad "5" thru_hole circle
@@ -14019,17 +12531,6 @@
 			(net "/MUX/GP0_B.RDY_H")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "85099184-33f9-44e3-8a51-062c71ef178f")
 		)
 		(pad "6" thru_hole circle
@@ -14041,17 +12542,6 @@
 			(net "/MUX/GP0_B.RDY_L")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9ed25025-5a7d-44fd-add3-f9f78922656c")
 		)
 		(pad "7" thru_hole circle
@@ -14063,17 +12553,6 @@
 			(net "/MUX/GP0_B.FLT_H")
 			(pinfunction "Pin_7_7")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "2a148982-5a23-4b2a-95c4-688d04a3cd3f")
 		)
 		(pad "8" thru_hole circle
@@ -14085,17 +12564,6 @@
 			(net "/MUX/GP0_B.FLT_L")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0ee2b503-500a-4af8-b33f-1afb8ce20819")
 		)
 		(pad "9" thru_hole circle
@@ -14107,17 +12575,6 @@
 			(net "/MUX/GP0_B.RST_H")
 			(pinfunction "Pin_9_9")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ec3dcc7b-4269-4480-b5a8-163cabb861f9")
 		)
 		(pad "10" thru_hole circle
@@ -14129,17 +12586,6 @@
 			(net "/MUX/GP0_B.RST_L")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0ec7095c-9b26-4f0e-a76c-795026a0a5fe")
 		)
 		(pad "11" thru_hole circle
@@ -14151,17 +12597,6 @@
 			(net "+5V")
 			(pinfunction "Pin_11_11")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b56a93d2-d85f-4937-ac2b-7f26aacd6b9d")
 		)
 		(pad "12" thru_hole circle
@@ -14173,17 +12608,6 @@
 			(net "+12V")
 			(pinfunction "Pin_12_12")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "abb58d0c-89ad-44a8-8ebe-7277aaa1069f")
 		)
 		(pad "13" thru_hole circle
@@ -14195,17 +12619,6 @@
 			(net "GND")
 			(pinfunction "Pin_13_13")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6cba0883-896e-4a41-b2a9-e7abee590e16")
 		)
 		(pad "14" thru_hole circle
@@ -14217,21 +12630,10 @@
 			(net "GND")
 			(pinfunction "Pin_14_14")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a3ce3d11-7cc2-4b10-9a30-9460be9172a1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14335,12 +12737,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/9dd2f79c-7e01-4eec-b3c5-3de2e44a1454")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14453,17 +12849,6 @@
 			(net "GND")
 			(pinfunction "K_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "2210a88a-fa0c-4b02-a1ca-948dffd6b46a")
 		)
 		(pad "2" smd roundrect
@@ -14474,21 +12859,10 @@
 			(net "Net-(D201-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "38542bd6-cf8a-49c1-8e0a-a238790e0345")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14579,12 +12953,6 @@
 		(path "/e49dfeaa-307b-4585-8ed8-5c76585bb23e")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14647,17 +13015,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "19cc30f0-f337-4626-9523-69a973d99237")
 		)
 		(pad "2" smd roundrect
@@ -14667,21 +13024,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e000ce6c-548c-4037-9e12-39e9a7cff0f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14759,12 +13105,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/0ce754b5-b3fa-49e3-95aa-2f37ec96d797")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14827,17 +13167,6 @@
 			(roundrect_rratio 0.192308)
 			(net "/CAN/CAN2.H")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "26aad31c-aaf3-4780-b60b-63c427ab2b2c")
 		)
 		(pad "2" smd roundrect
@@ -14847,21 +13176,10 @@
 			(roundrect_rratio 0.192308)
 			(net "Net-(C306-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3b9fd8ec-1dc1-448d-856b-415387d13ae5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14952,12 +13270,6 @@
 		(path "/604acf56-1919-4721-9f21-a11f20ccbcaf")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15020,17 +13332,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "41f7291d-0f81-499d-8bff-a2c110dfad44")
 		)
 		(pad "2" smd roundrect
@@ -15040,21 +13341,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "260477c2-8a0d-4ee9-b6ab-c668aa5d6d20")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15132,17 +13422,6 @@
 		(path "/1bdb5e79-78ea-4b2c-8267-dcce303bc78b")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "28" "7" "5" "6" "55" "8" "9" "10" "11" "22" "23" "38" "39" "40"
-					"41" "52" "53" "54" "2" "3" "4" "1" "16" "32" "31" "63" "15" "47" "48"
-					"27" "64" "29" "12" "13" "14" "17" "18" "19" "20" "21" "42" "43" "44"
-					"45" "46" "49" "50" "51" "24" "25" "26" "56" "57" "58" "59" "60" "61"
-					"62" "30" "33" "34" "35" "36" "37"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16101,7 +14380,7 @@
 			(uuid "e6f4601e-7037-4d35-add2-dfb462ae9cc1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16179,12 +14458,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/b43fcb6e-a8a6-4556-9cd3-2db3eee9598c")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16256,21 +14529,10 @@
 			(roundrect_rratio 0.208333)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "d270dd8d-80f7-4283-8fb0-90e96500a1c9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16374,12 +14636,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/b9ae5783-0272-4126-a12a-6b15dbfb8f1b")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16492,17 +14748,6 @@
 			(net "GND")
 			(pinfunction "K_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "41af3d46-b19a-4a4f-9c61-d004760f2c31")
 		)
 		(pad "2" smd roundrect
@@ -16513,21 +14758,10 @@
 			(net "Net-(D204-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "7c31c547-91dd-4637-88ee-12cc4716aa13")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16605,12 +14839,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/a7e614cd-cb22-4096-85fb-59162c20c7ab")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16673,17 +14901,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(C306-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "332fd300-3c98-4c11-8bd2-d5ba7694a874")
 		)
 		(pad "2" smd roundrect
@@ -16693,21 +14910,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c3fb6053-c221-4581-a627-7c71a0a07051")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16798,12 +15004,6 @@
 		(path "/f2cd0f7d-f81f-4c0f-a372-c17e4796fd93")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16828,7 +15028,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.88 0.98) (xy -1.88 0.98) (xy -1.88 -0.98) (xy 1.88 -0.98)
+				(xy -1.88 -0.98) (xy 1.88 -0.98) (xy 1.88 0.98) (xy -1.88 0.98)
 			)
 			(stroke
 				(width 0.05)
@@ -16840,7 +15040,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1 0.625) (xy -1 0.625) (xy -1 -0.625) (xy 1 -0.625)
+				(xy -1 -0.625) (xy 1 -0.625) (xy 1 0.625) (xy -1 0.625)
 			)
 			(stroke
 				(width 0.1)
@@ -16868,17 +15068,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "49530baa-3b62-4650-a486-7219102a6b5c")
 		)
 		(pad "2" smd roundrect
@@ -16888,21 +15077,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "550b628e-c7c3-4e9b-a38a-a7a71b1121c6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16993,12 +15171,6 @@
 		(path "/0193cb0e-769a-4662-84a4-9f27d6c1737f/c9af2fd1-355c-4c30-bc92-60b14594585d")
 		(sheetname "/MUX/")
 		(sheetfile "inverter_mux.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17073,7 +15245,7 @@
 			(uuid "9ce9adf5-6438-4f5c-9377-2422c5312047")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17164,12 +15336,6 @@
 		(path "/689ae0d2-9abf-4a14-8fc1-8582ed52e0b5/2c20adb5-7e74-42c9-83f1-875363da9b28")
 		(sheetname "/Happy Lights/")
 		(sheetfile "inverter_happy_lights.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17232,17 +15398,6 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(U501-REXT)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "fe4af61c-bf94-4295-b646-c96ab022de75")
 		)
 		(pad "2" smd roundrect
@@ -17252,21 +15407,10 @@
 			(roundrect_rratio 0.208333)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c4fa163e-0c43-4da1-86a0-63acc5c639c1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17357,12 +15501,6 @@
 		(path "/ce51e95f-10ed-4766-831f-f8fa5401e935")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17425,17 +15563,6 @@
 			(roundrect_rratio 0.212766)
 			(net "/THERM_MCU")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3a02abfd-fbae-4797-a8be-da66d694acbe")
 		)
 		(pad "2" smd roundrect
@@ -17445,21 +15572,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c1dade3d-2fec-46d0-a1f9-635c31ed9ced")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17550,12 +15666,6 @@
 		(path "/5d5426ec-2187-4b77-990e-a943fd5e676d")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17618,17 +15728,6 @@
 			(roundrect_rratio 0.208333)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e926a1ba-e3b8-4acd-9ea9-86f5cea3688b")
 		)
 		(pad "2" smd roundrect
@@ -17638,21 +15737,10 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(Y101-OE)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "86f46c44-6e2e-43fc-9afb-848b2eae4ab3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17962,12 +16050,6 @@
 		(path "/9c90107f-faf3-425a-83be-611f8326951c")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18030,17 +16112,6 @@
 			(roundrect_rratio 0.208333)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6b2d354a-2ff1-4099-8444-c5f1cc166d99")
 		)
 		(pad "2" smd roundrect
@@ -18050,21 +16121,10 @@
 			(roundrect_rratio 0.208333)
 			(net "Net-(R101-Pad1)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "79bd939c-f550-4171-aaf5-51c4b914925a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18155,12 +16215,6 @@
 		(path "/bd759a04-101a-4997-83cb-434b06d2f592")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18225,17 +16279,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cd5422cf-c0cb-43ed-b341-3d21d1a02519")
 		)
 		(pad "2" smd roundrect
@@ -18245,21 +16288,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "296d19f6-0421-4e13-86cc-3e84861ce85e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18337,12 +16369,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/a3093e13-e9ca-40b4-b903-4d865177e326")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18405,17 +16431,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(D202-A)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "5c843077-6779-4a01-9c8f-a57a7b98ffda")
 		)
 		(pad "2" smd roundrect
@@ -18425,21 +16440,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "27223b86-d64f-45b9-8f81-8b3078e889ee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18517,13 +16521,6 @@
 		(path "/3dc9051e-2150-470c-8fbe-95e18a040410")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18687,17 +16684,6 @@
 			(net "/MUX/GP0_A.TEMP_H")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a91a5325-52d4-46e1-8978-d96334e6aa77")
 		)
 		(pad "2" thru_hole circle
@@ -18709,17 +16695,6 @@
 			(net "/MUX/GP0_A.TEMP_L")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "585ee03c-c427-4b89-9027-d77651520ba7")
 		)
 		(pad "3" thru_hole circle
@@ -18731,17 +16706,6 @@
 			(net "/GDPWM_A_H")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ea482c3d-41a4-4974-907e-d468119f63db")
 		)
 		(pad "4" thru_hole circle
@@ -18753,17 +16717,6 @@
 			(net "/GDPWM_A_L")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ab46d706-7a1c-4c77-90da-30f796652b55")
 		)
 		(pad "5" thru_hole circle
@@ -18775,17 +16728,6 @@
 			(net "/MUX/GP0_A.RDY_H")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "d73e4ed6-603f-4e00-b704-6b3e63482642")
 		)
 		(pad "6" thru_hole circle
@@ -18797,17 +16739,6 @@
 			(net "/MUX/GP0_A.RDY_L")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ffa62819-61e5-4526-804c-5164523cb6dc")
 		)
 		(pad "7" thru_hole circle
@@ -18819,18 +16750,6 @@
 			(net "/MUX/GP0_A.FLT_H")
 			(pinfunction "Pin_7_7")
 			(pintype "passive")
-			(zone_connect 1)
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9bae3ce2-c610-4947-9ec7-8ed2759386ba")
 		)
 		(pad "8" thru_hole circle
@@ -18842,17 +16761,6 @@
 			(net "/MUX/GP0_A.FLT_L")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "d37c9de6-f70a-4301-beb7-e10748f32b1e")
 		)
 		(pad "9" thru_hole circle
@@ -18864,17 +16772,6 @@
 			(net "/MUX/GP0_A.RST_H")
 			(pinfunction "Pin_9_9")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9374dc6d-3c96-4fec-b7b6-7b9630c83573")
 		)
 		(pad "10" thru_hole circle
@@ -18886,17 +16783,6 @@
 			(net "/MUX/GP0_A.RST_L")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "d2b6a370-43f8-4cc3-8604-40ee6cd6357a")
 		)
 		(pad "11" thru_hole circle
@@ -18908,17 +16794,6 @@
 			(net "+5V")
 			(pinfunction "Pin_11_11")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "8f876ba8-0054-4be8-adb0-40b98c738d10")
 		)
 		(pad "12" thru_hole circle
@@ -18930,17 +16805,6 @@
 			(net "+12V")
 			(pinfunction "Pin_12_12")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cf4eb4a6-2ad4-45f3-8162-6b17bcf2f90d")
 		)
 		(pad "13" thru_hole circle
@@ -18952,17 +16816,6 @@
 			(net "GND")
 			(pinfunction "Pin_13_13")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b438cf6a-6911-4e6d-b7cb-cbae4ed4a072")
 		)
 		(pad "14" thru_hole circle
@@ -18974,21 +16827,10 @@
 			(net "GND")
 			(pinfunction "Pin_14_14")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0e5bdd8b-4f63-43cd-bd25-d99c6449ad4c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19065,12 +16907,6 @@
 		(path "/57c13f90-c553-4c73-9f7e-54e73f9ed449")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "4" "2" "3")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19146,17 +16982,6 @@
 			(net "Net-(Y101-OE)")
 			(pinfunction "OE_1")
 			(pintype "input")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "4b635ea2-65f5-497c-b7c4-5d4569643081")
 		)
 		(pad "2" smd roundrect
@@ -19167,17 +16992,6 @@
 			(net "GND")
 			(pinfunction "GND_2")
 			(pintype "power_in")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cecd6774-26fa-495f-90e9-a51aba73c285")
 		)
 		(pad "3" smd roundrect
@@ -19188,17 +17002,6 @@
 			(net "/48MHZ_CLK")
 			(pinfunction "OUT_3")
 			(pintype "output")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "e993a935-0974-482a-8111-fcbbd219e7b9")
 		)
 		(pad "4" smd roundrect
@@ -19209,21 +17012,10 @@
 			(net "+3.3V")
 			(pinfunction "Vdd_4")
 			(pintype "power_in")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "36016b92-4b8c-48a2-8b28-1a576677b8cd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19319,12 +17111,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/4c318068-72d1-491d-addd-e167e9286189")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19516,17 +17302,6 @@
 			(net "+5V")
 			(pinfunction "K_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3a23ef0f-79d4-47b2-8cd8-94c61bd4ac65")
 		)
 		(pad "2" smd roundrect
@@ -19537,21 +17312,10 @@
 			(net "Net-(D202-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "8ab77f23-9e38-48a8-9801-8f1db63ffc88")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19642,12 +17406,6 @@
 		(path "/47d19616-7f3a-4ce3-8ad9-700ffda40a40/142bac02-1ab6-4fbd-a73f-8400980a6d70")
 		(sheetname "/CAN/")
 		(sheetfile "inverter_can.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19719,21 +17477,10 @@
 			(roundrect_rratio 0.212766)
 			(net "+5V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "4e8a348d-104d-4426-bb8c-fba4bdf953e8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19803,12 +17550,6 @@
 		(path "/bf558dc1-3a17-4bfa-b37e-13a3f028e71e")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "4" "6")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20088,12 +17829,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/5fed59de-88a3-4b6e-a244-f315ae9ef18c")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20156,17 +17891,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+12V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cc446049-26ec-452e-b2eb-355da310278a")
 		)
 		(pad "2" smd roundrect
@@ -20176,21 +17900,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "30fd84af-aff6-4ba9-a905-6333f4d8f85e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20268,12 +17981,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/562c4edf-7a07-4cc0-836e-d1a260bd1076")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20336,17 +18043,6 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(U201-SW)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "5c1fa83a-14a0-4d90-8925-67605f567815")
 		)
 		(pad "2" smd roundrect
@@ -20356,21 +18052,10 @@
 			(roundrect_rratio 0.212766)
 			(net "Net-(U201-BOOT)")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "6673797b-8c6e-420b-a205-d81ccb878aa2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20448,13 +18133,6 @@
 		(path "/74ba938c-0eae-4d60-b6f5-5c7779b00e81")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20618,17 +18296,6 @@
 			(net "/MUX/GP1_A.TEMP_H")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "2a27300b-a525-47b0-b702-04960338ce07")
 		)
 		(pad "2" thru_hole circle
@@ -20640,17 +18307,6 @@
 			(net "/MUX/GP1_A.TEMP_L")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "9d36da07-6bdf-40c3-9cea-332b11a0227b")
 		)
 		(pad "3" thru_hole circle
@@ -20662,17 +18318,6 @@
 			(net "/GDPWM_C_H")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0805716e-2c68-479d-9cb0-b753fd6de07e")
 		)
 		(pad "4" thru_hole circle
@@ -20684,17 +18329,6 @@
 			(net "/GDPWM_C_L")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cdbb623a-532d-4b34-a905-8e2c7e7bc8e8")
 		)
 		(pad "5" thru_hole circle
@@ -20706,17 +18340,6 @@
 			(net "/MUX/GP1_A.RDY_H")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "8d14d01b-4aa9-4199-bc54-a725e8b87df9")
 		)
 		(pad "6" thru_hole circle
@@ -20728,17 +18351,6 @@
 			(net "/MUX/GP1_A.RDY_L")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "c38b6f9f-be5b-473a-936c-8ff044e33fb7")
 		)
 		(pad "7" thru_hole circle
@@ -20750,17 +18362,6 @@
 			(net "/MUX/GP1_A.FLT_H")
 			(pinfunction "Pin_7_7")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "94144483-943d-4a44-823c-0bccdb1537b0")
 		)
 		(pad "8" thru_hole circle
@@ -20772,17 +18373,6 @@
 			(net "/MUX/GP1_A.FLT_L")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "32793c1a-d55f-40ea-bb5f-7e9d7f874a8e")
 		)
 		(pad "9" thru_hole circle
@@ -20794,17 +18384,6 @@
 			(net "/MUX/GP1_A.RST_H")
 			(pinfunction "Pin_9_9")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "b46bb5f5-8739-4ad5-abdd-f7aab4dc5d22")
 		)
 		(pad "10" thru_hole circle
@@ -20816,17 +18395,6 @@
 			(net "/MUX/GP1_A.RST_L")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a4cbe0f7-8f4e-42b1-b348-cc6a008210bf")
 		)
 		(pad "11" thru_hole circle
@@ -20838,17 +18406,6 @@
 			(net "+5V")
 			(pinfunction "Pin_11_11")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0a435c25-529b-4b7a-8a79-d23b71580a65")
 		)
 		(pad "12" thru_hole circle
@@ -20860,17 +18417,6 @@
 			(net "+12V")
 			(pinfunction "Pin_12_12")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "063cc22e-bc7c-4101-b10f-96c06b4b6960")
 		)
 		(pad "13" thru_hole circle
@@ -20882,17 +18428,6 @@
 			(net "GND")
 			(pinfunction "Pin_13_13")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "19341d30-9162-4e60-90aa-39003f4e75c8")
 		)
 		(pad "14" thru_hole circle
@@ -20904,21 +18439,10 @@
 			(net "GND")
 			(pinfunction "Pin_14_14")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f4588518-5783-4332-b832-02ac77011e4f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20996,12 +18520,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/69e5cc65-0738-4a4c-857a-72446658f9b5")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21064,17 +18582,6 @@
 			(roundrect_rratio 0.212766)
 			(net "+3.3V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "306fe1ac-de0f-4083-abf2-5ae2f9a95144")
 		)
 		(pad "2" smd roundrect
@@ -21084,21 +18591,10 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "56308272-cc9f-4769-88c7-fecd148ea2e0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21176,13 +18672,6 @@
 		(path "/293dbf37-ceda-4e99-97a5-980ac0c75add")
 		(sheetname "/")
 		(sheetfile "inverter_master_pcb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6")
-			)
-		)
-		(zone_connect 1)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21326,17 +18815,6 @@
 			(net "+12V")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ab283857-8259-400a-9503-2495fca6c9bc")
 		)
 		(pad "2" thru_hole circle
@@ -21348,17 +18826,6 @@
 			(net "/CAN/CAN1.H")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "3c5227bd-8959-4d8f-910c-289c9f0a9dc9")
 		)
 		(pad "3" thru_hole circle
@@ -21370,17 +18837,6 @@
 			(net "/CAN/CAN1.L")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "f95d6bd4-038a-4667-8cfa-048ab48562ee")
 		)
 		(pad "4" thru_hole circle
@@ -21392,17 +18848,6 @@
 			(net "/CAN/CAN2.H")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "0639f1b6-46c5-45f1-a6bd-263a7f6705bf")
 		)
 		(pad "5" thru_hole circle
@@ -21414,17 +18859,6 @@
 			(net "/CAN/CAN2.L")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "ce0188b7-771b-415f-8bf4-610bf8906d27")
 		)
 		(pad "6" thru_hole circle
@@ -21436,21 +18870,10 @@
 			(net "GND")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "cc0ab99c-9f6c-4c0b-8a83-cde9c60e76e9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21528,12 +18951,6 @@
 		(path "/c5cedf2c-a96d-4dc7-b219-81b9159f1de2/eb42cfd1-a4d1-418b-b3e5-2cebee5abe35")
 		(sheetname "/Power/")
 		(sheetfile "inverter_power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21596,17 +19013,6 @@
 			(roundrect_rratio 0.212766)
 			(net "GND")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "a899cfd7-138b-4714-be5b-bdea6ccc5de1")
 		)
 		(pad "2" smd roundrect
@@ -21616,21 +19022,10 @@
 			(roundrect_rratio 0.212766)
 			(net "+12V")
 			(pintype "passive")
-			(teardrops
-				(best_length_ratio 0.5)
-				(max_length 1)
-				(best_width_ratio 1)
-				(max_width 2)
-				(curved_edges no)
-				(filter_ratio 0.9)
-				(enabled yes)
-				(allow_two_segments yes)
-				(prefer_zone_connections yes)
-			)
 			(uuid "11d803e1-821d-4e38-90d5-6e4a0db9a2de")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42244,10 +39639,17 @@
 		(uuid "a9bcaaef-ee4e-484e-8550-b23c6870a930")
 	)
 	(zone
+<<<<<<< HEAD
 		(net "Net-(Y101-OE)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30166)
+=======
+		(net "Net-(U501-REXT)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30174)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 		(attr
 			(teardrop
 				(type padvia)
@@ -42262,12 +39664,18 @@
 		)
 		(polygon
 			(pts
+<<<<<<< HEAD
 				(xy 138.7125 105.75) (xy 138.7125 106.25) (xy 139.7635 106.25) (xy 139.7635 106) (xy 139.2125 105.5)
+=======
+				(xy 124.067309 83.921967) (xy 123.890533 83.745191) (xy 123.554658 83.975) (xy 123.636793 84.175707)
+				(xy 124.120342 83.975)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 139.218431 105.505382) (xy 139.759662 105.996517) (xy 139.763486 106.004614) (xy 139.7635 106.005181)
 				(xy 139.7635 106.2383) (xy 139.760073 106.246573) (xy 139.7518 106.25) (xy 138.7242 106.25) (xy 138.715927 106.246573)
 				(xy 138.7125 106.2383) (xy 138.7125 105.757231) (xy 138.715927 105.748958) (xy 138.718968 105.746766)
@@ -42339,10 +39747,15 @@
 				(xy 117.682052 129.286398) (xy 117.204532 130.407706) (xy 117.198137 130.413975) (xy 117.189305 130.413938)
 				(xy 116.617954 130.178248) (xy 116.611613 130.171925) (xy 116.610837 130.16911) (xy 116.508035 129.459562)
 				(xy 116.51024 129.450883) (xy 116.515775 129.446833) (xy 117.501446 129.104755)
+=======
+				(xy 124.067309 83.921967) (xy 123.890533 83.745191) (xy 123.554658 83.975) (xy 123.636793 84.175707)
+				(xy 124.120342 83.975)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
 	(zone
+<<<<<<< HEAD
 		(net "+5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -45847,6 +43260,8 @@
 		)
 	)
 	(zone
+=======
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 		(net "+12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -45871,10 +43286,14 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 126.63325 123.607292) (xy 126.819701 123.794674) (xy 126.823107 123.802955) (xy 126.822362 123.807034)
 				(xy 126.752847 123.992408) (xy 126.746734 123.998951) (xy 126.741892 124) (xy 126.508108 124) (xy 126.499835 123.996573)
 				(xy 126.497153 123.992408) (xy 126.427637 123.807032) (xy 126.427941 123.798085) (xy 126.430292 123.794681)
 				(xy 126.616708 123.607332) (xy 126.624971 123.603887)
+=======
+				(xy 126.5 124) (xy 126.75 124) (xy 126.825 123.8) (xy 126.625 123.599) (xy 126.425 123.8)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
@@ -45882,7 +43301,11 @@
 		(net "+3.3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
+<<<<<<< HEAD
 		(priority 30172)
+=======
+		(priority 30000)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 		(attr
 			(teardrop
 				(type padvia)
@@ -45897,14 +43320,20 @@
 		)
 		(polygon
 			(pts
+<<<<<<< HEAD
 				(xy 144.557714 100.214568) (xy 144.380938 100.391344) (xy 144.452982 100.463388) (xy 144.54137 100.5)
 				(xy 144.922112 100.652164) (xy 145.040484 100.375) (xy 144.922112 100.097836) (xy 144.54137 100.25)
 				(xy 144.629758 100.286612)
+=======
+				(xy 142.43406 100.910837) (xy 142.610837 100.73406) (xy 142.377164 100.285195) (xy 142.097478 100.397478)
+				(xy 141.985195 100.677164)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 144.920452 100.102188) (xy 144.9266 100.108346) (xy 145.038521 100.370405) (xy 145.038619 100.379359)
 				(xy 145.038521 100.379595) (xy 144.9266 100.641653) (xy 144.920199 100.647916) (xy 144.911498 100.647922)
 				(xy 144.541461 100.500036) (xy 144.541326 100.499981) (xy 144.456338 100.464777) (xy 144.452542 100.462241)
@@ -46013,6 +43442,10 @@
 				(xy 156.461518 78.239833) (xy 156.461774 78.239134) (xy 156.983888 76.813949) (xy 156.986261 76.810057)
 				(xy 156.98826 76.807886) (xy 156.994492 76.804354) (xy 156.994574 76.804337) (xy 156.996949 76.804093)
 				(xy 157.477333 76.804093)
+=======
+				(xy 142.43406 100.910837) (xy 142.610837 100.73406) (xy 142.377164 100.285195) (xy 142.097478 100.397478)
+				(xy 141.985195 100.677164)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
@@ -46042,6 +43475,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 126.630138 124.260121) (xy 126.63016 124.260175) (xy 126.704261 124.44125) (xy 126.704223 124.450204)
 				(xy 126.70004 124.455337) (xy 126.37998 124.674325) (xy 126.371217 124.676169) (xy 126.3651 124.672942)
 				(xy 126.154529 124.462371) (xy 126.151102 124.454098) (xy 126.154529 124.445825) (xy 126.158313 124.443294)
@@ -48028,6 +45462,10 @@
 				(xy 149.003557 121.297302) (xy 148.765407 122.09753) (xy 148.759763 122.104482) (xy 148.75753 122.105407)
 				(xy 147.957302 122.343557) (xy 147.948395 122.342632) (xy 147.942919 122.336201) (xy 147.474846 120.996136)
 				(xy 147.475353 120.987196) (xy 147.477616 120.984008) (xy 147.644006 120.817618) (xy 147.652278 120.814192)
+=======
+				(xy 126.195191 124.503033) (xy 126.371967 124.679809) (xy 126.707842 124.45) (xy 126.625707 124.249293)
+				(xy 126.142158 124.45)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
@@ -48057,6 +45495,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 175.944914 89.84726) (xy 177.349194 90.465309) (xy 177.355386 90.471778) (xy 177.35519 90.480731)
 				(xy 177.354831 90.481474) (xy 176.96529 91.220396) (xy 176.960396 91.22529) (xy 176.221474 91.614831)
 				(xy 176.212558 91.615658) (xy 176.205668 91.609937) (xy 176.205309 91.609194) (xy 175.58726 90.204914)
@@ -48127,6 +45566,9 @@
 				(xy 150.45771 66.8125) (xy 150.449437 66.809073) (xy 150.446959 66.805416) (xy 150.372823 66.632729)
 				(xy 150.134646 66.077931) (xy 150.134532 66.068978) (xy 150.1371 66.065068) (xy 150.691705 65.507341)
 				(xy 150.699967 65.503892)
+=======
+				(xy 126.75 123.85) (xy 126.5 123.85) (xy 126.425 124.05) (xy 126.625 124.251) (xy 126.825 124.05)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
@@ -48134,7 +45576,11 @@
 		(net "+3.3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
+<<<<<<< HEAD
 		(priority 30164)
+=======
+		(priority 30001)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 		(attr
 			(teardrop
 				(type padvia)
@@ -48149,12 +45595,19 @@
 		)
 		(polygon
 			(pts
+<<<<<<< HEAD
 				(xy 140.7 89.975) (xy 140.7 90.225) (xy 141.2 90.7) (xy 141.801 90.1) (xy 141.354329 89.71903)
+=======
+				(xy 144.557714 100.214568) (xy 144.380938 100.391344) (xy 144.452982 100.463388) (xy 144.54137 100.5)
+				(xy 144.922112 100.652164) (xy 145.040484 100.375) (xy 144.922112 100.097836) (xy 144.54137 100.25)
+				(xy 144.629758 100.286612)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 141.356757 89.721759) (xy 141.359659 89.723576) (xy 141.791355 90.091774) (xy 141.795425 90.09975)
 				(xy 141.792664 90.108269) (xy 141.792028 90.108956) (xy 141.208063 90.69195) (xy 141.199787 90.69537)
 				(xy 141.191739 90.692152) (xy 140.703642 90.228459) (xy 140.700004 90.220277) (xy 140.7 90.219977)
@@ -48191,6 +45644,11 @@
 				(xy 157.497897 136.534932) (xy 156.943296 137.092657) (xy 156.935033 137.096107) (xy 156.92675 137.092703)
 				(xy 156.926704 137.092657) (xy 156.372102 136.534932) (xy 156.368698 136.526649) (xy 156.369646 136.52207)
 				(xy 156.681959 135.794584) (xy 156.688371 135.788334) (xy 156.69271 135.7875) (xy 157.17729 135.7875)
+=======
+				(xy 144.557714 100.214568) (xy 144.380938 100.391344) (xy 144.452982 100.463388) (xy 144.54137 100.5)
+				(xy 144.922112 100.652164) (xy 145.040484 100.375) (xy 144.922112 100.097836) (xy 144.54137 100.25)
+				(xy 144.629758 100.286612)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
@@ -56573,6 +54031,7 @@
 		)
 	)
 	(zone
+<<<<<<< HEAD
 		(net "/MUX/GP0_A.TEMP_L")
 		(layer "B.Cu")
 		(hatch none 0.1)
@@ -56609,6 +54068,9 @@
 	)
 	(zone
 		(net "+5V")
+=======
+		(net "+3.3V")
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30001)
@@ -56626,13 +54088,19 @@
 		)
 		(polygon
 			(pts
+<<<<<<< HEAD
 				(xy 117.474264 74.087817) (xy 117.827817 73.734264) (xy 117.05 72.107918) (xy 116.199293 72.459293)
 				(xy 115.847918 73.31)
+=======
+				(xy 144.665444 100.262323) (xy 144.488667 100.4391) (xy 144.687956 100.638388) (xy 144.776344 100.675)
+				(xy 145.076075 100.672433) (xy 145.095507 100.55) (xy 144.739484 100.414158) (xy 144.776344 100.425)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 		(filled_polygon
 			(layer "B.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 117.048713 72.112157) (xy 117.05478 72.117914) (xy 117.824245 73.726796) (xy 117.824723 73.735738)
 				(xy 117.821963 73.740117) (xy 117.480117 74.081963) (xy 117.471844 74.08539) (xy 117.466796 74.084245)
 				(xy 115.857914 73.31478) (xy 115.851929 73.308119) (xy 115.852148 73.299758) (xy 116.197438 72.463782)
@@ -56705,6 +54173,10 @@
 				(xy 138.399102 116.977889) (xy 138.396553 116.974075) (xy 138.053314 116.143064) (xy 138.052428 116.138584)
 				(xy 138.05243 116.136804) (xy 138.055863 116.128538) (xy 138.057085 116.127318) (xy 138.06098 116.124747)
 				(xy 139.753323 115.444321) (xy 139.757804 115.443478)
+=======
+				(xy 144.665444 100.262323) (xy 144.488667 100.4391) (xy 144.687956 100.638388) (xy 144.776344 100.675)
+				(xy 145.076075 100.672433) (xy 145.095507 100.55) (xy 144.739484 100.414158) (xy 144.776344 100.425)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
@@ -56712,7 +54184,11 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
+<<<<<<< HEAD
 		(priority 30020)
+=======
+		(priority 30000)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 		(attr
 			(teardrop
 				(type padvia)
@@ -56734,6 +54210,7 @@
 		(filled_polygon
 			(layer "B.Cu")
 			(pts
+<<<<<<< HEAD
 				(xy 141.862543 99.807704) (xy 142.274187 100.154875) (xy 142.278302 100.162828) (xy 142.276009 100.170832)
 				(xy 142.103529 100.401177) (xy 142.101177 100.403529) (xy 141.870832 100.576009) (xy 141.862155 100.578225)
 				(xy 141.854875 100.574187) (xy 141.507704 100.162543) (xy 141.50499 100.154009) (xy 141.508374 100.146728)
@@ -56876,6 +54353,10 @@
 				(xy 136.88238 66.915994) (xy 136.715994 67.08238) (xy 136.707721 67.085807) (xy 136.703863 67.085153)
 				(xy 135.363798 66.61708) (xy 135.357117 66.611116) (xy 135.356442 66.602699) (xy 135.594592 65.802467)
 				(xy 135.600236 65.795517) (xy 135.602464 65.794593) (xy 136.402699 65.556442)
+=======
+				(xy 141.854328 99.800775) (xy 141.500775 100.154328) (xy 141.861994 100.582628) (xy 142.102522 100.402522)
+				(xy 142.282628 100.161994)
+>>>>>>> 7a9722337d877538f0fe405085d8166d7f7653a9
 			)
 		)
 	)
