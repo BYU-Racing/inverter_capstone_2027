@@ -5503,6 +5503,16 @@
 		)
 		(uuid "a13cb548-8070-4ac1-b4fe-d2690b0dedf0")
 	)
+	(text "Add LC circuit to pin 28\nfor ADC/DAC "
+		(exclude_from_sim no)
+		(at 88.9 48.768 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cee91b2e-9566-44dd-a8a0-82adf509c2b2")
+	)
 	(junction
 		(at 113.03 181.61)
 		(diameter 0)

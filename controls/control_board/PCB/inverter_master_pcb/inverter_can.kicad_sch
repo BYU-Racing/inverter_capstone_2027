@@ -1149,6 +1149,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Route the can lines as twisted pairs"
+		(exclude_from_sim no)
+		(at 66.294 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b5f8d56a-ea08-442a-a06d-a2d1e61621e7")
+	)
 	(junction
 		(at 168.91 81.28)
 		(diameter 0)

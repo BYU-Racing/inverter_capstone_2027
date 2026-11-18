@@ -2422,6 +2422,16 @@
 		)
 		(uuid "5041cf4c-5c9b-4150-a04f-26800ff089e6")
 	)
+	(text "The numbering on the footprints for this part do not match the datasheet.\nThis needs to be changed on v2"
+		(exclude_from_sim no)
+		(at 118.618 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cf86a95d-731c-4616-a6b5-0ea4a84b1fd1")
+	)
 	(junction
 		(at 217.17 107.95)
 		(diameter 0)

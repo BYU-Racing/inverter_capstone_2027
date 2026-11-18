@@ -1767,6 +1767,16 @@
 		)
 		(uuid "676cd74b-c243-4200-b644-65e95caf17d8")
 	)
+	(text "UPDATE THIS SYMBOL TO \nMATCH THE DATASHEET"
+		(exclude_from_sim no)
+		(at 176.276 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ab4385eb-7eda-4372-90c6-d252c0dd9e07")
+	)
 	(text "C2"
 		(exclude_from_sim no)
 		(at 180.848 69.596 0)
