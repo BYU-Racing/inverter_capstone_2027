@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.animation import FuncAnimation
+from matplotlib.animation import FuncAnimation, PillowWriter
 
 from waveform import Waveform
 
@@ -41,7 +41,7 @@ if __name__ == "__main__":
     theta_true = np.arctan2(sin_theta, cos_theta)
     theta_true[1:][np.abs(np.diff(theta_true)) > np.pi] = np.nan  # don't draw the wrap jumps
 
-    fig, (ax_y, ax_theta, ax_f) = plt.subplots(3, 1, figsize=(10, 9))
+    fig, (ax_f, ax_y, ax_theta) = plt.subplots(3, 1, figsize=(10, 9))
 
     line_sin, = ax_y.plot(t_window, y_sin[:window], linewidth=1.5,
                           label=r"$\sin(\theta(t))\,\sin(2\pi f t)$")
@@ -60,6 +60,7 @@ if __name__ == "__main__":
     ax_theta.set_ylim(-np.pi - 0.3, np.pi + 1.5)  # headroom for the legend
     ax_theta.set_yticks([-np.pi, -np.pi / 2, 0, np.pi / 2, np.pi],
                         [r"$-\pi$", r"$-\pi/2$", "0", r"$\pi/2$", r"$\pi$"])
+    ax_theta.set_xlabel("Time (ms)")
     ax_theta.set_ylabel(r"$\theta$ (rad)")
     ax_theta.legend(loc="upper right", ncols=2)
     ax_theta.grid(True, alpha=0.3)
@@ -85,5 +86,6 @@ if __name__ == "__main__":
         title.set_text(f"t = {t[i] * 1e3:5.1f} ms,  electrical frequency = {f_elec(t[i]):5.1f} Hz")
         return line_sin, line_cos, line_est, cursor, title
 
-    ani = FuncAnimation(fig, update, frames=len(starts), interval=10, blit=True)
+    ani = FuncAnimation(fig, update, frames=len(starts), interval=20, blit=True)
+    ani.save("chirp.gif", writer=PillowWriter(fps=15), dpi=100)
     plt.show()

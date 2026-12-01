@@ -552,7 +552,7 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -709,13 +709,21 @@
         "uuid": "432a62c0-f4f7-48df-b3d2-974ba7525ed1"
       }
     ],
-    "used_designators": "U2,TP1-2,R7,C14,#PWR22",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "432a62c0-f4f7-48df-b3d2-974ba7525ed1",
       "resolver_afe"
+    ],
+    [
+      "b32bbaf5-9eec-414e-a1ee-65360cc1852f",
+      "push_pull_emitter_follower"
+    ],
+    [
+      "af28e079-f834-4677-9673-574b56c2bb3d",
+      "push_pull_emitter_follower1"
     ]
   ],
   "text_variables": {},

@@ -1,0 +1,156 @@
+* resolver_afe_full.cir - full resolver AFE: excitation driver + push-pull + resolver + sin/cos receivers
+* Values match resolver_afe.pdf (KiCad, Nov 30 2026). Runs in LTspice and ngspice (ngspice -b resolver_afe_full.cir)
+* Change VCC to 12 for the bench supply. Rotor angle is 30 deg: edit the 0.5 / 0.8660 factors in Bsin/Bcos to move it.
+* Op amp, transistor and diode models are behavioral/approximate: swap in vendor models for final numbers
+* (ST TSX564 macro, Diodes Inc BCP5616Q / BCP5316Q, Nexperia BAV99 / BAT54S).
+
+.param VCC=14
+
+* ---------------- supplies ----------------
+VCC  vcc 0 {VCC}
+V33  v33 0 3.3
+
+* ---------------- MCU PWM (680 kHz carrier, 10 kHz sine, full depth) ----------------
+Vmod mod 0 SIN(1.65 1.65 10k)
+Vcar car 0 PULSE(0 3.3 0 735.294n 735.294n 1p 1.470588u)
+Bpwm pwm_i 0 V=3.3*u(V(mod)-V(car))
+Rpin pwm_i exc_pwm 25          ; MCU pin output resistance
+
+* ---------------- excitation driver (sheet 1) ----------------
+R103 exc_pwm n1 1k
+C105 n1 0 3.3n
+C108 n1 n2 12n
+R108 n2 inm_a 8.87k
+R113 inm_a exc_p 30k
+C113 inm_a exc_p 33p
+XU101A vref2 inm_a vcc 0 oa TSX564B
+XPP1  oa exc_p vcc pq201 pq202 iq201 PPEF      ; sheet 2
+
+R118 exc_p inm_b 22k
+R119 inm_b exc_n 22k
+C114 inm_b exc_n 5p
+XU101B vref2 inm_b vcc 0 ob TSX564B
+XPP2  ob exc_n vcc pq301 pq302 iq301 PPEF      ; sheet 3
+
+* Vref2
+R106 vcc vref2 10k
+R107 vref2 0 10k
+C107 vref2 0 10u
+
+* C115 tuning cap (DNP) - uncomment to test
+*C115 exc_p exc_n 150n
+
+* ---------------- resolver TS2620N1095E161 ----------------
+* primary: 1.9 mH + 16 ohm (|Z| = 120 ohm at 10 kHz). Secondaries: TR 0.4, Zss ~480 ohm.
+* (the datasheet +12 deg output phase lead is not modeled)
+Vsense exc_p rp 0
+Rpri  rp rl 16
+Lpri  rl exc_n 1.9m
+Bsin  sin_pi sin_n V=0.4*0.5*V(exc_p,exc_n)
+Rss1  sin_pi sin_pr 100
+Lss1  sin_pr sin_p 7.5m
+Bcos  cos_pi cos_n V=0.4*0.8660*V(exc_p,exc_n)
+Rss2  cos_pi cos_pr 100
+Lss2  cos_pr cos_p 7.5m
+
+* ---------------- sin receiver (U101C) ----------------
+R114 sin_p sm 10k
+R115 sin_n sp 10k
+R109 sm o_sin 3k
+C109 sm o_sin 330p
+R110 sp vref1 3k
+C110 sp vref1 330p
+XU101C sp sm vcc 0 o_sin TSX564B
+R104 o_sin adc_sin 470
+C103 adc_sin 0 100p
+D101a adc_sin v33 DBAT54
+D101b 0 adc_sin DBAT54
+
+* ---------------- cos receiver (U101D) ----------------
+R116 cos_p cm 10k
+R117 cos_n cp 10k
+R111 cm o_cos 3k
+C111 cm o_cos 330p
+R112 cp vref1 3k
+C112 cp vref1 330p
+XU101D cp cm vcc 0 o_cos TSX564B
+R105 o_cos adc_cos 470
+C104 adc_cos 0 100p
+D102a adc_cos v33 DBAT54
+D102b 0 adc_cos DBAT54
+
+* Vref1
+R101 v33 vref1 10k
+R102 vref1 0 10k
+C106 vref1 0 10u
+
+* ---------------- push-pull emitter follower (pp_ef.kicad_sch) ----------------
+* ports: sig_in sig_out vcc  p_npn p_pnp (transistor power, as volts = watts)  ic_npn (NPN collector current, volts = amps)
+.subckt PPEF sig_in sig_out vcc p_npn p_pnp ic_npn
+R201 vcc bt1 820
+R202 bt1 b1 820
+D201a b1 mid DBAV99          ; BAV99 pin1 -> pin3
+D201b mid b2 DBAV99          ; BAV99 pin3 -> pin2
+R203 b2 bt2 820
+R204 bt2 0 820
+C201 bt1 out 10u
+C202 out bt2 10u
+Vc1 vcc c1 0
+Q201 c1 b1 e1 QBCP56
+R205 e1 out 2.2
+R206 out e2 2.2
+Q202 c2 b2 e2 QBCP53
+Vc2 c2 0 0
+RJP201 sig_in mid 1m         ; JP201 closed
+RJP203 out sig_out 1m        ; JP203 closed (JP202 bypass open)
+Bp1 p_npn 0 V=(V(vcc)-V(e1))*I(Vc1)
+Bp2 p_pnp 0 V=V(e2)*I(Vc2)
+Bic ic_npn 0 V=I(Vc1)
+.ends PPEF
+
+* ---------------- TSX564 behavioral model ----------------
+* 0.9 MHz GBW, 1.1 V/us slew, ~100 dB open loop, rail-to-rail out (~0.15 V from rails), +/-60 mA output limit
+.subckt TSX564B inp inn vcc vee out
+B1  0 n1 I=1.1m*tanh(5.65m*V(inp,inn)/1.1m)
+R1  n1 0 17.7Meg
+C1  n1 0 1n
+Bhi hi 0 V=V(vcc)-0.15
+Blo lo 0 V=V(vee)+0.15
+D1  n1 hi DCLMP
+D2  lo n1 DCLMP
+B2  0 out I=min(max((V(n1)-V(out))/5,-60m),60m)
+Rq  vcc vee 56k
+.model DCLMP D(IS=1e-12 N=0.1)
+.ends TSX564B
+
+* ---------------- device models (approximate) ----------------
+.model QBCP56 NPN(IS=1.2e-13 BF=200 NF=1 VAF=100 IKF=1.2 ISE=2e-14 NE=1.5 BR=15 VAR=20 IKR=0.2 RB=1 RE=0.05 RC=0.15 CJE=140p VJE=0.75 MJE=0.35 CJC=35p VJC=0.6 MJC=0.4 TF=0.8n TR=40n XTB=1.5)
+.model QBCP53 PNP(IS=1.5e-13 BF=180 NF=1 VAF=80 IKF=1.0 ISE=3e-14 NE=1.5 BR=12 VAR=20 IKR=0.2 RB=1 RE=0.05 RC=0.15 CJE=150p VJE=0.75 MJE=0.35 CJC=45p VJC=0.6 MJC=0.4 TF=1n TR=40n XTB=1.5)
+.model DBAV99 D(IS=4.35n RS=0.6 N=1.906 CJO=1.5p BV=100 IBV=1u TT=6n)
+.model DBAT54 D(IS=1e-7 RS=1.5 N=1.05 CJO=10p BV=30 IBV=1u)
+
+* resolver differential voltage, for plotting and measurement
+Bdiff vdiff 0 V=V(exc_p)-V(exc_n)
+
+* ---------------- analysis ----------------
+.options plotwinsize=0   ; LTspice: no waveform compression (needed for .four accuracy)
+.tran 10n 4m 3m 10n
+.four 10k V(vdiff)
+
+.meas tran Vexc_rms    RMS V(vdiff)   FROM=3m TO=4m
+.meas tran Vexc_pk     MAX V(vdiff)   FROM=3m TO=4m
+.meas tran Iexc_rms    RMS I(Vsense)  FROM=3m TO=4m
+.meas tran Iexc_pk     MAX I(Vsense)  FROM=3m TO=4m
+.meas tran Vexcp_max   MAX V(exc_p)   FROM=3m TO=4m
+.meas tran Vexcp_min   MIN V(exc_p)   FROM=3m TO=4m
+.meas tran P_Q201      AVG V(pq201)   FROM=3m TO=4m
+.meas tran P_Q202      AVG V(pq202)   FROM=3m TO=4m
+.meas tran P_Q301      AVG V(pq301)   FROM=3m TO=4m
+.meas tran P_Q302      AVG V(pq302)   FROM=3m TO=4m
+* idle current: run .op (or set Vmod amplitude to 0) and read V(iq201)
+.meas tran adc_sin_max MAX V(adc_sin) FROM=3m TO=4m
+.meas tran adc_sin_min MIN V(adc_sin) FROM=3m TO=4m
+.meas tran adc_cos_max MAX V(adc_cos) FROM=3m TO=4m
+.meas tran adc_cos_min MIN V(adc_cos) FROM=3m TO=4m
+
+.end
