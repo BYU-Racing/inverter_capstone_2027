@@ -7,11 +7,13 @@ Testing is staged so each step de-risks the next. Don't move to the next stage u
 ```mermaid
 flowchart LR
   A[Board inspection] --> B[LV power only]
-  B --> C[Double pulse test]
-  C --> D[Inductive load<br/>3-phase inductor]
-  D --> E[Dummy load]
-  E --> F[Locked rotor]
-  F --> G[Emrax 228<br/>up to 80 kW]
+  B --> C[High voltage low current test]
+  C --> D[High current low voltage test]
+  D --> E[Double pulse test]
+  E --> F[Inductive load<br/>3-phase inductor]
+  F --> G[Dummy load]
+  G --> H[Locked rotor]
+  H --> I[Emrax 228<br/>up to 80 kW]
 ```
 
 ## Stage checklists

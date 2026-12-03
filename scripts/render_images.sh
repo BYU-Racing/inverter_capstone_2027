@@ -6,5 +6,6 @@
 bash scripts/export_kicad.sh power/pcb HV_mosfets_V1 power/switches/images
 bash scripts/export_kicad.sh power/gate_driver/gate_driver_hat gate_driver_hat power/gate_driver/images
 bash scripts/export_kicad.sh controls/control_board/PCB/inverter_master_pcb inverter_master_pcb controls/control_board/PCB/images
+bash scripts/export_kicad.sh controls/control_board/PCB/inverter_control_pcb_v2 inverter_control_pcb_v2 controls/control_board/PCB/images_v2
 bash scripts/export_kicad.sh controls/resolver_afe/pcb resolver_afe controls/resolver_afe/images
 
