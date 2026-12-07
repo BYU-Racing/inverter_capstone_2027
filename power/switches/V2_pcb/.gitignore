@@ -1,0 +1,5 @@
+# Ignore all hidden folders
+.*/
+
+# Ignore kicad backup folders
+*-backups/*
