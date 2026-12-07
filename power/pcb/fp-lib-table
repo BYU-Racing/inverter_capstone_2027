@@ -1,6 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "Imported_footprints") (type "KiCad") (uri "${KIPRJMOD}/Imported_footprints.pretty") (options "") (descr ""))
-	(lib (name "HV_mosfets_footprints") (type "KiCad") (uri "${KIPRJMOD}/HV_mosfets_footprints.pretty") (options "") (descr ""))
-	(lib (name "HV_mosfets_footprints") (type "KiCad") (uri "${KIPRJMOD}/HV_mosfets_footprints.pretty") (options "") (descr ""))
-)
