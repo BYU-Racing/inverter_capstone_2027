@@ -35,15 +35,15 @@ One half bridge per board, three boards per inverter. High-side switch Q13–Q15
 
 ### Layout
 
-![HV board copper and silkscreen](images/pcb-layout.svg)
+![HV board copper and silkscreen](imagesV1/pcb-layout.svg)
 
 ### Schematics
 
-![HV board power stage schematic](images/HV_mosfets_V1.svg)
+![HV board power stage schematic](imagesV1/HV_mosfets_V1.svg)
 
-![HV board gate driver schematic](images/HV_mosfets_V1-Gate-Drivers.svg)
+![HV board gate driver schematic](imagesV1/HV_mosfets_V1-Gate-Drivers.svg)
 
-[📄 Full schematic (PDF)](images/HV_mosfets_V1-schematic.pdf)
+[📄 Full schematic (PDF)](imagesV1/HV_mosfets_V1-schematic.pdf)
 
 ### Board details
 
