@@ -49,3 +49,15 @@ From the MOSFET datasheet, with 3 devices in parallel:
 | DESAT diode part and measured trip point | **ADD DETAILS HERE** |
 | Final RON / ROFF after bench tuning | **ADD DETAILS HERE** |
 | KiCad schematic updated from UCC21710 to UCC21750 | **ADD DETAILS HERE** |
+
+
+## Gate driver trace vs planes:
+Phase velocity in a material is c/sqrt(e_r). Since the relative permittivity of FR4 is about 4.4, an electron will travel at 143*10^6 meters per second.
+On V2 preliminary, our gate traces were about 40mm, and our kelvin source traces were about 48mm.
+Assuming 90mm total, this means that the max turn on delay we can introduce is about 630 pico seconds.
+The mosfet datasheet shows about 40ns of turn on delay. The graph in the datasheet shows a turn on delay slope of about 7 ns per ohm near our 5 ohm resistor values, so a 5 ohm 0.2% resisor couldn't possibly add more delay than our changed signal path.
+
+This means that we can probably get away with using planes instead of traces to connect gate and kelvin source between gate driver and connectors.
+
+
+Additionally, given this slope we likely want to use 0.1% resistors because 1% resistors have introduce variation of +- 4.5ns, which is ~10% of the total delay time. If we double the price of the resistor from like 2 cents to 4 cents dependent on specific package, we can get 0.1% resisotrs, which will only introduce 450ps of delay. This is ~1% of our total delay, which is something we are much more comfortable with.

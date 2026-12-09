@@ -25,11 +25,11 @@ One half bridge per board, three boards per inverter. High-side switch Q13–Q15
 > [!WARNING]
 > These images are from `HV_mosfets_V1`, the first mock-up. U1 and U2 are still UCC21710 footprints; the design has moved to the UCC21750-Q1.
 
-![HV board, isometric 3D render](images/pcb-iso.png)
+![HV board, isometric 3D render](imagesV1/pcb-iso.png)
 
 *Isometric view. Wide copper pours carry DC+, the phase output and DC−, with bolt holes for busbars.*
 
-![HV board, top 3D render](images/pcb-top.png)
+![HV board, top 3D render](imagesV1/pcb-top.png)
 
 *Top view. High side on the top row, low side on the bottom row, gate drivers and J4 on the right.*
 
