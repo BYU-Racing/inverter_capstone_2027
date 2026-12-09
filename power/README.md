@@ -4,7 +4,7 @@
 
 The power stage turns the DC bus into three-phase AC. It's the most thermally stressed part of the inverter.
 
-![HV board, top view](switches/images/pcb-top.png)
+![HV board, top view](switches/imagesV1/pcb-top.png)
 
 - **Three HV boards**, one per phase, mounted on their sides. Each is one half bridge.
 - Each half bridge has a high-side and low-side **switch**; each switch is **3 × NSF017120T1A0-QHP** SiC MOSFETs in parallel (18 total).

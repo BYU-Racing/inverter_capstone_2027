@@ -9,7 +9,7 @@ The HV power stage is split across **three HV PCBs mounted on their sides**, one
 Each HV board is one half bridge: a high-side and a low-side switch, each made of **3 × NSF017120T1A0-QHP** in parallel, each switch driven by its own **UCC21750-Q1** isolated gate driver.
 
 <p align="center">
-  <img src="../power/switches/images/pcb-iso.png" width="480" alt="One HV half-bridge board">
+  <img src="../power/switches/imagesV1/pcb-iso.png" width="480" alt="One HV half-bridge board">
   <br><em>One HV half-bridge board (first mock-up)</em>
 </p>
 

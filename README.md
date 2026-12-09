@@ -11,7 +11,7 @@ This repo doubles as a **book** for next year's capstone team. Read the chapters
 > Anything marked **ADD DETAILS HERE** is a spot where the team still needs to fill in real data. Search the repo for that phrase to find them all.
 
 <p align="center">
-  <img src="power/switches/images/pcb-iso.png" alt="HV half-bridge board, 3D render" width="600">
+  <img src="power/switches/imagesV1/pcb-iso.png" alt="HV half-bridge board, 3D render" width="600">
   <br><em>One of the three HV half-bridge boards (first mock-up)</em>
 </p>
 

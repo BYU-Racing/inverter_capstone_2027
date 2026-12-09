@@ -6,6 +6,8 @@
 
 The full pin-by-pin circuit is in **[ucc21750-circuit.md](ucc21750-circuit.md)**.
 
+![Gate Driver Board, top view](images/pcb-top.png)
+
 ## Why UCC21750-Q1
 
 - **DESAT instead of OC.** The UCC21710-Q1 and UCC21750-Q1 are the same except the 21710 has an OC pin and the 21750 has a DESAT pin. OC needs a shunt resistor in the 200 A power path; DESAT senses the drain voltage directly. Industry design reviewers recommended DESAT.
